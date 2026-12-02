@@ -3282,6 +3282,370 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1011701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "剥皮",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n[DefeatDuel] 使自身获得体力上限5%的护盾与4层[ChargeNoirAlly](每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得6层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "剥皮",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+10%</style>\n[DefeatDuel] 使自身获得体力上限5%的护盾与4层[ChargeNoirAlly](每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得6层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加<style=\"highlight\">2</style>级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "剥皮",
+          "desc": "<style=\"highlight\">[WhenUse] 目标的[Vibration]强度与[MoodooJoesu]层数之和每有4点，使本技能的最终威力+1(最多+3)</style>\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+<style=\"highlight\">20%</style>\n[DefeatDuel] 使自身获得体力上限5%的护盾与4层[ChargeNoirAlly](每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得6层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加<style=\"highlight\">3</style>级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "片皮",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[BulletJoesu]数不低于3发，则对目标施加1层[HitTakeDamageUp](每回合最多1次)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "消耗3发[BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "片皮",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+10%</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[BulletJoesu]数不低于3发，则对目标施加1层[HitTakeDamageUp](每回合最多1次)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "消耗3发[BulletJoesu]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 对目标施加1层[Vibration]</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "片皮",
+          "desc": "<style=\"highlight\">[WhenUse] 若目标的[Vibration]强度与[MoodooJoesu]层数之和不低于6点，则使本技能的硬币威力+1</style>\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+<style=\"highlight\">20%</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[BulletJoesu]数不低于3发，则对目标施加1层[HitTakeDamageUp](每回合最多1次)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "消耗3发[BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "原罪性脑部脂肪摔纹",
+          "desc": "[BeforeUse] 若自身的[BulletJoesu]数为6发，则使本技能获得[WideAreaRampage]并使本技能的攻击容量+2(每回合最多1次)\n\n[WhenUse] 若主要目标的[Vibration]强度与[MoodooJoesu]层数之和不低于6点，则使本技能的硬币威力+1\n[WhenUse] 消耗自身5层[ChargeNoirAlly]并使本技能的最终威力+2\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+10%\n[WhenUse] 本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+20%(若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "消耗6发[BulletJoesu]"
+                },
+                {
+                  "desc": "本硬币会命中全体攻击目标"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "原罪性脑部脂肪摔纹",
+          "desc": "[BeforeUse] 若自身的[BulletJoesu]数为6发，则使本技能获得[WideAreaRampage]并使本技能的攻击容量+2(每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 主要目标的[Vibration]强度与[MoodooJoesu]层数之和每有6点，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 消耗自身5层[ChargeNoirAlly]并使本技能的最终威力+2\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+<style=\"highlight\">20%</style>\n[WhenUse] 本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+<style=\"highlight\">30%</style>(若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "消耗6发[BulletJoesu]"
+                },
+                {
+                  "desc": "本硬币会命中全体攻击目标"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "WEI管制ER进行DE管制",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n\n[WhenUse] 目标每带有2层[MoodooJoesu]，使本技能的硬币威力+1(最多+3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "WEI管制ER进行DE管制",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n\n[WhenUse] 目标每带有2层[MoodooJoesu]，使本技能的硬币威力+1(最多+3)\n\n<style=\"highlight\">[StartDuel] 使自身获得1层[RuleSanction](每回合最多1次)</style>\n<style=\"highlight\">[WinDuel] 对目标施加1层[RuleViolation](每回合最多1次)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "WEI管制ER进行DE管制",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的最终威力+1</style>\n[WhenUse] 目标每带有2层[MoodooJoesu]，使本技能的硬币威力+1(最多+3)\n\n[StartDuel] 使自身获得1层[RuleSanction](每回合最多1次)\n[WinDuel] 对目标施加1层[RuleViolation](每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "惩罚 抛光 完成",
+          "desc": "[CantDuel]\n[WhenUse] 目标的[Vibration]强度与[MoodooJoesu]层数之和每有4点，使本技能的最终威力+1(最多+2)\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+2，造成的伤害+20%\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的最终威力+1，造成的伤害+30%\n\n[EndSkill] 使自身的[RuleSanction]层数减少3层",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币造成的伤害+100%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成本硬币最终伤害量(其[MoodooJoesu]层数×4)%的打击伤害(最多16%，向下取整)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "惩罚 抛光 完成",
+          "desc": "[CantDuel]\n[WhenUse] 目标的[Vibration]强度与[MoodooJoesu]层数之和每有4点，使本技能的最终威力+1(最多+<style=\"highlight\">3</style>)\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+2，造成的伤害+<style=\"highlight\">40%</style>\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的最终威力+<style=\"highlight\">2</style>，造成的伤害+<style=\"highlight\">60%</style>\n\n[EndSkill] 使自身的[RuleSanction]层数减少3层",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币造成的伤害+<style=\"highlight\">120%</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加<style=\"highlight\">4</style>级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成本硬币最终伤害量(其[MoodooJoesu]层数×<style=\"highlight\">5</style>)%的打击伤害(最多<style=\"highlight\">20%</style>，向下取整)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

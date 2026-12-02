@@ -390,7 +390,7 @@
     },
     {
       "key": "I990004",
-      "displayName": "搏动",
+      "displayName": "鼓动",
       "statText": "在象征界中解锁<color=#F8C200>格挡</color>\n- 在敌方单位攻击前0.2秒内默尔索的攻击命中时，取消敌方单位的攻击(不包括部分攻击)\n\n在象征界中解锁<color=#F8C200>防御</color>\n- 按住<color=#F8C200>防御</color>键(C键)时，默尔索保持<color=#F8C200>防御</color>姿势\n- <color=#F8C200>防御</color>时，受到来自<color=#F8C200>防御</color>方向的<color=#fe4b48>伤害</color>-30%\n\n在象征界中解锁<color=#F8C200>Avant</color>攻击的<color=#F8C200>连携2段攻击</color>\n- 触发Avant后，<color=#F8C200>连续输入</color>以触发连携2段攻击\n- <color=#F8C200>连携2段攻击</color>触发时，在象征界中攻击造成的<color=#fe4b48>伤害</color>+2，<color=#F8C200>僵直</color>时间+0.1秒",
       "description": "人们总说要经验当下，但所谓经验，就是对即将到来的事物怀有期待，并对那份期待进行确认。那样的话，经验其实是一种一直存在于未来的事物吧。"
     },

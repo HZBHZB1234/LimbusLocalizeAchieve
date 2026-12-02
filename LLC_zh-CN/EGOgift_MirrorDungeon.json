@@ -1608,7 +1608,7 @@
         },
         {
           "abilityID": 90601,
-          "simpleDesc": "造成([Burst]强度×[Burst]层数)的暴食伤害并使目标减少2层[Burst]"
+          "simpleDesc": "造成([Burst]强度×[Burst]层数)的暴食伤害并使目标的[Burst]层数减少2层"
         }
       ]
     },
@@ -1623,7 +1623,7 @@
         },
         {
           "abilityID": 190601,
-          "simpleDesc": "造成([Burst]强度×[Burst]层数)的暴食伤害并使目标减少1层[Burst]"
+          "simpleDesc": "造成([Burst]强度×[Burst]层数)的暴食伤害并使目标的[Burst]层数减少1层"
         }
       ]
     },

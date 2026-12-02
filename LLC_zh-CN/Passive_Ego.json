@@ -655,6 +655,18 @@
       "name": "魔法阿卡纳",
       "desc": "(3)使全体友方单位的减算硬币技能造成的伤害+10%\n“泪锋之剑”E.G.O技能攻击为主要目标的敌方单位后，对其施加1层[DespairKnightEGOAlly](每回合最多1次)",
       "summary": "(3)使全体友方单位的减算硬币技能造成的伤害+10%，“泪锋之剑”攻击后，对目标施加1层[DespairKnightEGOAlly]"
+    },
+    {
+      "id": 50003,
+      "name": "第四根火柴之焰",
+      "desc": "[SynergyActivationConditions]\n根据编入且满足[SynergyActivationConditions_ForthMatchFlame]的第四根火柴之焰E.G.O数，\n相应触发以下效果(包括未参战的人格)\n\n[SynergyActivationEffect]\n(2)若在编队界面编入的[PersonalityCombustion]不低于3/5/7/10名，\n则使第四根火柴之焰E.G.O造成的伤害+20/40/60/80%\n- 包括未参战的人格\n- 该E.G.O技能的攻击容量高于攻击目标数时，每高于1点，使其造成的伤害+20%",
+      "summary": "(2)第四根火柴之焰E.G.O技能造成的伤害增加[TabExplain]"
+    },
+    {
+      "id": 50004,
+      "name": "第四根火柴之焰",
+      "desc": "(3)第四根火柴之焰E.G.O技能攻击后，对命中的全体目标施加1层[BurningMatch]并随机使命中的全体目标增加共计25级[BurningMatch]强度(每个E.G.O每回合最多1次)",
+      "summary": "(3)第四根火柴之焰E.G.O技能攻击后，对命中的目标施加[BurningMatch]"
     }
   ]
 }

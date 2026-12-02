@@ -1462,7 +1462,7 @@
     },
     {
       "id": "tutorial_mainui_19_mirrordungeon_desc_20",
-      "content": "当镜像迷宫的困难难度被解锁时，困难难度奖励计数将显示在上方。\n困难难度中能够获得更多的战斗通行证经验值，但每周只能领取3次奖励。\n困难难度奖励和每周奖励相互独立。您可以通过将每周奖励应用于困难难度奖励来最大限度地提高您获取奖励的效率。"
+      "content": "当镜像迷宫的困难难度被解锁时，困难难度奖励计数将显示在上方。\n困难难度中能够获得更多的战斗通行证经验，但每周只能领取3次奖励。\n困难难度奖励和每周奖励相互独立。您可以通过将每周奖励应用于困难难度奖励来最大限度地提高您获取奖励的效率。"
     },
     {
       "id": "tutorial_mainui_19_mirrordungeon_title_21",
@@ -3966,7 +3966,7 @@
     },
     {
       "id": "TutoMinigame8501_P8_D1",
-      "content": "接受不同的课程，都会获得经验值。经验值升至最大时会提升授课等级。\n等级越高，授课结果增加的能力值越高。高级为最高等级，且无法继续升级。"
+      "content": "接受不同的课程，都会获得经验。经验升至最大时会提升授课等级。\n等级越高，授课结果增加的能力值越高。高级为最高等级，且无法继续升级。"
     },
     {
       "id": "TutoMinigame8501_P9_T1",
@@ -4102,7 +4102,7 @@
     },
     {
       "id": "TutoEvent8502_P10_D4",
-      "content": "通关困难难度时，该关卡的普通难度也将被视为已通关。\n在这种情况下，可同时获得该关卡普通难度可获得的 EX 通关奖励（狂气）及活动道具首次通关奖励。\n※ 但账号经验值、人格经验值及活动道具重复奖励不适用。"
+      "content": "通关困难难度时，该关卡的普通难度也将被视为已通关。\n在这种情况下，可同时获得该关卡普通难度可获得的 EX 通关奖励（狂气）及活动道具首次通关奖励。\n※ 但账号经验、人格经验及活动道具重复奖励不适用。"
     },
     {
       "id": "TutoEvent8502_P11_T1",
@@ -5419,6 +5419,482 @@
     {
       "id": "TutoRailway2BokGak_P21_D3",
       "content": "之后，无需额外消耗脑啡肽模块，即可随时领取奖励。"
+    },
+    {
+      "id": "TutoSchemacraft_Title",
+      "content": "图式构筑"
+    },
+    {
+      "id": "TutoSchemacraft_P1_T1",
+      "content": "图式构筑"
+    },
+    {
+      "id": "TutoSchemacraft_P1_D1",
+      "content": "图式构筑是一种通过投掷骰子探索图式，并利用通过战斗奖励所获取的人格与E.G.O逐步完善编队的游戏内容。"
+    },
+    {
+      "id": "TutoSchemacraft_P1_D2",
+      "content": "战斗会自动进行。玩家需要决定进入哪个表象，选择哪种奖励，以及何时使用E.G.O，将击败最终头目作为目标。"
+    },
+    {
+      "id": "TutoSchemacraft_P1_T2",
+      "content": "进入"
+    },
+    {
+      "id": "TutoSchemacraft_P1_D3",
+      "content": "选择“进入”后，将跳转至初始编队界面。如果存在正在进行中的图式构筑，可选择“继续”以继续进行，或选择“重新开始”以重新开始。"
+    },
+    {
+      "id": "TutoSchemacraft_P1_T3",
+      "content": "图式构筑通行证"
+    },
+    {
+      "id": "TutoSchemacraft_P1_D4",
+      "content": "进行图式构筑，可获得图式构筑通行证经验，根据通行证等级可领取相应的奖励。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_T1",
+      "content": "初始编队"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D1",
+      "content": "开始图式构筑时，最多可编入4名人格。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_T2",
+      "content": "手动编队"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D2",
+      "content": "在给定的经费范围内，可自行选择想要编入的人格。高经费人格在编入编队时存在人数限制。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_T3",
+      "content": "随机编队"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D3",
+      "content": "以比手动编队更多的经费获得随机编队。获得的编队将保存在“随机编队列表”中，您可以从中选择其一。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D4",
+      "content": "可以使用“刷新随机编队”获得新的编队，剩余次数每日重置。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D5",
+      "content": "如果在图式构筑中进行到特定图式之后结束，将获得额外的刷新随机编队次数。"
+    },
+    {
+      "id": "TutoSchemacraft_P2_D6",
+      "content": "以随机编队开始可额外获得图式构筑通行证经验。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_T1",
+      "content": "探索图式"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D1",
+      "content": "图式构筑由多个图式构成，击杀每个图式的头目即可进入下一图式。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D2",
+      "content": "表象是可以在图式上移动的地点。包括常规遭遇战、精锐遭遇战、头目遭遇战、休息、诱惑、事件这些种类。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_T2",
+      "content": "骰子"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D3",
+      "content": "投掷骰子便会探明掷出点数距离内的表象，可以从中选择其一进行移动。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_T3",
+      "content": "图式歪曲"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D4",
+      "content": "用尽剩余次数与额外投掷后也可以投掷骰子，但每次投掷都会累积图式歪曲。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D5",
+      "content": "图式歪曲会强化当前图式的敌方单位。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_T4",
+      "content": "编队与构筑力"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D6",
+      "content": "编队中的全体人格共享同一人格等级，并且等级随着战斗胜利而提升。"
+    },
+    {
+      "id": "TutoSchemacraft_P3_D7",
+      "content": "构筑力是反映当前编队强度的数值。可以用于与表象信息的推荐构筑力相比较。"
+    },
+    {
+      "id": "TutoSchemacraft_P4_T1",
+      "content": "表象信息"
+    },
+    {
+      "id": "TutoSchemacraft_P4_D1",
+      "content": "可确认表象的种类与敌方单位的平均等级。选择“进入表象”后，便会移动至该表象。"
+    },
+    {
+      "id": "TutoSchemacraft_P4_T2",
+      "content": "出现卡包列表"
+    },
+    {
+      "id": "TutoSchemacraft_P4_D2",
+      "content": "战斗胜利后可能出现的卡包列表。选择各个卡包时可确认其详细信息。"
+    },
+    {
+      "id": "TutoSchemacraft_P5_T1",
+      "content": "战斗编队"
+    },
+    {
+      "id": "TutoSchemacraft_P5_D1",
+      "content": "决定参加战斗的人格及其顺序。可出战的人数随着图式的推进而增加。"
+    },
+    {
+      "id": "TutoSchemacraft_P5_D2",
+      "content": "超过可出战人数的人格将编队为待命人员，友方单位阵亡后，将按照编队顺序参加战斗。"
+    },
+    {
+      "id": "TutoSchemacraft_P5_T2",
+      "content": "战斗准备"
+    },
+    {
+      "id": "TutoSchemacraft_P5_D3",
+      "content": "选择屏幕下方的按钮可确认防御策略与简报。"
+    },
+    {
+      "id": "TutoSchemacraft_P5_D4",
+      "content": "准备好后选择“开始战斗”以开始。"
+    },
+    {
+      "id": "TutoSchemacraft_P6_T1",
+      "content": "防御策略"
+    },
+    {
+      "id": "TutoSchemacraft_P6_D1",
+      "content": "在防御策略中，可以为各个人格设置使用守备技能的条件。"
+    },
+    {
+      "id": "TutoSchemacraft_P6_T2",
+      "content": "守备条件"
+    },
+    {
+      "id": "TutoSchemacraft_P6_D2",
+      "content": "选择人格后，可以在列表中更改其使用守备技能的条件。"
+    },
+    {
+      "id": "TutoSchemacraft_P6_T3",
+      "content": "批量设置"
+    },
+    {
+      "id": "TutoSchemacraft_P6_D3",
+      "content": "可批量将编队人格的守备条件重置为初始状态，或更改为同一条件。"
+    },
+    {
+      "id": "TutoSchemacraft_P7_T1",
+      "content": "简报"
+    },
+    {
+      "id": "TutoSchemacraft_P7_D1",
+      "content": "战斗开始前，可在此确认友方单位和敌方单位的平均等级，以及出现敌人的数量与弱点。"
+    },
+    {
+      "id": "TutoSchemacraft_P7_T2",
+      "content": "E.G.O资源"
+    },
+    {
+      "id": "TutoSchemacraft_P7_D2",
+      "content": "在此可以比对首发人格技能可提供的E.G.O资源，以及其装备的E.G.O所需的资源。"
+    },
+    {
+      "id": "TutoSchemacraft_P8_T1",
+      "content": "自动战斗"
+    },
+    {
+      "id": "TutoSchemacraft_P8_D1",
+      "content": "友方单位和敌方单位将会根据自身的速度自动行动，彼此的技能相对时则会发生拼点。"
+    },
+    {
+      "id": "TutoSchemacraft_P8_T2",
+      "content": "TURN"
+    },
+    {
+      "id": "TutoSchemacraft_P8_D2",
+      "content": "画面中央的计量表显示回合进展情况，回合结束时的效果会在每回合结束时触发。"
+    },
+    {
+      "id": "TutoSchemacraft_P8_T3",
+      "content": "战斗人数"
+    },
+    {
+      "id": "TutoSchemacraft_P8_D3",
+      "content": "参战的友方单位阵亡时，将投入待命人员，若编队的人格全部阵亡，则战斗失败。"
+    },
+    {
+      "id": "TutoSchemacraft_P8_T4",
+      "content": "生效的效果"
+    },
+    {
+      "id": "TutoSchemacraft_P8_D4",
+      "content": "可查看通过苦难与图式歪曲对敌方单位生效的效果。"
+    },
+    {
+      "id": "TutoSchemacraft_P8_T5",
+      "content": "E.G.O资源"
+    },
+    {
+      "id": "TutoSchemacraft_P8_D5",
+      "content": "战斗开始时，包括待命人格在内，对每个罪孽属性每2个技能可获得1个资源。战斗中根据技能属性也可相应获得资源。"
+    },
+    {
+      "id": "TutoSchemacraft_P9_T1",
+      "content": "人格面板"
+    },
+    {
+      "id": "TutoSchemacraft_P9_D1",
+      "content": "界面下方的人格面板中会依序显示出战人格触发的技能、待命的技能以及守备技能。"
+    },
+    {
+      "id": "TutoSchemacraft_P9_T2",
+      "content": "E.G.O使用"
+    },
+    {
+      "id": "TutoSchemacraft_P9_D2",
+      "content": "如果在E.G.O资源足够时通过人格面板选择使用E.G.O，系统会自动选定目标。"
+    },
+    {
+      "id": "TutoSchemacraft_P9_D3",
+      "content": "将E.G.O向上拖拽到敌方单位上时，即可直接指定该单位为目标。"
+    },
+    {
+      "id": "TutoSchemacraft_P9_D4",
+      "content": "将E.G.O向下拖拽即可切换为超频，此时可直接松手使用，或是拖拽至敌方单位上使用。"
+    },
+    {
+      "id": "TutoSchemacraft_P9_D5",
+      "content": "长按E.G.O后松开即可确定该E.G.O的信息。"
+    },
+    {
+      "id": "TutoSchemacraft_P10_T1",
+      "content": "战斗报告"
+    },
+    {
+      "id": "TutoSchemacraft_P10_D1",
+      "content": "战斗报告中记录了各阵营的体力变化，友方单位的平均理智值以及各罪人的战斗数据。"
+    },
+    {
+      "id": "TutoSchemacraft_P10_T2",
+      "content": "战斗后状态"
+    },
+    {
+      "id": "TutoSchemacraft_P10_D2",
+      "content": "战斗结束后，阵亡的人格会复活并完全恢复体力。理智值将延续至下一场战斗，理智值低于0时则会恢复至0。"
+    },
+    {
+      "id": "TutoSchemacraft_P10_T3",
+      "content": "重新挑战"
+    },
+    {
+      "id": "TutoSchemacraft_P10_D3",
+      "content": "各场战斗可在有限次数内重新挑战。重新挑战次数耗尽后再次失败，本次图式构筑则会终止。"
+    },
+    {
+      "id": "TutoSchemacraft_P11_T1",
+      "content": "战斗奖励：选择卡包"
+    },
+    {
+      "id": "TutoSchemacraft_P11_D1",
+      "content": "战斗胜利后，系统将提供3个卡包，可从中选择1个卡包并从中选择人格与E.G.O。"
+    },
+    {
+      "id": "TutoSchemacraft_P11_D2",
+      "content": "每个卡包都会显示必定出现的阵营或关键词，以及不同经费人格的出现概率。"
+    },
+    {
+      "id": "TutoSchemacraft_P11_T2",
+      "content": "替换卡包"
+    },
+    {
+      "id": "TutoSchemacraft_P11_D3",
+      "content": "消耗刷新次数即可将当前提供的卡包替换为可出现卡包列表中的其他卡包。"
+    },
+    {
+      "id": "TutoSchemacraft_P11_D4",
+      "content": "每次战斗胜利后都将获得刷新次数。也可通过休息的表象等节点获得额外次数。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_T1",
+      "content": "选择人格与E.G.O"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D1",
+      "content": "打开卡包后，可从提供的人格与E.G.O中选择指定数量并获取。消耗刷新次数即可重新抽取1张卡，每张卡仅能刷新1次。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_T2",
+      "content": "编队 / 替换 / 残片"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D2",
+      "content": "编队：可将未编入队伍的罪人人格编入队伍。如果已抵达编队人数上限，则需要选择人格移除。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D3",
+      "content": "替换：将已编入的罪人人格替换为所选人格。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D4",
+      "content": "残片：选择获得罪人残片而非人格。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_T3",
+      "content": "同步与残片"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D5",
+      "content": "选择和编队人格相同的人格时，可提升该人格同步等级。账号中未拥有的人格只能提升至3阶段同步。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D6",
+      "content": "罪人的残片达到所需数量后，该罪人的人格同步等级将上升1级。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_T4",
+      "content": "泛用残片 "
+    },
+    {
+      "id": "TutoSchemacraft_P12_D7",
+      "content": "抵达同步等级上限的罪人残片将转化为泛用残片。"
+    },
+    {
+      "id": "TutoSchemacraft_P12_T5",
+      "content": "E.G.O异想解析"
+    },
+    {
+      "id": "TutoSchemacraft_P12_D8",
+      "content": "E.G.O异想解析阶段与账号已拥有的E.G.O阶段相同。未拥有的E.G.O将默认为异想解析1阶段。"
+    },
+    {
+      "id": "TutoSchemacraft_P13_T1",
+      "content": "精锐遭遇战"
+    },
+    {
+      "id": "TutoSchemacraft_P13_D1",
+      "content": "通关精锐遭遇战后，除了卡包奖励外还可以选择1份精锐奖励。"
+    },
+    {
+      "id": "TutoSchemacraft_P13_D2",
+      "content": "人格替换：将已编入的罪人人格替换为系统提供的其他人格。 "
+    },
+    {
+      "id": "TutoSchemacraft_P13_D3",
+      "content": "人格出战：将提供的人格加入编队。"
+    },
+    {
+      "id": "TutoSchemacraft_P13_D4",
+      "content": "成长：选择编队中的1名罪人，并赋予残片。"
+    },
+    {
+      "id": "TutoSchemacraft_P13_D5",
+      "content": "拒绝：不领取精锐奖励，继续前进。"
+    },
+    {
+      "id": "TutoSchemacraft_P14_T1",
+      "content": "诱惑"
+    },
+    {
+      "id": "TutoSchemacraft_P14_D1",
+      "content": "在诱惑的表象中可以接受人格与E.G.O的提案。将所选人格加入编队或替换编队中现有的人格。"
+    },
+    {
+      "id": "TutoSchemacraft_P14_D2",
+      "content": "选择“拒绝”即可保持现有战斗编队。"
+    },
+    {
+      "id": "TutoSchemacraft_P14_D3",
+      "content": "一些提案需要消耗掷骰次数。剩余次数不足时也可以接受此类提案，但会相应地累计图式歪曲。"
+    },
+    {
+      "id": "TutoSchemacraft_P15_T1",
+      "content": "事件"
+    },
+    {
+      "id": "TutoSchemacraft_P15_D1",
+      "content": "在事件的表象中会根据情况提供多种选项。可选择其中1种效果。"
+    },
+    {
+      "id": "TutoSchemacraft_P15_D2",
+      "content": "可以选择直接退出，退出后将不会获得任何苦难。"
+    },
+    {
+      "id": "TutoSchemacraft_P15_T2",
+      "content": "苦难"
+    },
+    {
+      "id": "TutoSchemacraft_P15_D3",
+      "content": "选项中的苦难会增加敌方单位的体力或造成的伤害量，并且会累加至图式构筑结束。"
+    },
+    {
+      "id": "TutoSchemacraft_P16_T1",
+      "content": "休息"
+    },
+    {
+      "id": "TutoSchemacraft_P16_D1",
+      "content": "在休息的表象中可以选择获得1种效果，如增加刷新次数，提升同步等级或获得额外的掷骰次数。"
+    },
+    {
+      "id": "TutoSchemacraft_P16_T2",
+      "content": "使用泛用残片"
+    },
+    {
+      "id": "TutoSchemacraft_P16_D2",
+      "content": "可以通过使用泛用残片提升所选人格的同步等级。可提升的上限会随着图式进程提高。"
+    },
+    {
+      "id": "TutoSchemacraft_P17_T1",
+      "content": "最终战斗结果"
+    },
+    {
+      "id": "TutoSchemacraft_P17_D1",
+      "content": "图示构筑结束后，可以在此确认图式进程以及战斗次数，参与人格的伤害记录以及奖励记录。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_T1",
+      "content": "图式构筑通行证"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D1",
+      "content": "在图式构筑中的进程越深入，可获得的通行证经验越多。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D2",
+      "content": "通行证奖励仅可在规定期限内领取。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D3",
+      "content": "每周可获得的通行证经验设有上限。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D4",
+      "content": "每周重置后，正在进行中的图式构筑也将终止，请留意。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D6",
+      "content": "到达目前解锁的最高等级后，直到下一阶段开放前都无法通过游玩图式构筑获得更多通行证经验。"
+    },
+    {
+      "id": "TutoSchemacraft_P18_T2",
+      "content": "成就"
+    },
+    {
+      "id": "TutoSchemacraft_P18_D5",
+      "content": "成就将在未来实装。"
     }
   ]
 }

@@ -2187,6 +2187,22 @@
     {
       "id": "introduce_sentence_274",
       "content": "由无法守护的{0}磨砺而成的这柄剑……"
+    },
+    {
+      "id": "introduce_word_275",
+      "content": "欲望"
+    },
+    {
+      "id": "introduce_sentence_275",
+      "content": "沉溺于{0}之中。"
+    },
+    {
+      "id": "introduce_word_276",
+      "content": "线"
+    },
+    {
+      "id": "introduce_sentence_276",
+      "content": "啊啊，你想纺{0}吗？"
     }
   ]
 }

@@ -357,7 +357,7 @@
                   "desc": "[OnSucceedAttack] 使自身的混乱阈值后移8"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次(使目标的[Laceration]层数减少1层)"
+                  "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次(使其[Laceration]层数减少1层)"
                 }
               ]
             }

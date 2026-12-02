@@ -5,6 +5,10 @@
       "content": "基础设置"
     },
     {
+      "id": "mainui_settings_ego_fast_forward_speed",
+      "content": "E.G.O快进时的播放速度"
+    },
+    {
       "id": "mainui_settings_graphic",
       "content": "图像"
     },

@@ -1586,7 +1586,7 @@
         {
           "level": 1,
           "name": "后巷规矩",
-          "desc": "[DuelCounter]\n若黑云会 副会长 以实玛利在场，则触发以下效果\n- 使本技能的所有硬币转化为[SuperCoin]\n- 拼点失败时，使本技能的最终威力+3\n[WhenUse] 若自身带有[CloudWall]，则使本技能所有重复使用效果无条件生效",
+          "desc": "[DuelCounter]\n若黑云会 副组长 以实玛利在场，则触发以下效果\n- 使本技能的所有硬币转化为[SuperCoin]\n- 拼点失败时，使本技能的最终威力+3\n[WhenUse] 若自身带有[CloudWall]，则使本技能所有重复使用效果无条件生效",
           "coinlist": [
             {
               "coindescs": [
@@ -1606,7 +1606,7 @@
         {
           "level": 4,
           "name": "后巷规矩",
-          "desc": "[DuelCounter]\n若黑云会 副会长 以实玛利在场，则触发以下效果\n- 使本技能的所有硬币转化为[SuperCoin]\n- 拼点失败时，使本技能的最终威力<style=\"highlight\">+4\n目标每带有1种负面状态，使本技能造成的伤害+10%(最多+100%)</style>\n[WhenUse] 若自身带有[CloudWall]，则使本技能所有重复使用效果无条件生效",
+          "desc": "[DuelCounter]\n若黑云会 副组长 以实玛利在场，则触发以下效果\n- 使本技能的所有硬币转化为[SuperCoin]\n- 拼点失败时，使本技能的最终威力<style=\"highlight\">+4\n目标每带有1种负面状态，使本技能造成的伤害+10%(最多+100%)</style>\n[WhenUse] 若自身带有[CloudWall]，则使本技能所有重复使用效果无条件生效",
           "coinlist": [
             {
               "coindescs": [
@@ -3173,7 +3173,7 @@
         {
           "level": 2,
           "name": "经纱要如何，纬纱就这样",
-          "desc": "<style=\"highlight\">自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)</style>\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2x(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]",
+          "desc": "<style=\"highlight\">自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)</style>\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2×(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -3210,7 +3210,7 @@
         {
           "level": 4,
           "name": "经纱要如何，纬纱就这样",
-          "desc": "自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2x(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]\n<style=\"highlight\">[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1</style>",
+          "desc": "自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2×(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]\n<style=\"highlight\">[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1</style>",
           "coinlist": [
             {
               "coindescs": [

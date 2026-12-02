@@ -299,6 +299,14 @@
     {
       "id": "OnBattleEnd",
       "name": "[战斗结束]"
+    },
+    {
+      "id": "SynergyActivationConditions",
+      "name": "[触发条件]"
+    },
+    {
+      "id": "SynergyActivationEffect",
+      "name": "[触发效果]"
     }
   ]
 }

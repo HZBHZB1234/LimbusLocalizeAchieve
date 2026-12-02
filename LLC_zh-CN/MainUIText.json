@@ -386,7 +386,7 @@
     },
     {
       "id": "mainui_battle_pass_exp",
-      "content": "战斗通行证经验值"
+      "content": "战斗通行证经验"
     },
     {
       "id": "mainui_enforce_ticket",
@@ -698,7 +698,7 @@
     },
     {
       "id": "mainui_user_exp",
-      "content": "经理经验值"
+      "content": "经理经验"
     },
     {
       "id": "mainui_chapter_progress",
@@ -1778,7 +1778,7 @@
     },
     {
       "id": "mainui_ask_use_personality_level_ticket_disadvantage",
-      "content": "在您当前的故事进度使用本张票券\n将使您选择的人格提升等级至{1}而非{0}，\n且可能造成大量的经验值损失。\n\n您确定要使用本张票券吗？"
+      "content": "在您当前的故事进度使用本张票券\n将使您选择的人格提升等级至{1}而非{0}，\n且可能造成大量的经验损失。\n\n您确定要使用本张票券吗？"
     },
     {
       "id": "mainui_exp_dungeon_7_title",

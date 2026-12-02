@@ -3300,6 +3300,317 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1121701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "搏动之线",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位恢复其体力上限10%的体力(每回合最多1次)\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2×(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "搏动之线",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位恢复其体力上限10%的体力(每回合最多1次)\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限2×(5-现存[ChargeRougeAlly]层数)%的体力并使自身获得至5层[ChargeRougeAlly]\n<style=\"highlight\">[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "搏动之线",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位恢复其体力上限10%的体力(每回合最多1次)\n[WhenUse] 若自身的[ChargeRougeAlly]层数低于5层，则消耗自身体力上限(2×(5-现存[ChargeRougeAlly]层数))%的体力并使自身获得至5层[ChargeRougeAlly]\n<style=\"highlight\">[WhenUse] 自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)</style>\n[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "将愿望与欲望纺为一束",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位获得4层[Charge](每回合最多1次)\n[StartBattle] 使包括自身在内属于红派或装备了色欲技能的全体友方人格获得1层[AttackUp](每回合最多1次)\n\n[WhenUse] 消耗自身4层[ChargeRougeAlly]并使本技能的最终威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "将愿望与欲望纺为一束",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位获得4层[Charge](每回合最多1次)\n[StartBattle] 使包括自身在内属于红派或装备了色欲技能的全体友方人格获得1层[AttackUp](每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 目标每带有6级[Laceration]强度，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 消耗自身4层[ChargeRougeAlly]并使本技能的最终威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "将愿望与欲望纺为一束",
+          "desc": "[StartBattle] 使带有[RougeGregLink]的友方单位获得4层[Charge](每回合最多1次)\n[StartBattle] 使包括自身在内属于红派或装备了色欲技能的全体友方人格获得1层[AttackUp](每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+2)</style>\n[WhenUse] 目标每带有6级[Laceration]强度，使本技能的硬币威力+1(最多+2)\n[WhenUse] 消耗自身4层[ChargeRougeAlly]并使本技能的最终威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeRougeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "炫目缠绕之线",
+          "desc": "[StartBattle] 使自身与带有[RougeGregLink]的友方单位获得2层[AttackUp]\n[StartBattle] 使带有[RougeGregLink]的友方单位获得2层[Enhancement]与3层[RougeGregAutoHeal](每回合最多2次)\n- 若该友方单位属于红派，则额外使其获得2层[AttackDmgUp]\n\n[WhenUse] 若自身的[ChargeRougeAlly]强度不低于2级，则使本技能的最终威力+1\n[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1\n[WhenUse] 自身每带有1层[RougeGregWarmUp]，使本技能造成的伤害+30%\n\n[EndSkill] 消耗自身最多15层[ChargeRougeAlly]并使带有[RougeGregLink]的友方单位获得层数相当于消耗量的[Charge]\n- 若该效果使目标获得了超过最大值的[Charge]层数，则使其恢复其体力上限(溢出[Charge]层数)%的体力",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[DefenseDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "炫目缠绕之线",
+          "desc": "[StartBattle] 使自身与带有[RougeGregLink]的友方单位获得2层[AttackUp]\n[StartBattle] 使带有[RougeGregLink]的友方单位获得2层[Enhancement]与3层[RougeGregAutoHeal](每回合最多2次)\n- 若该友方单位属于红派，则额外使其获得2层[AttackDmgUp]\n\n[WhenUse] 自身每带有2级[ChargeRougeAlly]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 目标每带有6级[Laceration]强度，使本技能的硬币威力+1(最多+2)\n[WhenUse] 自身每带有1层[RougeGregWarmUp]，使本技能造成的伤害+30%\n\n[EndSkill] 消耗自身最多15层[ChargeRougeAlly]并使带有[RougeGregLink]的友方单位获得层数相当于消耗量的[Charge]\n- 若该效果使目标获得了超过最大值的[Charge]层数，则使其恢复其体力上限(溢出[Charge]层数)%的体力",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeRougeAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[DefenseDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "绞线",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\n指定友方单位时，本技能[CantDuel]\n\n[StartBattle] 使自身获得2层[RougeGregAutoHeal](每回合最多1次)\n[StartBattle] 使自身获得4层[ChargeRougeAlly](每回合最多2次)\n[StartBattle] 若指定友方单位，则对目标友方单位使用“系结”(每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "绞线",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\n指定友方单位时，本技能[CantDuel]\n\n[StartBattle] 使自身获得2层[RougeGregAutoHeal](每回合最多1次)\n<style=\"highlight\">[StartBattle] 使包括自身在内装备了色欲技能的全体友方人格获得2层[Charge](每回合最多1次)</style>\n[StartBattle] 使自身获得4层[ChargeRougeAlly](每回合最多2次)\n[StartBattle] 若指定友方单位，则对目标友方单位使用“系结”(每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "系结",
+          "desc": "[CantIdentify]\n[CantDuel]\n本技能适用于以下效果\n- 不会触发守备技能\n- 不会因外部效果而重复使用\n- 攻击不会命中\n\n[BeforeUse] 若目标为友方单位，则改变自身的“线”\n- [RougeGregRed]→[RougeGregYellow]\n- [RougeGregYellow]→[RougeGregBlue]\n- [RougeGregBlue]→[RougeGregRed]\n\n[WhenUse] 若自身未带有线，则使自身获得[RougeGregRed]\n\n[EndSkill] 若目标为友方单位，则使其获得[RougeGregLink]并根据自身当前带有的线触发以下效果\n- [RougeGregRed]：使目标获得6层[Charge]\n- [RougeGregYellow]：使目标获得1层[Enhancement]与1层[AttackDmgUp]\n- [RougeGregBlue]：使自身与目标恢复各自体力上限15%的体力",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1121706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "纺出",
+          "desc": "[CantDuel]\n\n本技能命中时，使自身恢复体力上限8%的体力(每枚硬币最多1次)\n\n[WhenUse] 使自身获得3层[ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Laceration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身5层[ChargeRougeAlly]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

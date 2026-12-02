@@ -310,7 +310,7 @@
     },
     {
       "id": "MirrorWorld_Story_Title_P11208",
-      "content": "黑云会 副会长，格里高尔的故事"
+      "content": "黑云会 副组长，格里高尔的故事"
     },
     {
       "id": "MirrorWorld_Story_Title_P10308",
@@ -466,7 +466,7 @@
     },
     {
       "id": "MirrorWorld_Story_Title_P10811",
-      "content": "黑云会 副会长，以实玛利的故事"
+      "content": "黑云会 副组长，以实玛利的故事"
     },
     {
       "id": "MirrorWorld_Story_Title_P10712",
@@ -731,6 +731,14 @@
     {
       "id": "MirrorWorld_Story_Title_P11017",
       "content": "楔子事务所 收尾人，辛克莱的故事"
+    },
+    {
+      "id": "MirrorWorld_Story_Title_P10117",
+      "content": "高级定制::黑派 B3F 干燥室，李箱的故事"
+    },
+    {
+      "id": "MirrorWorld_Story_Title_P11217",
+      "content": "高级定制::红派 B2F 线团之巢，格里高尔的故事"
     }
   ]
 }

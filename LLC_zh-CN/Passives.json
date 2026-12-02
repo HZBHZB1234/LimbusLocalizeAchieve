@@ -3295,7 +3295,7 @@
     {
       "id": 1081602,
       "name": "进入更衣室…",
-      "desc": "本场战斗中，每当自身累计消耗10层[ChargeRougeAlly]时，使自身增加1级[ChargeRougeAlly]强度\n\n自身基础技能的消耗体力的效果不会使自身陷入混乱或使自身的体力低于1点\n(现存体力为1点时，自身基础技能的消耗体力的效果也可触发)\n\n本场战斗中，自身受到使自身体力降至0点的伤害时，无视该伤害，并立即使自身获得2层[RougeIshmaelCocoon]并进入[RougeIshmaelCocoon]状态(每场战斗最多1次)\n- 若自身通过自身的守备技能效果进入[RougeIshmaelCocoon]状态，则以上效果在本场战斗中不会触发\n\n自身进入[RougeIshmaelCocoon]状态时，使自身获得相当于自身体力上限的护盾\n- 通过该效果获得的护盾不会在回合结束时解除\n- 自身解除[RougeIshmaelCocoon]状态时，解除以上效果获得的护盾\n\n自身处于[RougeIshmaelCocoon]状态时，仅可使用技能“顺从那声音，我欣然地深入我之中”(无法使用E.G.O技能)\n\n回合结束时，若自身的[RougeIshmaelCocoon]层数为0层，则解除[RougeIshmaelCocoon]状态并进入[RougeIshmaelEclose]状态，使自身获得5层[ChargeRougeAlly]",
+      "desc": "本场战斗中，每当自身累计消耗10层[ChargeRougeAlly]时，使自身增加1级[ChargeRougeAlly]强度\n\n自身基础技能的体力减少效果不会使自身陷入混乱或使自身的体力低于1点\n(现存体力为1点时，自身基础技能的消耗体力的效果也可触发)\n\n本场战斗中，自身受到使自身体力降至0点的伤害时，无视该伤害，并立即使自身获得2层[RougeIshmaelCocoon]并进入[RougeIshmaelCocoon]状态(每场战斗最多1次)\n- 若自身通过自身的守备技能效果进入[RougeIshmaelCocoon]状态，则以上效果在本场战斗中不会触发\n\n自身进入[RougeIshmaelCocoon]状态时，使自身获得相当于自身体力上限的护盾\n- 通过该效果获得的护盾不会在回合结束时解除\n- 自身解除[RougeIshmaelCocoon]状态时，解除以上效果获得的护盾\n\n自身处于[RougeIshmaelCocoon]状态时，仅可使用技能“顺从那声音，我欣然地深入我之中”(无法使用E.G.O技能)\n\n回合结束时，若自身的[RougeIshmaelCocoon]层数为0层，则解除[RougeIshmaelCocoon]状态并进入[RougeIshmaelEclose]状态，使自身获得5层[ChargeRougeAlly]",
       "flavor": "我要换件衣服，变得更像我自己！"
     },
     {
@@ -3554,6 +3554,51 @@
       "name": "配合步调",
       "desc": "回合结束时，下回合使速度值最低的1名友方人格获得1层[Agility](优先使属于收尾人的人格获得)\n- 若该友方人格属于收尾人，则改为下回合使其获得1层[Agility]与1层[AttackUp]",
       "summary": "下回合使速度值最低的友方单位获得[Agility]\n若该友方单位属于收尾人，则改为使其获得[Agility]与[AttackUp]"
+    },
+    {
+      "id": 1011701,
+      "name": "赎罪性压花",
+      "desc": "若自身的[ChargeNoirAlly]强度不低于3级，则自身基础攻击技能使用时，使该技能的最后一枚硬币转化为[SuperCoin]\n\n每通过[MoreJoesu]获得1发[BulletJoesu]，使自身恢复体力上限2%的体力(每回合最多10%)\n- 若该效果恢复了超过自身体力上限的体力，则下回合使自身获得相当于溢出恢复量的护盾"
+    },
+    {
+      "id": 1011702,
+      "name": "原罪性生皮批发",
+      "desc": "常驻效果：关卡开始时带有6发[BulletJoesu]\n\n回合结束时，若自身的[BulletJoesu]数低于6发，则使自身[MoreJoesu]\n\n消耗[BulletJoesu]的硬币开始时，若自身[BulletJoesu]不足，则受到自身体力上限(缺少的[BulletJoesu]数×3)%的体力伤害(包括护盾伤害)并使自身获得缺少的[BulletJoesu]\n- 该效果不会使自身陷入混乱或使自身的体力低于1点\n\n本场战斗中，每当自身累计消耗10层[ChargeNoirAlly]时，使自身增加1级[ChargeNoirAlly]强度"
+    },
+    {
+      "id": 1011703,
+      "name": "制革厂规则",
+      "desc": "回合开始时，若没有敌方单位带有3层[RuleViolation]，则随机对装备了攻击技能的1名敌方单位施加以下1种规则(若是集中遭遇战，则改为随机对部位施加)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\n优先对自身最后指定为主要目标攻击的敌方单位施加规则，若没有对应的敌方单位或该敌方单位阵亡，则优先对本体体力上限最高的敌方单位施加(不包括无法指定为目标的敌方单位)\n\n满足以下条件时，使自身获得1层[RuleSanction]与4层[ChargeNoirAlly]\n- 目标违反自身施加的规则时\n- 回合开始时，有敌方单位带有3层[RuleViolation]时\n\n若自身的[RuleSanction]层数不低于3层，则自身的基础攻击技能结束时，对场上[RuleViolation]层数最高的敌方单位使用“惩罚 抛光 完成”进行单方面攻击(每回合最多1次，若是集中遭遇战，则改为以部位判定)"
+    },
+    {
+      "id": 1011711,
+      "name": "赎罪性压花",
+      "desc": "若自身的[ChargeNoirAlly]强度不低于3级，则自身基础攻击技能使用时，使该技能的最后一枚硬币转化为[SuperCoin]\n\n每通过[MoreJoesu]获得1发[BulletJoesu]，使自身恢复体力上限<style=\"highlight\">4%</style>的体力(每回合最多<style=\"highlight\">20%</style>)\n- 若该效果恢复了超过自身体力上限的体力，则下回合使自身获得相当于溢出恢复量的护盾"
+    },
+    {
+      "id": 1011721,
+      "name": "规则与法则的区别",
+      "desc": "战斗结束时，使[Charge]层数最低的1名友方[PersonalityCharge]获得1层[Charge](若该友方人格属于西西弗，则改为获得2层[Charge])\n- 目标不包括固定强度的特殊[Charge]"
+    },
+    {
+      "id": 1121701,
+      "name": "那就转动纺车吧",
+      "desc": "战斗开始时，使自身获得1层[RougeGregAutoHeal]\n战斗开始时，使自身获得(色欲共鸣数)层[ChargeRougeAlly](最多7层)"
+    },
+    {
+      "id": 1121702,
+      "name": "新传来的赤红之声",
+      "desc": "本场战斗中，每当自身累计消耗10层[ChargeRougeAlly]时，使自身增加1级[ChargeRougeAlly]强度\n\n若高级定制::红派 赤红之神 辛克莱人格在场，则使其获得1层[GoldBuffet]\n\n回合开始时，若自身的[RougeGregWarmUp]层数为最大值，则使友方高级定制::红派 赤红之神 辛克莱人格在带有[TransformSinclair]时获得以下效果(每场战斗最多1次)\n\n- 获得1层[RougeFamilySinclair]\n- 最大[ChargeRougeAlly]层数+5\n- 使用技能“贪求(la voracité)”或“阉割(la castration)”前，使自身获得5层[ChargeRougeAlly]"
+    },
+    {
+      "id": 1121703,
+      "name": "错综交缠的线团",
+      "desc": "自身基础技能的体力减少效果不会使自身陷入混乱或使自身的体力低于1点(自身体力为1点时，自身基础技能消耗体力的效果也可触发)\n\n带有[RougeGregLink]的友方单位对敌方单位使用的色欲技能攻击后，对该攻击的主要目标使用技能“纺出”(每回合最多1次)\n- 若主要目标阵亡，则随机对敌方单位使用\n- 通过该效果使用技能“纺出”时，使自身获得1层[RougeGregWarmUp]"
+    },
+    {
+      "id": 1121721,
+      "name": "层层缝纫",
+      "desc": "战斗开始时，使现存体力比例最低的1名友方单位获得1层[RougeGregAutoHeal]"
     }
   ]
 }
