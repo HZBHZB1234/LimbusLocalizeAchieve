@@ -2187,6 +2187,46 @@
     {
       "id": "introduce_sentence_274",
       "content": "This sword, sharpened with unkept {0}..."
+    },
+    {
+      "id": "introduce_word_275",
+      "content": "Desire"
+    },
+    {
+      "id": "introduce_sentence_275",
+      "content": "{0} has completely occupied my interest."
+    },
+    {
+      "id": "introduce_word_276",
+      "content": "Thread"
+    },
+    {
+      "id": "introduce_sentence_276",
+      "content": "So, got (some) {0}(s) you want spun?"
+    },
+    {
+      "id": "introduce_word_277",
+      "content": "Death Poem"
+    },
+    {
+      "id": "introduce_sentence_277",
+      "content": "My lord wishes to hear your {0}."
+    },
+    {
+      "id": "introduce_word_278",
+      "content": "Rambling Drunkard"
+    },
+    {
+      "id": "introduce_sentence_278",
+      "content": "Never seen a {0} well and truly in the gourd?"
+    },
+    {
+      "id": "introduce_word_279",
+      "content": "Cloud"
+    },
+    {
+      "id": "introduce_sentence_279",
+      "content": "If no {0} will harbor this tarnished blood..."
     }
   ]
 }

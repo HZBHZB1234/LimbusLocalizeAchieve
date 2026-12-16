@@ -636,7 +636,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantDuel]\nIgnores the target's Defense Skill\nThis Skill does not hit an enemy\n[EndSkill] Gain [DragonLance]",
           "coinlist": [
@@ -651,7 +651,7 @@
         },
         {
           "level": 3,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantDuel]\nIgnores the target's Defense Skill\nThis Skill does not hit an enemy\n[EndSkill] Gain [DragonLance]<style=\"highlight\"></style>",
           "coinlist": [
@@ -666,7 +666,7 @@
         },
         {
           "level": 4,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantDuel]\nIgnores the target's Defense Skill\nThis Skill does not hit an enemy\n[EndSkill] Gain [DragonLance]<style=\"highlight\"></style>",
           "coinlist": [
@@ -686,7 +686,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Tears of the Tarnished Blood - The End [終]",
+          "name": "Tears of the Tarnished Blood - The End [汚血泣淚 - 終]",
           "abName": "Yinglong",
           "desc": "This Skill does not consume E.G.O Resources\n[CantDuel]\nDeal +2% damage for every [DragonLance] on self (max 6%)\nDeal +4% damage for every [CondensedBlood] on self (max 20%)\n[WhenUse] If main target has 5+ [Burst], Coin Power +1\n[WhenUse] At 3+ [CondensedBlood], Atk Weight +1 and Base Power +1\n[EndSkill] Remove [DragonLance] and [CondensedBlood] from self, then dies",
           "coinlist": [
@@ -722,7 +722,7 @@
         },
         {
           "level": 3,
-          "name": "Tears of the Tarnished Blood - The End [終]",
+          "name": "Tears of the Tarnished Blood - The End [汚血泣淚 - 終]",
           "abName": "Yinglong",
           "desc": "This Skill does not consume E.G.O Resources\n[CantDuel]\nDeal <style=\"highlight\">+3%</style> damage for every [DragonLance] on self (max <style=\"highlight\">9%</style>)\nDeal <style=\"highlight\">+6%</style> damage for every [CondensedBlood] on self (max <style=\"highlight\">30%</style>)\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 5 [Burst] on main target (max 2)</style>\n[WhenUse] At 3+ [CondensedBlood], Atk Weight +1 and Base Power +1\n<style=\"highlight\">- At 4+ [CondensedBlood], Atk Weight +2 and Base Power +2 instead</style>\n[EndSkill] Remove [DragonLance] and [CondensedBlood] from self, then dies",
           "coinlist": [
@@ -758,7 +758,7 @@
         },
         {
           "level": 4,
-          "name": "Tears of the Tarnished Blood - The End [終]",
+          "name": "Tears of the Tarnished Blood - The End [汚血泣淚 - 終]",
           "abName": "Yinglong",
           "desc": "This Skill does not consume E.G.O Resources\n[CantDuel]\nDeal +3% damage for every [DragonLance] on self (max 9%)\nDeal +6% damage for every [CondensedBlood] on self (max 30%)\n[WhenUse] Coin Power +1 for every 5 [Burst] on main target (max <style=\"highlight\">3</style>)\n[WhenUse] At 3+ [CondensedBlood], Atk Weight +1 and Base Power +1\n- At 4+ [CondensedBlood], Atk Weight +2 and Base Power +2 instead\n<style=\"highlight\">- At 5+ [CondensedBlood], Atk Weight +3 and Base Power +3 instead</style>\n[EndSkill] Remove [DragonLance] and [CondensedBlood] from self, then dies",
           "coinlist": [
@@ -799,7 +799,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantIdentify]\nTargets Randomly\n[BeforeAttack] At 4+ highest Reson., Atk Weight +1\n[BeforeAttack] -2 Base Power for every Cracked Coin (max -8)\n[EndSkill] Gain [DragonLance]",
           "coinlist": [
@@ -838,7 +838,7 @@
         },
         {
           "level": 3,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantIdentify]\nTargets Randomly\n[BeforeAttack] At 4+ highest Reson., Atk Weight +1\n[BeforeAttack] -2 Base Power for every Cracked Coin (max -8)\n[EndSkill] Gain [DragonLance]<style=\"highlight\"></style>",
           "coinlist": [
@@ -886,7 +886,7 @@
         },
         {
           "level": 4,
-          "name": "Tears of the Tarnished Blood - Inception [始]",
+          "name": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
           "abName": "Yinglong",
           "desc": "[CantIdentify]\nTargets Randomly\n[BeforeAttack] At 4+ highest Reson., Atk Weight +1\n<style=\"highlight\">- At 6+ highest Reson., Atk Weight +2 instead</style>\n[BeforeAttack] -2 Base Power for every Cracked Coin (max -8)\n[EndSkill] Gain [DragonLance]",
           "coinlist": [
@@ -1318,7 +1318,7 @@
           "level": 1,
           "name": "The Sword Sharpened with Tears",
           "abName": "The Knight of Despair",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +20% damage for every [DespairKnightEGOSword] on self\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is [PersonalityBreath] or [PersonalityCharge] Identity, apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +20% damage for every [DespairKnightEGOSword] on self\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is a [PersonalityBreath] or a [PersonalityCharge], apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]",
           "coinlist": [
             {
               "coindescs": [
@@ -1340,7 +1340,7 @@
           "level": 3,
           "name": "The Sword Sharpened with Tears",
           "abName": "The Knight of Despair",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +<style=\"highlight\">30</style>% damage for every [DespairKnightEGOSword] on self\n<style=\"highlight\">Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)</style>\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is [PersonalityBreath] or [PersonalityCharge] Identity, apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]\n<style=\"highlight\">- Heal 15 SP on target and self</style>",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +<style=\"highlight\">30</style>% damage for every [DespairKnightEGOSword] on self\n<style=\"highlight\">Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)</style>\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is a [PersonalityBreath] or a [PersonalityCharge], apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]\n<style=\"highlight\">- Heal 15 SP on target and self</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1362,7 +1362,7 @@
           "level": 4,
           "name": "The Sword Sharpened with Tears",
           "abName": "The Knight of Despair",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +<style=\"highlight\">50</style>% damage for every [DespairKnightEGOSword] on self\nDeal +<style=\"highlight\">50</style>% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is [PersonalityBreath] or [PersonalityCharge] Identity, apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]\n- Heal 15 SP on target and self\n<style=\"highlight\">- Remove 1 random removable negative effect applied on target</style>",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\nDeal +<style=\"highlight\">50</style>% damage for every [DespairKnightEGOSword] on self\nDeal +<style=\"highlight\">50</style>% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[BeforeAttack] Deal +1% damage for every 20 [DespairKnightEGOMind] on self\n[BeforeAttack] If target is an enemy, Atk Weight +2\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] Gain +6 [Charge] Count\n[BeforeAttack] At 999 [DespairKnightEGOMind], consume all [DespairKnightEGOMind] Stacks to gain 1 [CriticalDamageUp] next turn\n\n[EndSkill] Gain 1 [DespairKnightEGOSword]\n[EndSkill] Gain 100 [DespairKnightEGOMind]\n\n[EndSkill] If target is an ally:\n- If target is a [PersonalityBreath] or a [PersonalityCharge], apply 2 [AttackDmgUp]\n- Apply 5 [Breath] Potency\n- Apply +3 [Breath] Count on target\n- Apply +6 [Charge] Count on target\n- Apply Shield equal to 20% of this unit's max HP\n- Apply [DespairKnightEGOProtect]\n- Heal 15 SP on target and self\n<style=\"highlight\">- Remove 1 random removable negative effect applied on target</style>",
           "coinlist": [
             {
               "coindescs": [
