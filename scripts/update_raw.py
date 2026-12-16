@@ -25,9 +25,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sync_lib as sl  # noqa: E402
 
 DEFAULT_STATUS_URL = "https://limbus.lcta.top/api/status"
+# 2026-11-26 版起 zip 位于游戏的 _localizeDataPath（Assets/Resources_moved/Localize）下,
+# 旧路径 Assets/LocalizePatch/localize_{lang}.zip 在新 token 上 404。
 DEFAULT_URL_TEMPLATE = (
     "https://downloadcommon.limbuscompanycdn.org/"
-    "{token}/Assets/LocalizePatch/localize_{lang}.zip"
+    "{token}/Assets/Resources_moved/Localize/localize_{lang}.zip"
 )
 LANG_DIRS = {"en": "EN", "jp": "JP", "kr": "KR"}
 STATE_REL = Path(".github/state/raw_state.json")
