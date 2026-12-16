@@ -95,7 +95,7 @@
     {
       "id": 9312,
       "name": "清酒酒壶",
-      "desc": "拥有使单位增加[Breath]强度或获得[Breath]层数的攻击技能的人格暴击命中时，下回合使其获得1层[CriticalDamageUp](每回合每名人格最多1次)\n- 若该技能为增加I[Burst]强度或施加[Burst]层数的技能，则改为获得2层[CriticalDamageUp]\n\n[<noparse>醉手夜客</noparse> 辛克莱专属]\n在本场战斗中首次登场时，使自身获得1层[DrunkAwakeningAlly](每场战斗最多1次)\n\n若自身的[SipOfAlcoholAlly]层数不低于4层，则使自身受到的伤害-20%\n\n对带有的[Burst]强度不低于15级的敌方单位使用的基础攻击技能的最终威力+(8/硬币数)(最少+1，向下取整)",
+      "desc": "拥有使单位增加[Breath]强度或获得[Breath]层数的攻击技能的人格暴击命中时，下回合使其获得1层[CriticalDamageUp](每回合每名人格最多1次)\n- 若该技能为增加[Burst]强度或施加[Burst]层数的技能，则改为获得2层[CriticalDamageUp]\n\n[<noparse>醉手夜客</noparse> 辛克莱专属]\n在本场战斗中首次登场时，使自身获得1层[DrunkAwakeningAlly](每场战斗最多1次)\n\n若自身的[SipOfAlcoholAlly]层数不低于4层，则使自身受到的伤害-20%\n\n对带有的[Burst]强度不低于15级的敌方单位使用的基础攻击技能的最终威力+(8/硬币数)(最少+1，向下取整)",
       "simpleDesc": [
         {
           "abilityID": 9312,
