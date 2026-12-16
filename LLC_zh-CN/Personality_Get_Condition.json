@@ -1479,6 +1479,22 @@
     {
       "id": "11217_getCondition_gacksung",
       "content": "高级定制::红派 B2F 线团之巢 格里高尔 3阶段同步完成"
+    },
+    {
+      "id": "10516_getCondition_normal",
+      "content": "黑兽 - 巳 魁首 默尔索 获得时"
+    },
+    {
+      "id": "10516_getCondition_gacksung",
+      "content": "黑兽 - 巳 魁首 默尔索 3阶段同步完成"
+    },
+    {
+      "id": "11018_getCondition_normal",
+      "content": "醉手夜客 辛克莱 获得时"
+    },
+    {
+      "id": "11018_getCondition_gacksung",
+      "content": "醉手夜客 辛克莱 3阶段同步完成"
     }
   ]
 }

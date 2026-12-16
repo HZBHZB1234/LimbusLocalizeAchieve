@@ -183,6 +183,109 @@
           "simpleDesc": "消耗E.G.O资源并使3技能与E.G.O技能<noparse>造成的伤害增加</noparse>"
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "逆鳞：葬花楔",
+      "desc": "[第1顺位人格专属]\n关卡开始时，使自身获得1层[YesDragonGift]\n\n根据该人格已失去体力比例，相应使其<noparse>造成的伤害增加</noparse>\n(每失去1%的已失去体力，造成的伤害+1%)\n\n该人格受到使其体力降至0点的伤害时，该回合其体力不会低于1点，解除其因受到伤害而陷入的混乱，并使其获得其体力上限50%的护盾(每场战斗最多1次，不包括强制混乱)\n- 通过该效果获得的护盾不会在回合结束时解除\n- 该效果触发时，解除[YesDragonGift]\n\n若目标为鸿园的君主 鸿璐，则回合开始时使其获得1层[YesDragonHostility](每回合最多1层)\n\n带有[YesDragonHostility]的人格受到敌方单位攻击时，解除该人格的[YesDragonHostility]并在本回合内使全体友方单位技能的最终威力+2，造成的伤害+20%",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "获得[YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "根据已失去体力比例，相应使<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "体力不会低于1点，获得护盾"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "鸿园的君主 鸿璐获得[YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "全体友方单位技能的最终威力与<noparse>造成的伤害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "儿童用剪刀",
+      "desc": "回合开始时最先编入的友方单位进行拼点时每有1枚硬币被摧毁，使该技能的拼点威力+2(最多+10)\n\n回合开始时最先编入的友方单位的被摧毁的不可摧毁的硬币攻击开始时，使其最终威力+2，造成的伤害+50%",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "根据被摧毁的硬币数，相应使<noparse>拼点威力增加</noparse>"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "被摧毁的不可摧毁的硬币最终威力与<noparse>造成的伤害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "空置的刀架",
+      "desc": "回合开始时，若属于蜘蛛巢的人格不低于5名，则触发该效果(以编队人员为基准)\n\n使友方单位造成的斩击伤害+20%\n\n若该友方单位属于蜘蛛巢，则使其\n- 1技能的拼点威力+1\n- 2技能的基础威力+1\n- 3技能的硬币威力+(3/硬币数)(最少+1，向下取整)\n\n[蜘蛛巢 子辈专属]\n编入与自身属于同一手指的父辈时，使自身3技能的最终威力+2，造成的伤害+20%(包括阵亡人格；不包括E.G.O技能)\n\n[蜘蛛巢 父辈专属]\n编入与自身属于同一手指的子辈时，使自身3技能造成的伤害+40%(包括阵亡人格；不包括不包括E.G.O技能)\n\n[蜘蛛巢之刃 良秀专属]\n若没有友方单位存活，则使自身技能造成的伤害+40%\n空间斩-残的最后一枚硬币命中时，对目标造成该硬币最终伤害量40%的斩击伤害",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "友方单位<noparse>造成的斩击伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "1、2、3技能的<noparse>威力增加</noparse>"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "3技能的最终威力与<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "3技能<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "技能<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "根据最终伤害量相应造成斩击伤害"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "循环式随机奖励装置",
+      "desc": "回合开始时，获得(当前回合数+当前阶层数)层[RailWayTwoGift]，[RailWayTwoGift]效果随机适用于以下1种效果(最多15次)\n- 造成的暴怒伤害+10%\n- 造成的色欲伤害+10%\n- 造成的怠惰伤害+10%\n- 造成的暴食伤害+10%\n- 造成的忧郁伤害+10%\n- 造成的傲慢伤害+10%\n- 造成的嫉妒伤害+10%",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "获得[RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "粉红花瓣纷飞的异想体卵",
+      "desc": "最先编入的友方单位攻击命中时，若没有目标带有[AlriuneGift]，则对该目标施加[AlriuneGift](每回合最多1次，若是集中遭遇战，则改为以部位判定)\n- 该友方单位对带有[AlriuneGift]的目标使用的基础攻击技能的最终威力+1，造成的伤害+10%\n- 带有[AlriuneGift]的目标阵亡时，解除其[AlriuneGift]并随机对1名敌方单位造成1~500点暴食伤害3次(每回合最多1次，若是集中遭遇战，则在部位被破坏或截除时触发)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "施加[AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "最终威力与<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "随机对敌方单位造成暴食伤害"
+        }
+      ]
     }
   ]
 }

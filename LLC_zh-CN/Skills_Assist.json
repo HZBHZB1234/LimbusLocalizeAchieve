@@ -141,7 +141,7 @@
                   "desc": "[OnSucceedAttackHead] 下回合使自身获得1层[AttackUp]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 对目标施加3层[Binding]"
+                  "desc": "[OnSucceedAttack] 下回合对目标施加3层[Binding]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 重复使用本硬币(最多2次)"

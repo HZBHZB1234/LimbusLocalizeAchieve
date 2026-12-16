@@ -234,7 +234,7 @@
     },
     {
       "id": "UnitKeyword_FAMILY_GA_CANCELED",
-      "content": "<color=#d40000><s>贾家</s></color>"
+      "content": "<color=#7d7d7d><s>贾家</s></color>"
     },
     {
       "id": "UnitKeyword_BLACK_BEAST_HORSE",
@@ -250,7 +250,7 @@
     },
     {
       "id": "UnitKeyword_BLACK_BEAST_CHIEF_FORMER",
-      "content": "<color=#d40000><s>黑兽 魁首</s></color>"
+      "content": "<color=#7d7d7d><s>黑兽 魁首</s></color>"
     },
     {
       "id": "UnitKeyword_NIGHTSTILETTO",
@@ -302,15 +302,15 @@
     },
     {
       "id": "UnitKeyword_FINGER_CANCELED",
-      "content": "<s>手指</s>"
+      "content": "<color=#7d7d7d><s>手指</s></color>"
     },
     {
       "id": "UnitKeyword_MIDDLE_FINGER_CANCELED",
-      "content": "<s>中指</s>"
+      "content": "<color=#7d7d7d><s>中指</s></color>"
     },
     {
       "id": "UnitKeyword_SPIDER_HOUSE_CANCELED",
-      "content": "<s>蜘蛛巢</s>"
+      "content": "<color=#7d7d7d><s>蜘蛛巢</s></color>"
     },
     {
       "id": "UnitKeyword_LIMBUS_COMPANY_LCE_UNSETTLED",
@@ -322,11 +322,11 @@
     },
     {
       "id": "UnitKeyword_DIHUI_STAR_CANCELED",
-      "content": "<color=#d40000><s>地慧星</s></color>"
+      "content": "<color=#7d7d7d><s>地慧星</s></color>"
     },
     {
       "id": "UnitKeyword_BIG_SISTER_PAST",
-      "content": "<color=#d40000><s>长姊</s></color>"
+      "content": "<color=#7d7d7d><s>长姊</s></color>"
     },
     {
       "id": "UnitKeyword_LE_KHAKI",
@@ -339,6 +339,34 @@
     {
       "id": "UnitKeyword_FIREPUNCH_OFFICE",
       "content": "炎拳事务所"
+    },
+    {
+      "id": "UnitKeyword_TEN_BLADES_EAST_CANCELED",
+      "content": "<color=#7d7d7d><s>东部十剑</s></color>"
+    },
+    {
+      "id": "UnitKeyword_EASTERN",
+      "content": "东部"
+    },
+    {
+      "id": "UnitKeyword_MENTOR",
+      "content": "师父"
+    },
+    {
+      "id": "UnitKeyword_LORD",
+      "content": "统治者"
+    },
+    {
+      "id": "UnitKeyword_SERVANT",
+      "content": "辅佐者"
+    },
+    {
+      "id": "UnitKeyword_LORD_CANCELED",
+      "content": "<color=#7d7d7d><s>统治者</s></color>"
+    },
+    {
+      "id": "UnitKeyword_SERVANT_CANCELED",
+      "content": "<color=#7d7d7d><s>辅佐者</s></color>"
     }
   ]
 }

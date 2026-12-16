@@ -79,6 +79,30 @@
     {
       "id": "not_playing_xichun_class_node_retry",
       "content": "授课已结束。\n若想重新开始授课，请从关卡8.5-4进入。"
+    },
+    {
+      "id": "cultivation_class_lock_normal",
+      "content": "授课还未开始。\n通过关卡8.5-3即可继续。"
+    },
+    {
+      "id": "cultivation_class_lock_hard",
+      "content": "授课还未开始。\n通过困难模式的关卡8.5-3即可继续。"
+    },
+    {
+      "id": "cultivation_class_no_lesson_normal",
+      "content": "当前没有正在进行中的授课。\n请在关卡8.5-4开始授课。"
+    },
+    {
+      "id": "cultivation_class_no_lesson_hard",
+      "content": "当前没有正在进行中的授课。\n请在困难模式的关卡8.5-4开始授课。"
+    },
+    {
+      "id": "cultivation_class_hard_open_hint",
+      "content": "通过第9章后，即可进行困难模式的授课。"
+    },
+    {
+      "id": "not_playing_xichun_class_node_retry_hard",
+      "content": "授课已结束。\n若想重新开始授课，请从困难模式的关卡8.5-4进入。"
     }
   ]
 }

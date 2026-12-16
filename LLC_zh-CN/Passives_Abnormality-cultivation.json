@@ -13,7 +13,7 @@
     {
       "id": 124703,
       "name": "魂飞中天",
-      "desc": "若自身带有[LegStrengthHorse]，则硬币对未带有[Vibration]的目标造成[VibrationExplosion]时，对自身施加1层[ReboundWei](若自身的[ReboundWei]层数为最大值，则不会施加)\n\n回合结束时，若自身的[ReboundWei]层数为最大值，则消耗所有[ReboundWei]并在下回合失去1层[LegStrengthHorse]"
+      "desc": "若自身带有[LegStrengthHorse]，则硬币对未带有[Vibration]的目标造成[VibrationExplosion]时，对自身施加1层[ReboundWei](若自身的[ReboundWei]层数为最大值，则不会施加)\n\n回合结束时，若自身的[ReboundWei]层数为最大值，则消耗所有[ReboundWei]并使自身的[LegStrengthHorse]层数减少1层"
     },
     {
       "id": 124704,
@@ -27,7 +27,7 @@
     },
     {
       "id": 127201,
-      "name": "受击之时",
+      "name": "期间所受之伤害",
       "desc": "战斗中自身受到伤害时，本回合使自身造成的伤害+20%\n战斗中自身拼点失败时，使自身受到该技能的伤害+15%"
     },
     {

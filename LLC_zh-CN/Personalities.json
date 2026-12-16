@@ -1394,6 +1394,29 @@
       "name": "格里高尔",
       "nameWithTitle": "格里高尔",
       "desc": "格里高尔的第17人格"
+    },
+    {
+      "id": 10516,
+      "title": "黑兽 - 巳 魁首",
+      "name": "默尔索",
+      "nameWithTitle": "默尔索",
+      "desc": "默尔索的第16人格 "
+    },
+    {
+      "id": 11018,
+      "title": "醉手夜客",
+      "name": "辛克莱",
+      "nameWithTitle": "辛克莱",
+      "desc": "辛克莱的第18人格"
+    },
+    {
+      "id": 40401,
+      "title": "且去轻蔑、敬畏吧",
+      "name": "良秀",
+      "nameWithTitle": "",
+      "desc": "图式构筑Beta通行证达到80级时获得获得",
+      "skinItemTitle": "[外观投影]且去轻蔑、敬畏吧",
+      "skinItemDesc": "图式构筑Beta通行证达到80级时获得获得"
     }
   ]
 }

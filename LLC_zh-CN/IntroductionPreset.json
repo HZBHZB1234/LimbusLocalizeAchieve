@@ -2203,6 +2203,30 @@
     {
       "id": "introduce_sentence_276",
       "content": "啊啊，你想纺{0}吗？"
+    },
+    {
+      "id": "introduce_word_277",
+      "content": "绝笔诗"
+    },
+    {
+      "id": "introduce_sentence_277",
+      "content": "因主公期望听到你的{0}。"
+    },
+    {
+      "id": "introduce_word_278",
+      "content": "醉鬼"
+    },
+    {
+      "id": "introduce_sentence_278",
+      "content": "头一次见{0}吗？"
+    },
+    {
+      "id": "introduce_word_279",
+      "content": "云彩"
+    },
+    {
+      "id": "introduce_sentence_279",
+      "content": "因无一片{0}能承载这污秽之血。"
     }
   ]
 }

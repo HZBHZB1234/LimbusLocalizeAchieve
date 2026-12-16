@@ -2673,6 +2673,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "巳募",
+          "desc": "[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "巳募",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 对目标施加1层[SnakePoison]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "巳募",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+1\n[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 下回合对目标施加1层[ParryingResultDown]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "蛇牙",
+          "desc": "[WhenUse] 使自身获得2层[Breath]\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得1层[SnakeStance]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "蛇牙",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1</style>\n[WhenUse] 使自身获得2层[Breath]\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若自身的[Breath]强度不低于30级，则消耗10级[Breath]强度并重复使用本硬币1次(每个技能最多1次)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得1层[SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "蛇牙",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+1\n[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 使自身获得<style=\"highlight\">3</style>层[Breath]\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 下回合对目标施加1层[DefenseDown]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Breath]强度不低于30级，则消耗10级[Breath]强度并重复使用本硬币1次(每个技能最多1次)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得1层[SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量10%的突刺伤害</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "绝巳绞杀",
+          "desc": "[BeforeUse] 若自身的[SnakeHeatMeursault]层数不低于15层，则改为使用“伯巳绝命巳乱”\n[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+1\n[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1\n[WhenUse] 使自身获得3层[Breath]\n[WhenUse] 使自身获得3层[SnakeStance]\n[WhenUse] 若目标带有[BurstPoison]，则使本技能的最终威力+1\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[SnakePoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "绝巳绞杀",
+          "desc": "[BeforeUse] 若自身的[SnakeHeatMeursault]层数不低于15层，则改为使用“伯巳绝命巳乱”\n[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n<style=\"highlight\">[WhenUse] 使本技能造成的伤害+(自身的[Breath]强度)%(最多+30%)</style>\n[WhenUse] 使自身获得3层[Breath]\n[WhenUse] 使自身获得3层[SnakeStance]\n[WhenUse] 若目标带有[BurstPoison]，则使本技能的最终威力+1\n[WinDuel] 对目标施加1层[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量10%的突刺伤害</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Burst]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量20%的突刺伤害</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "反蹴",
+          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得3层[SnakeStance]\n[StartBattle] 使自身获得2层[Breath](每回合最多2次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "反蹴",
+          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得3层[SnakeStance]\n[StartBattle] 使自身获得2层[Breath](每回合最多2次)\n<style=\"highlight\">[StartBattle] 使自身增加4级[Breath]强度(每回合最多2次)\n[WhenUse] 若自身的[Breath]强度不低于10级，则使本技能的硬币威力+1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "伯巳绝命巳乱",
+          "desc": "[WideAreaRampage]\n[WhenUse] 若自身带有[SnakeStance]，则使本技能造成的伤害+15%\n[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1\n[WhenUse] 使自身获得3层[Breath]\n[WhenUse] 使自身获得3层[SnakeStance]\n[WinDuel] 对全体目标施加1层[Burst]\n[EndSkill] 消耗自身15层[SnakeHeatMeursault]\n[EndSkill] 对命中的全体目标施加2层[SnakePoison]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "伯巳绝命巳乱",
+          "desc": "[WideAreaRampage]\n[WhenUse] 若自身带有[SnakeStance]，则使本技能造成的伤害+<style=\"highlight\">30%</style>\n<style=\"highlight\">[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n<style=\"highlight\">[WhenUse] 使本技能造成的伤害+(自身的[Breath]强度)%(最多+30%)</style>\n[WhenUse] 使自身获得3层[Breath]\n[WhenUse] 使自身获得3层[SnakeStance]\n[WinDuel] 对全体目标施加1层[Burst]\n[EndSkill] 消耗自身15层[SnakeHeatMeursault]\n[EndSkill] 对命中的全体目标施加2层[SnakePoison]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加2级[Breath]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Burst]强度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量10%的突刺伤害</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量20%的突刺伤害</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使目标的[BurstPoison]层数减少1层<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 对目标造成本硬币最终伤害量30%的突刺伤害</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

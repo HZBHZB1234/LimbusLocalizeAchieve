@@ -301,6 +301,10 @@
       "name": "[战斗结束]"
     },
     {
+      "id": "AlwaysUseEGOPassive2081131",
+      "name": "[家主候选人 以实玛利专属 - 常驻效果]"
+    },
+    {
       "id": "SynergyActivationConditions",
       "name": "[触发条件]"
     },

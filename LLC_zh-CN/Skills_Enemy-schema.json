@@ -674,6 +674,21 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "全员集合",
+          "desc": "[StartBattle] 下回合召唤2名友方单位(每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
