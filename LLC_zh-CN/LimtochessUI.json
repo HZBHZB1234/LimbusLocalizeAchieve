@@ -434,7 +434,7 @@
     },
     {
       "id": "limtochess_packselect_rest_desc",
-      "content": "刷新可将卡包替换为以下卡包之一。"
+      "content": "刷新可将卡包替换为以下卡包之一"
     },
     {
       "id": "limtochess_packselect_open_pack",
@@ -4850,7 +4850,7 @@
     },
     {
       "id": "limtochess_confirm_ego_swap_choice_desc",
-      "content": "要替换 {0} 的E.G.O吗?\n·替换：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片。\n·领取残片： {1} “{3}” · “{2}” → {4}枚E.G.O泛用残片"
+      "content": "要替换 {0} 的E.G.O吗?\n·替换：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片\n·领取残片： {1} “{3}” · “{2}” → {4}枚E.G.O泛用残片"
     },
     {
       "id": "limtochess_ink_start_reroll_cost",
@@ -4878,7 +4878,7 @@
     },
     {
       "id": "limtochess_confirm_ego_swap_pack_desc",
-      "content": "要替换 {0} 的E.G.O吗?\n·替换：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片。"
+      "content": "要替换 {0} 的E.G.O吗?\n·替换：{1}“{2}”・“{3}”→ {4}枚E.G.O泛用残片"
     },
     {
       "id": "limtochess_elite_fragments_label_generic",

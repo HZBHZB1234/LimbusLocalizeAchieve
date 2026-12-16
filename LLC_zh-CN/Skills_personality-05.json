@@ -2680,7 +2680,7 @@
         {
           "level": 1,
           "name": "巳募",
-          "desc": "[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "desc": "[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽 - 巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -2704,7 +2704,7 @@
         {
           "level": 2,
           "name": "巳募",
-          "desc": "<style=\"highlight\">[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身的[Breath]强度与目标的[Burst]强度之和不低于6级，则使本技能的硬币威力+1</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽 - 巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -2731,7 +2731,7 @@
         {
           "level": 4,
           "name": "巳募",
-          "desc": "<style=\"highlight\">[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+1\n[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽-巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身带有[SnakeStance]，则使本技能的最终威力+1\n[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的硬币威力+1(最多+2)</style>\n[WhenUse] 使自身获得2层[Breath]\n[WhenUse] 使除自身以外属于<黑兽 - 巳>的友方人格中最先编入的2名友方人格获得2层[Breath](每回合最多2次)\n[WinDuel] 对目标施加1层[Burst]",
           "coinlist": [
             {
               "coindescs": [
