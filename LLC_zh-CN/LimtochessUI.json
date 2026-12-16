@@ -374,7 +374,7 @@
     },
     {
       "id": "limtochess_briefing_no_refill",
-      "content": "没有额外出现的敌方单位。"
+      "content": "无敌方增援。"
     },
     {
       "id": "limtochess_briefing_speed_faster",
@@ -501,6 +501,14 @@
       "content": "残片"
     },
     {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "残片 +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "泛用残片 +{0}"
+    },
+    {
       "id": "limtochess_packselect_toggle_syncup",
       "content": "同步"
     },
@@ -510,7 +518,7 @@
     },
     {
       "id": "limtochess_packselect_desc_replace",
-      "content": "选择后，现有人格\n将替换为[{0}]。"
+      "content": "选择后，现有人格\n[{0}]将被替换。"
     },
     {
       "id": "limtochess_packselect_desc_ego_equip",
@@ -547,6 +555,26 @@
     {
       "id": "limtochess_packselect_summary_fragment_generic",
       "content": "{0} 泛用残片+{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "{0}的残片+{1} ({2}/{3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "{0}的残片+{1} → 同步{2}阶段({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "{0}的残片+{1} → 同步{2}阶段"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "{0}的残片+{1} → 同步{2}阶段·泛用残片+{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "{0}的残片+{1} (保管{2}个)"
     },
     {
       "id": "limtochess_packselect_summary_none",
@@ -678,7 +706,7 @@
     },
     {
       "id": "limtochess_elite_fragments_label",
-      "content": "持有{0}残片"
+      "content": "持有的{0}残片"
     },
     {
       "id": "limtochess_elite_back",
@@ -862,11 +890,11 @@
     },
     {
       "id": "limtochess_start_reroll_help",
-      "content": "(더미) 자동 편성을 다시 굴립니다.\n\n· 매일 <color=#5f77fa>{0}회</color> 주어지며, 날짜가 바뀌면 다시 채워집니다.\n· 판이 끝나면(클리어·패배·포기 무관) 처치한 도상 보스 수에 따라 다음 판에 쓸 <color=#f8c200>새로고침 보너스</color>를 받습니다. 보너스는 이전 보너스에 더해지지 않고 새로 정해집니다.\n{1}\n· 보너스는 매일 횟수보다 먼저 쓰이고, 날짜가 바뀌어도 사라지지 않습니다.\n· 매일 남은 횟수와 보너스를 합쳐 최대 {2}회까지 쓸 수 있습니다.\n\n현재 보너스 : <color=#f8c200>{3}</color>"
+      "content": "（dummy）刷新随机编队。\n\n・每日补充<color=#5f77fa>{0}次</color>，于日期变更时进行补充。\n・游玩结束时（不论通关、失败、或放弃），根据通关的图式数，使下次游玩时获得<color=#f8c200>额外刷新次数</color>。不与前一次叠加，仅计算上一次。\n{1}\n・额外次数将优先于每日补充次数进行消耗，日期变更时将会消失。\n・每日补充与额外次数相加，最多可使用{2}次。\n\n现在的额外次数：<color=#f8c200>{3}</color>"
     },
     {
       "id": "limtochess_start_reroll_help_tier",
-      "content": "- 图式头目击杀数{0}：<color=#f8c200>+{1}</color>"
+      "content": "    - 图式头目击杀数{0}：<color=#f8c200>+{1}</color>"
     },
     {
       "id": "limtochess_start_reroll_help_single",
@@ -903,10 +931,6 @@
     {
       "id": "limtochess_map_extra_roll_warning",
       "content": "超额投掷时，会触发图式歪曲"
-    },
-    {
-      "id": "limtochess_map_elite_conversion_warning",
-      "content": "(※ 초과 굴림 3번째부터 이번 도상의 남은 일반 전투가 모두 정예 전투로 바뀝니다.)"
     },
     {
       "id": "limtochess_map_unreachable_room",
@@ -946,7 +970,7 @@
     },
     {
       "id": "limtochess_roll_penalty_count",
-      "content": "图式歪曲 {0}个"
+      "content": "{0}个图式歪曲"
     },
     {
       "id": "limtochess_roll_penalty_next",
@@ -970,7 +994,7 @@
     },
     {
       "id": "limtochess_roll_penalty_damage",
-      "content": "造成的伤害+{0}"
+      "content": "造成的伤害+{0}%"
     },
     {
       "id": "limtochess_roll_penalty_max_hp",
@@ -1150,7 +1174,7 @@
     },
     {
       "id": "limtochess_final_completion",
-      "content": "완성 판정"
+      "content": "完成判定"
     },
     {
       "id": "limtochess_final_ego",
@@ -1306,11 +1330,11 @@
     },
     {
       "id": "limtochess_tempt_roll_cost",
-      "content": "消耗{1}次骰子的投掷次数"
+      "content": "消耗{1}次掷骰次数"
     },
     {
       "id": "limtochess_tempt_roll_free",
-      "content": "不消耗骰子的投掷次数"
+      "content": "不消耗掷骰次数"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -1390,11 +1414,11 @@
     },
     {
       "id": "limtochess_bossreward_gift_rule",
-      "content": "한 칸은 전투 편성 키워드에서, 나머지 셋은 무작위입니다."
+      "content": "其中1格来自战斗编队关键词，其余3格为随机。"
     },
     {
       "id": "limtochess_bossreward_gift_rule_pair",
-      "content": "전투 편성 키워드 1칸 · 보유 기프트 짝 1칸 · 무작위 2칸"
+      "content": "战斗编队的关键词1格·与持有饰品成对的饰品1格·随机2格"
     },
     {
       "id": "limtochess_bossreward_gift_skip_full",
@@ -1402,7 +1426,7 @@
     },
     {
       "id": "limtochess_bossreward_gift_skip_none",
-      "content": "고를 수 있는 기프트 없음"
+      "content": "无可选饰品"
     },
     {
       "id": "limtochess_bossreward_progress",
@@ -1414,19 +1438,19 @@
     },
     {
       "id": "limtochess_bossreward_gift_enhance_desc",
-      "content": "선택하면 현재 소지하고 있는 기프트 중 1개가 강화됩니다."
+      "content": "‌选择后，可从持有的饰品中挑选1个进行强化。"
     },
     {
       "id": "limtochess_bossreward_gift_enhance_twice_title",
-      "content": "기프트 강화 +1 ({0}회)"
+      "content": "饰品强化+1（{0}次）"
     },
     {
       "id": "limtochess_bossreward_gift_enhance_twice_desc",
-      "content": "선택하면 현재 소지하고 있는 기프트를 {0}번 골라 강화합니다."
+      "content": "‌选择后，可从持有的饰品中挑选{0}次进行强化。"
     },
     {
       "id": "limtochess_bossreward_gift_enhance_disabled",
-      "content": "강화할 수 있는 기프트가 없습니다."
+      "content": "无可供强化的饰品。"
     },
     {
       "id": "limtochess_bossreward_reroll_title",
@@ -1622,7 +1646,7 @@
     },
     {
       "id": "limtochess_battle_toggle_hitfx",
-      "content": "타격감"
+      "content": "打击演出"
     },
     {
       "id": "limtochess_battle_toggle_ally_cards",
@@ -1938,15 +1962,15 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "第{0}图式的遭遇战中出现的敌方单位替换为{1}"
+      "content": "第{0}图式追加"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
-      "content": "头目未变更·头目选项{0}可出现"
+      "content": "头目无变化·头目选项事件{0}可出现"
     },
     {
       "id": "limtochess_event_effect_decline",
-      "content": "头目未变更"
+      "content": "头目无变化"
     },
     {
       "id": "limtochess_event_locked",
@@ -2007,6 +2031,10 @@
     {
       "id": "limtochess_event_boss_name_blackcloud",
       "content": "黑云会"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "红派 品牌总监"
     },
     {
       "id": "limtochess_event_skip_text",
@@ -2078,11 +2106,11 @@
     },
     {
       "id": "limtochess_event_penalty_nextbattle",
-      "content": "다음 전투 1회 — {0}"
+      "content": "仅限下场战斗1次 - {0}"
     },
     {
       "id": "limtochess_event_penalty_immediate",
-      "content": "즉시 — {0}"
+      "content": "即时 - {0}"
     },
     {
       "id": "limtochess_event_penalty_fragment_now",
@@ -2106,11 +2134,11 @@
     },
     {
       "id": "limtochess_hud_hardship_hp",
-      "content": "敌方单位的体力 {0}%"
+      "content": "敌方单位的体力{0}%"
     },
     {
       "id": "limtochess_hud_hardship_dmg",
-      "content": "敌方单位造成的伤害量 {0}% "
+      "content": "敌方单位造成的伤害量{0}% "
     },
     {
       "id": "limtochess_hud_hardship_atk",
@@ -2146,11 +2174,11 @@
     },
     {
       "id": "limtochess_synergy_item",
-      "content": "{0}(덱 {1}명)"
+      "content": "{0}（卡组中{1}名）"
     },
     {
       "id": "limtochess_synergy_item_strength",
-      "content": "{0} {1}(덱 {2}명)"
+      "content": "{0}{1}（卡组中{2}名）"
     },
     {
       "id": "limtochess_synergy_more",
@@ -2406,7 +2434,7 @@
     },
     {
       "id": "limtochess_pack_outcome_fill",
-      "content": "편성되지 않음 → 동기화 {0}단계로 영입"
+      "content": "未编入 → 以同步{0}阶段编入"
     },
     {
       "id": "limtochess_pack_outcome_replace",
@@ -2414,15 +2442,15 @@
     },
     {
       "id": "limtochess_pack_outcome_syncup",
-      "content": "같은 인격 동기화 {0}단계 → 동기화 {1}단계"
+      "content": "同一人格：同步{0}阶段 → 同步{1}阶段"
     },
     {
       "id": "limtochess_pack_outcome_fragment_up",
-      "content": "조각 +{0} {1}/{2} → 동기화 {3}단계 → 동기화 {4}단계"
+      "content": "残片+{0} {1}/{2} → 同步{3}阶段 → 同步{4}阶段"
     },
     {
       "id": "limtochess_reward_fragment_up",
-      "content": "조각 +{0} → 동기화 {1}단계 → 동기화 {2}단계"
+      "content": "残片+{0} → 同步{1}阶段 → 同步{2}阶段"
     },
     {
       "id": "limtochess_cost_label",
@@ -2433,24 +2461,28 @@
       "content": "·{0}所属"
     },
     {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L公司"
+    },
+    {
       "id": "limtochess_start_topcost_block_hint",
-      "content": " · 코스트 {0} 인격은 {1}명까지"
+      "content": "·费用为{0}的人格上限{1}名。"
     },
     {
       "id": "limtochess_start_topcost_hint",
-      "content": " · 직접 편성은 코스트 {0} 인격 {1}명까지(자동 편성은 제한 없음)"
+      "content": "·手动编队经费为{0}的人格上限{1}名（随机编队没有限制）"
     },
     {
       "id": "limtochess_sync_cap_unowned_tail",
-      "content": " · 미보유(동기화 {0}단계 상한)"
+      "content": "·未持有（上限同步{0}阶段）"
     },
     {
       "id": "limtochess_pack_hover_replace",
-      "content": "지금 {0} 동기화 {1}단계\n→ 이 카드 동기화 {2}단계"
+      "content": "目前：{0}同步{1}阶段\n→此卡：同步{2}阶段"
     },
     {
       "id": "limtochess_pack_hover_syncup",
-      "content": "지금 같은 인격 동기화 {0}단계\n→ 동기화 {1}단계"
+      "content": "目前的同一人格：同步{0}阶段\n→同步{1}阶段"
     },
     {
       "id": "limtochess_reward_no_target_sync",
@@ -2550,7 +2582,7 @@
     },
     {
       "id": "limtochess_packtip_percent_under_min",
-      "content": "低于0.01% "
+      "content": "低于0.01%"
     },
     {
       "id": "limtochess_part_focus_header",
@@ -2771,6 +2803,14 @@
     {
       "id": "limtochess_confirm_ego_swap_desc",
       "content": "要替换 {0} 的E.G.O吗?"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "替换人格"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "要替换{0}的人格吗?"
     },
     {
       "id": "limtochess_notice_reroll_charged",
@@ -3038,7 +3078,7 @@
     },
     {
       "id": "limtochess_final_history_title",
-      "content": "历史"
+      "content": "履历"
     },
     {
       "id": "limtochess_final_history_change",
@@ -3382,7 +3422,7 @@
     },
     {
       "id": "limtochess_ink_pass_beta_notice",
-      "content": "·每周最多可通过游玩图式构筑获取1000点通行证经验。\n·到达已开放的最高等级后继续游玩图式构筑将无法获得更多经验。\n·但通过未来新增的成就获取的经验可自动反馈至新开放的通行证等级中。"
+      "content": "·每周最多可通过游玩图式构筑获取1000点通行证经验。\n·到达当前开放的最高等级后，继续游玩图式构筑将无法获得更多经验。\n·但后续新增成就所获取的溢出经验，将在通行证等级上限扩展时自动生效。"
     },
     {
       "id": "limtochess_ink_start_drawer_open",
@@ -4093,12 +4133,384 @@
       "content": "[推荐属性：斩击·傲慢]"
     },
     {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[推荐属性：斩击·暴食]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "悬停时进行部位选择"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "选择部位中"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "退出部位选择"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "关闭"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "清剿"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "头目"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "编队"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "完成"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "构筑"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "苦难"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "通关第1图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "通关第2图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "通关第3图式头目遭遇战{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "通关第4图式头目遭遇战{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "通关第5图式头目遭遇战{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "精锐遭遇战累计胜利{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "图式头目遭遇战累计胜利{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "清剿最终头目俊"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "清剿选择选项“不知何处传来了音乐声。是欢快的曲调。”后登场的最终头目"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "清剿选择选项“周围暗下来了。取出终端，确认一下时间吧。”后登场的最终头目"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "清剿选择选项“某物的吠叫声。”后登场的最终头目"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "清剿选择选项“将云斩开。”后登场的最终头目"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "清剿选择选项“向听到摇篮曲的方向前进。”后登场的最终头目"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "以编入不低于8名烧伤关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "以编入不低于8名流血关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "以编入不低于8名震颤关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "以编入不低于8名破裂关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "以编入不低于8名沉沦关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "以编入不低于8名呼吸法关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "以编入不低于8名充能关键词人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "以编入8名斩击技能不低于2个的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "以编入8名突刺技能不低于2个的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "以编入8名打击技能不低于2个的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "以编入不低于6名属于H公司的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "以编入不低于6名属于蜘蛛巢的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "以编入不低于6名属于剑契组的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "以编入不低于6名属于西西弗的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "以编入不低于4名属于拉·曼却领的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "以编入不低于4名属于拇指的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "以编入不低于3名属于食指的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "以编入不低于6名属于中指的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "以编入不低于4名属于环指的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "以编入不低于3名属于黎明事务所的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "以编入不低于3名属于楔子事务所的人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "以随机编队开局，并通关第5图式头目遭遇战{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "以仅编入不高于3经费的人格的手动编队开局，并通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "以构筑力低于推荐构筑力的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "以构筑力不低于800的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "以构筑力不低于1200的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "以构筑力不低于1500的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "以编入不低于4名同步4阶段人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "以编入不低于6名同步4阶段人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "以编入不低于7名同步4阶段人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "以编入不低于8名同步4阶段人格的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "以李箱的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "以浮士德的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "以堂吉诃德的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "以良秀的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "以默尔索的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "以鸿璐的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "以希斯克利夫的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "以以实玛利的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "以罗佳的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "以辛克莱的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "以奥提斯的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "以格里高尔的人格为同步4阶段且ZAYIN~WAW E.G.O全部装备的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "以获得苦难的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "以获得第5图式的图式歪曲的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "以获得苦难与第5图式的图式歪曲的状态通关第5图式头目遭遇战"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "不进行重试并通关第5图式头目遭遇战"
+    },
+    {
       "id": "limtochess_pass_level_up_popup_title",
       "content": "通行证等级提升"
     },
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "图式构筑通行证"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "拼点"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "拼点{0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "拼点预期"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "单方面攻击"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "自动"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "成就"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "{1}{0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "重试次数"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "当前编队中"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SKIP"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "刷新概率"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "刷新卡牌后，人格与E.G.O会以以下概率刷新。\n展示的刷新概率仅保留两位小数并向下取整，实际总概率之和为100%。"
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "概率"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ 苦难将适用于本次图式构筑的所有战斗。"
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "LEVEL UP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Lv+{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.O等级"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "人格经费"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "重试"
     }
   ]
 }

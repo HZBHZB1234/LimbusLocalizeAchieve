@@ -5698,11 +5698,11 @@
     },
     {
       "id": "TutoSchemacraft_P10_T3",
-      "content": "重新挑战"
+      "content": "重试"
     },
     {
       "id": "TutoSchemacraft_P10_D3",
-      "content": "各场战斗可在有限次数内重新挑战。重新挑战次数耗尽后再次失败，本次图式构筑则会终止。"
+      "content": "各场战斗可在有限次数内重试。重试次数耗尽后再次失败，本次图式构筑则会终止。"
     },
     {
       "id": "TutoSchemacraft_P11_T1",
@@ -5766,7 +5766,7 @@
     },
     {
       "id": "TutoSchemacraft_P12_T4",
-      "content": "泛用残片 "
+      "content": "泛用残片"
     },
     {
       "id": "TutoSchemacraft_P12_D7",
@@ -5862,7 +5862,7 @@
     },
     {
       "id": "TutoSchemacraft_P17_D1",
-      "content": "图示构筑结束后，可以在此确认图式进程以及战斗次数，参与人格的伤害记录以及奖励记录。"
+      "content": "图式构筑结束后，可以在此确认图式进程以及战斗次数，参与人格的伤害记录以及奖励记录。"
     },
     {
       "id": "TutoSchemacraft_P18_T1",

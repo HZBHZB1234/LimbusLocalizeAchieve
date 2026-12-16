@@ -244,7 +244,7 @@
           "level": 1,
           "name": "空间斩[黑云]",
           "desc": "优先指定[Laceration]强度最高的目标\n[WhenUse]\n- 自身每带有25层[SharpSensibility]，使本技能的攻击容量+1\n- 自身每带有50层[SharpSensibility]，使本技能的硬币威力+1\n- 使本技能造成的伤害+(自身的[SharpSensibility]层数)%\n[WhenUse] 使本技能造成的伤害+(主要目标的[Laceration]强度与层数之和)%(最多+100%)\n[DefeatDuel] 对自身施加4层[Paralysis]；使本技能造成的伤害-75%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkillAll] 消耗自身所有[SharpSensibility]",
-          "flavor": "由黑云会第二组组长始创的剑术。虽然是尚不完美的斩击，却能于一瞬间斩开空间。",
+          "flavor": "由黑云会第二组组长始创的剑术。虽然是尚不完美的斩击，却也能将空间斩开一瞬。",
           "coinlist": [
             {
               "coindescs": [
@@ -474,6 +474,202 @@
                   "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次(使其[Laceration]层数减少1层)"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "触摸",
+          "desc": "[WhenUse] 使自身获得5层[ChargeRouge]\n[WhenUse] 若目标的[Laceration]强度不低于5级，则使本技能的基础威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得5层[ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不是这样的",
+          "desc": "[WhenUse] 使自身获得3层[ChargeRouge]\n[WhenUse] 若目标的[Laceration]强度不低于5级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "反馈",
+          "desc": "[WhenUse] 目标每带有3层[Laceration]，使本技能的硬币威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]，使本技能的硬币威力+1并使本技能的所有硬币转化为[SuperCoin]\n[WhenUse] 使自身获得5层[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[AttackDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "监制",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>每有1个未被破坏的红派签名款袖摆部位</u></b></mark></color>，使本技能的最终威力+2(最多+10)，造成的伤害+10%(最多+50%)\n[WinDuel] 消耗自身所有[ChargeRouge]层数，每消耗1层[ChargeRouge]，使本技能造成的伤害+5%(最多+100%)\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次，并使其[Laceration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "有力反馈",
+          "desc": "[WhenUse] 目标每带有3层[Laceration]，使本技能的硬币威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]，使本技能的硬币威力+1并使本技能的所有硬币转化为[SuperCoin]\n[WhenUse] 使自身获得5层[ChargeRouge]\n[WinDuel] 使自身获得5层[ChargeRouge]",
+          "flavor": "谁把工作搞成这样？",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Binding]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "啊，红派的诸位！我将宣布品牌的方向性。",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 使除自身以外的全体友方单位获得10层[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "品牌再造",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合结束时，击杀全体红派 高级工作人员，每击杀1名工作人员，使自身获得1层[RougeManagerInterior]\n- 该工作人员每剩余25%的体力，使自身额外获得1层[RougeManagerInterior]\n[EndBattle] 下回合召唤3名红派 高级工作人员",
+          "coinlist": [
+            {
+              "coindescs": []
             }
           ]
         }
