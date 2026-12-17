@@ -503,7 +503,7 @@
                   "desc": "[OnSucceedAttack] 根据目标带有的[Burst]强度，相应增加恢复的体力(每1级[Burst]强度额外恢复1点体力，最多20点)"
                 },
                 {
-                  "desc": "若现存体力低于体力上限的50%，则重复使用本硬币1次"
+                  "desc": "若自身的体力低于体力上限的50%，则重复使用本硬币1次"
                 }
               ]
             }
@@ -531,7 +531,7 @@
                   "desc": "[OnSucceedAttack] 根据目标带有的[Burst]强度，相应增加恢复的体力(每1级[Burst]强度额外恢复2点体力，最多40点)"
                 },
                 {
-                  "desc": "若现存体力低于体力上限的50%，则重复使用本硬币1次"
+                  "desc": "若自身的体力低于体力上限的50%，则重复使用本硬币1次"
                 }
               ]
             }
@@ -1214,7 +1214,7 @@
         {
           "level": 1,
           "name": "笑声将归于寂静",
-          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50层[BloodDinner]，每消耗10层[BloodDinner]，使自身获得1层[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，则使自身增加10级[Laceration]强度\n[StartBattle] 每有50层[BloodDinner_Common_Accumulation]，使现存体力最低的1名友方单位获得1层[SwirlingBloodPersonality](最多10层，每回合最多1次)",
+          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50层[BloodDinner]，每消耗10层[BloodDinner]，使自身获得1层[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，则使自身增加10级[Laceration]强度\n[StartBattle] 每有50层[BloodDinner_Common_Accumulation]，使体力最低的1名友方单位获得1层[SwirlingBloodPersonality](最多10层，每回合最多1次)",
           "coinlist": [
             {},
             {
@@ -1229,7 +1229,7 @@
         {
           "level": 4,
           "name": "笑声将归于寂静",
-          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50层[BloodDinner]，每消耗10层[BloodDinner]，使自身获得1层[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，则使自身增加10级[Laceration]强度\n[StartBattle] 每有50层[BloodDinner_Common_Accumulation]，使现存体力最低的1名友方单位获得1层[SwirlingBloodPersonality](最多<style=\"highlight\">15</style>层，每回合最多1次)",
+          "desc": "[DuelCounter]\n[StartBattle] 消耗最多50层[BloodDinner]，每消耗10层[BloodDinner]，使自身获得1层[BloodArmorPersonalityFirst]\n- 若未消耗[BloodDinner]，则使自身增加10级[Laceration]强度\n[StartBattle] 每有50层[BloodDinner_Common_Accumulation]，使体力最低的1名友方单位获得1层[SwirlingBloodPersonality](最多<style=\"highlight\">15</style>层，每回合最多1次)",
           "coinlist": [
             {},
             {
@@ -1541,7 +1541,7 @@
         {
           "level": 1,
           "name": "桑丘变体硬血15式-落幕的准备",
-          "desc": "[DuelCounter]\n[StartBattle] 每有40层[BloodDinner_Common_Accumulation]，使现存体力最低的(3+最大共鸣数/2)名友方单位获得(1+自身的[BloodArmorPersonalityFirst]层数/15)层[SwirlingBloodPersonality]，使自身的[BloodArmorPersonalityFirst]层数减半(每名友方单位最多1次，向下取整)",
+          "desc": "[DuelCounter]\n[StartBattle] 每有40层[BloodDinner_Common_Accumulation]，使体力最低的(3+最大共鸣数/2)名友方单位获得(1+自身的[BloodArmorPersonalityFirst]层数/15)层[SwirlingBloodPersonality]，使自身的[BloodArmorPersonalityFirst]层数减半(每名友方单位最多1次，向下取整)",
           "coinlist": [
             {},
             {
@@ -1559,7 +1559,7 @@
         {
           "level": 4,
           "name": "桑丘变体硬血15式-落幕的准备",
-          "desc": "[DuelCounter]\n[StartBattle] 每有40层[BloodDinner_Common_Accumulation]，使现存体力最低的(3+最大共鸣数/2)名友方单位获得(1+自身的[BloodArmorPersonalityFirst]层数/<style=\"highlight\">10</style>)层[SwirlingBloodPersonality]，使自身的[BloodArmorPersonalityFirst]层数减半(每名友方单位最多1次，向下取整)",
+          "desc": "[DuelCounter]\n[StartBattle] 每有40层[BloodDinner_Common_Accumulation]，使体力最低的(3+最大共鸣数/2)名友方单位获得(1+自身的[BloodArmorPersonalityFirst]层数/<style=\"highlight\">10</style>)层[SwirlingBloodPersonality]，使自身的[BloodArmorPersonalityFirst]层数减半(每名友方单位最多1次，向下取整)",
           "coinlist": [
             {},
             {

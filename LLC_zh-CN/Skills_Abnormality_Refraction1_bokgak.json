@@ -1349,7 +1349,7 @@
         {
           "level": 1,
           "name": "尖钉洗礼",
-          "desc": "若现存体力低于50%，则令本技能施加的[Nail]层数额外+1层",
+          "desc": "若自身的体力低于50%，则令本技能施加的[Nail]层数额外+1层",
           "coinlist": [
             {
               "coindescs": [
@@ -2919,7 +2919,7 @@
         {
           "level": 1,
           "name": "净化",
-          "desc": "[WhenUse] 若目标现存体力低于60%，则使本技能的基础威力+2\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "desc": "[WhenUse] 若目标的体力低于60%，则使本技能的基础威力+2\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -3235,7 +3235,7 @@
         {
           "level": 1,
           "name": "荣耀执握",
-          "desc": "[WhenUse] 若目标体力未满，则使本技能的基础威力+2\n[WhenUse] 若目标现存体力低于60%，则使本技能造成的伤害+80%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "desc": "[WhenUse] 若目标的体力未满，则使本技能的基础威力+2\n[WhenUse] 若目标的体力低于60%，则使本技能造成的伤害+80%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -3243,7 +3243,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标现存体力低于30%，则直接击杀目标并使自身恢复50点体力"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的体力低于30%，则直接击杀目标并使自身恢复50点体力"
                 },
                 {
                   "desc": "[OnSucceedAttack] 下回合使自身获得2层[Enhancement]"
@@ -3260,7 +3260,7 @@
         {
           "level": 1,
           "name": "给我忏悔！！",
-          "desc": "[WhenUse] 若目标体力未满，则使本技能的基础威力+2\n[WhenUse] 若目标现存体力低于60%，则使本技能造成的伤害+80%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "desc": "[WhenUse] 若目标的体力未满，则使本技能的基础威力+2\n[WhenUse] 若目标的体力低于60%，则使本技能造成的伤害+80%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
           "coinlist": [
             {
               "coindescs": [

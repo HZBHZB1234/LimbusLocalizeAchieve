@@ -87,7 +87,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目标现存体力低于30%，则使本硬币造成的伤害+15%"
+                  "desc": "[OnSucceedAttack] 若目标的体力低于30%，则使本硬币造成的伤害+15%"
                 }
               ]
             }
@@ -109,7 +109,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目标现存体力低于30%，则使本硬币造成的伤害+20%"
+                  "desc": "[OnSucceedAttack] 若目标的体力低于30%，则使本硬币造成的伤害+20%"
                 },
                 {
                   "desc": "[EnemyKill] 下回合使自身获得1层迅捷 "
@@ -134,7 +134,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目标现存体力低于30%，则使本硬币造成的伤害+30%"
+                  "desc": "[OnSucceedAttack] 若目标的体力低于30%，则使本硬币造成的伤害+30%"
                 },
                 {
                   "desc": "[EnemyKill] 下回合使自身获得3层迅捷 "

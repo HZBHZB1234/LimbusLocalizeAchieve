@@ -275,7 +275,7 @@
         {
           "level": 1,
           "name": "狂马裂空冲",
-          "desc": "自身每失去1%的体力，使本技能造成的伤害+1%(最多+80%)\n[BeforeAttack] 若现存体力不高于50%，则使本技能的攻击容量+2\n[BeforeAttack] 若自身未带有[LegStrengthHorse]，则使本技能造成的伤害+120%，并在下回合对自身施加2层[Vulnerable]\n[DefeatDuel] 使本技能的基础威力-12\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "desc": "自身每失去1%的体力，使本技能造成的伤害+1%(最多+80%)\n[BeforeAttack] 若自身的体力不高于50%，则使本技能的攻击容量+2\n[BeforeAttack] 若自身未带有[LegStrengthHorse]，则使本技能造成的伤害+120%，并在下回合对自身施加2层[Vulnerable]\n[DefeatDuel] 使本技能的基础威力-12\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
           "coinlist": [
             {
               "coindescs": [

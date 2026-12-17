@@ -85,7 +85,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于体力上限的50%，则重复使用本硬币1次"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则重复使用本硬币1次"
                 },
                 {
                   "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
@@ -206,7 +206,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于体力上限的50%，则重复使用本硬币1次"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则重复使用本硬币1次"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"

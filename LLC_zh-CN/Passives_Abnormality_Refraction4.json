@@ -58,7 +58,7 @@
     {
       "id": 860803,
       "name": "渴望自由",
-      "desc": "若现存体力不高于25%，则从下回合起，每经过1回合\n- 使自身获得1层[ParryingResultUp]\n- 使自身获得1层[AttackDmgUp]\n- 对自身施加1层[Vulnerable]"
+      "desc": "若自身的体力不高于25%，则从下回合起，每经过1回合\n- 使自身获得1层[ParryingResultUp]\n- 使自身获得1层[AttackDmgUp]\n- 对自身施加1层[Vulnerable]"
     },
     {
       "id": 860804,

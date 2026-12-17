@@ -51,7 +51,7 @@
     {
       "id": 151901,
       "name": "超高速缝纫",
-      "desc": "若目标的<color=#ff6000><mark color=#ff000040><b><u>速度值低于自身，则使自身的拼点威力+3</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>自身使用了消耗[ChargeKhaki]层数的技能的回合结束时，若自身的[ChargeKhaki]层数不低于11层</color></mark></b></u>，则使用强力技能\n\n若现存体力不高于50%，则使用强力技能(每场战斗最多1次)",
+      "desc": "若目标的<color=#ff6000><mark color=#ff000040><b><u>速度值低于自身，则使自身的拼点威力+3</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>自身使用了消耗[ChargeKhaki]层数的技能的回合结束时，若自身的[ChargeKhaki]层数不低于11层</color></mark></b></u>，则使用强力技能\n\n若自身的体力不高于50%，则使用强力技能(每场战斗最多1次)",
       "summary": "若目标的速度值低于自身，则使自身拼点威力增加",
       "flavor": "姐姐每分钟可以缝一万针噢"
     },
@@ -87,7 +87,7 @@
     {
       "id": 149504,
       "name": "永不停歇的剪刀",
-      "desc": "改衣师安妮特<color=#ff6000><mark=#ff000040><b><u>受到罪人攻击时，使改衣师安妮特的混乱阈值前移相当于体力上限0.8%的数值</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>若自身陷入混乱，\n则失去所有护盾、[FinishedFabric]与[LargeTailoringShears]，并对自身施加3层[Vulnerable]</u></b></mark></color>\n\n回合开始时，若现存体力不高于60%，\n- 每失去20%的体力，使自身获得1层[ResultEnhancement]与1层[SlashDamageUp](分别最多3层)\n- 使“镶边”的最后1枚硬币与“裁剪”的第2枚硬币转化为[SuperCoin]",
+      "desc": "改衣师安妮特<color=#ff6000><mark=#ff000040><b><u>受到罪人攻击时，使改衣师安妮特的混乱阈值前移相当于体力上限0.8%的数值</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>若自身陷入混乱，\n则失去所有护盾、[FinishedFabric]与[LargeTailoringShears]，并对自身施加3层[Vulnerable]</u></b></mark></color>\n\n回合开始时，若自身的体力不高于60%，\n- 每失去20%的体力，使自身获得1层[ResultEnhancement]与1层[SlashDamageUp](分别最多3层)\n- 使“镶边”的最后1枚硬币与“裁剪”的第2枚硬币转化为[SuperCoin]",
       "flavor": "以修改为价值而制作出的身体，双手为永不休止的修改与剪裁不停挥舞。\n\n即便身体损毁，修改与剪裁的过程仍无法停止。明明做着分离事物的工作，却不能将自己从工作中分离出来。"
     },
     {

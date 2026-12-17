@@ -30,7 +30,7 @@
     {
       "id": 148504,
       "name": "完美保存",
-      "desc": "本场战斗中，每当自身累计消耗10层[ChargeNoir]时，\n使自身增加1级[ChargeNoir]强度\n\n回合开始时，若自身的[ChargeNoir]强度低于3级且[ChargeNoir]层数低于10层，\n则使自身获得5层[ChargeNoir]\n\n[ChargeNoir]的回合结束时本效果层数减少1层效果不会触发",
+      "desc": "本场战斗中，每当自身累计消耗10层[ChargeNoir]时，\n使自身增加1级[ChargeNoir]强度\n\n[ChargeNoir]的回合结束时本效果层数减少1层效果不会触发",
       "flavor": "在西西弗系统中，这种保存被完美地保存下来。",
       "summary": "累计消耗[ChargeNoir]层数时，增加[ChargeNoir]强度\n[ChargeNoir]层数不会在回合结束时减少"
     },
@@ -130,7 +130,7 @@
     {
       "id": 148706,
       "name": "好，该下班了",
-      "desc": "回合结束时，若自身的[ChargeNoir]强度高于10级，\n则消耗所有超过10级的[ChargeNoir]强度并使自身获得(消耗的[ChargeNoir]强度)层[Dominion]\n- 通过本被动效果消耗所有[Dominion]后，该效果不会触发\n\n若现存体力首次<color=#ff6000><mark=#ff000040><b><u>不高于33%，则改变自身模式</u></b></mark></color>\n- 消耗所有[Dominion]并使自身<color=#ff6000><mark=#ff000040><b><u>获得自身体力上限(25+消耗的[Dominion]层数)%的永久护盾</u></b></mark></color>\n- 使自身永久减少(消耗的[Dominion]层数)级防御等级",
+      "desc": "回合结束时，若自身的[ChargeNoir]强度高于10级，\n则消耗所有超过10级的[ChargeNoir]强度并使自身获得(消耗的[ChargeNoir]强度)层[Dominion]\n- 通过本被动效果消耗所有[Dominion]后，该效果不会触发\n\n若自身的体力首次<color=#ff6000><mark=#ff000040><b><u>不高于33%，则改变自身模式</u></b></mark></color>\n- 消耗所有[Dominion]并使自身<color=#ff6000><mark=#ff000040><b><u>获得自身体力上限(25+消耗的[Dominion]层数)%的永久护盾</u></b></mark></color>\n- 使自身永久减少(消耗的[Dominion]层数)级防御等级",
       "flavor": "“不管怎么说，西西弗系统对N公司而言有着绝对的必要性。这个系统一旦崩溃……我们就得回到野蛮时代去了。”\n\n“所以按照手册，你们不能离开这家百货店。绝无例外。”",
       "summary": "使超过10级的[ChargeNoir]强度转化为[Dominion]\n体力不高于33%时改变模式并获得护盾"
     },

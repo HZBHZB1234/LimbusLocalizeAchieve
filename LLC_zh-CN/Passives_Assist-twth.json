@@ -13,7 +13,7 @@
     {
       "id": 40003703,
       "name": "仇怨",
-      "desc": "受到技能攻击时，使自身获得2层[ResentmentSpiderDaughterTwo](每个技能最多1次)\n\n友方单位受到攻击时，使自身获得1层[ResentmentSpiderDaughterTwo](每个技能最多1次)\n\n若自身的[ResentmentSpiderDaughterTwo]层数为最大值，则使用强力攻击\n\n回合结束时，若现存体力低于80%、60%或40%，则使自身的[ResentmentSpiderDaughterTwo]层数变为最大值"
+      "desc": "受到技能攻击时，使自身获得2层[ResentmentSpiderDaughterTwo](每个技能最多1次)\n\n友方单位受到攻击时，使自身获得1层[ResentmentSpiderDaughterTwo](每个技能最多1次)\n\n若自身的[ResentmentSpiderDaughterTwo]层数为最大值，则使用强力攻击\n\n回合结束时，若自身的体力低于80%、60%或40%，则使自身的[ResentmentSpiderDaughterTwo]层数变为最大值"
     }
   ]
 }

@@ -372,7 +372,7 @@
         {
           "level": 1,
           "name": "挣扎突刺",
-          "desc": "[StartBattle] 若现存体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的拼点威力+1(最多+2)",
+          "desc": "[StartBattle] 若自身的体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的拼点威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -453,7 +453,7 @@
                   "desc": "[OnSucceedAttack] 对目标施加1层[Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 使除自身以外现存体力比例最低的1名友方单位恢复自身体力上限5%的体力"
+                  "desc": "[OnSucceedAttackHead] 使除自身以外体力比例最低的1名友方单位恢复自身体力上限5%的体力"
                 }
               ]
             }
@@ -467,7 +467,7 @@
         {
           "level": 1,
           "name": "挣扎踹击",
-          "desc": "[StartBattle] 若现存体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的基础威力+1(最多+2)",
+          "desc": "[StartBattle] 若自身的体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的基础威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -486,7 +486,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[WinDuelAttack] 使包括自身在内现存体力比例最低的2名友方单位恢复自身体力上限10%的体力"
+                  "desc": "[WinDuelAttack] 使包括自身在内体力比例最低的2名友方单位恢复自身体力上限10%的体力"
                 }
               ]
             }
@@ -553,7 +553,7 @@
         {
           "level": 1,
           "name": "挣扎横扫",
-          "desc": "[StartBattle] 若现存体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的硬币威力+1(最多+2)",
+          "desc": "[StartBattle] 若自身的体力不高于50%，则使本技能的第三枚硬币转化为[SuperCoin]\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的硬币威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [

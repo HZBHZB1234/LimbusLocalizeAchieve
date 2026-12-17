@@ -360,7 +360,7 @@
         {
           "level": 1,
           "name": "找到了！",
-          "desc": "目标每带有3级[Laceration]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 若现存体力低于50%或目标的[Laceration]强度不低于10级，则使本技能的所有硬币转化为[SuperCoin]",
+          "desc": "目标每带有3级[Laceration]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 若自身的体力低于50%或目标的[Laceration]强度不低于10级，则使本技能的所有硬币转化为[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -468,7 +468,7 @@
         {
           "level": 1,
           "name": "找到了！",
-          "desc": "目标每带有3级[Laceration]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 若现存体力低于50%或目标的[Laceration]强度不低于10级，则使本技能的所有硬币转化为[SuperCoin]",
+          "desc": "目标每带有3级[Laceration]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 若自身的体力低于50%或目标的[Laceration]强度不低于10级，则使本技能的所有硬币转化为[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [

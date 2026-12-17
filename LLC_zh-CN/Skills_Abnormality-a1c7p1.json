@@ -389,7 +389,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目标现存体力不高于30%，则击杀目标"
+                  "desc": "[OnSucceedAttack] 若目标的体力不高于30%，则击杀目标"
                 },
                 {
                   "desc": "[EnemyKill] 获得阵亡单位体力上限30%的[BloodDinner]"

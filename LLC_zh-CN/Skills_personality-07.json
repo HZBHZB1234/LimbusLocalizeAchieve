@@ -117,7 +117,7 @@
                   "desc": "[OnSucceedAttack] 使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于50%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则使目标增加1级流血 强度"
                 }
               ]
             },
@@ -127,7 +127,7 @@
                   "desc": "[OnSucceedAttack] 使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于50%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则使目标增加1级流血 强度"
                 }
               ]
             },
@@ -152,10 +152,10 @@
                   "desc": "[OnSucceedAttack] 使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于75%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的75%，则使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于50%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则使目标增加1级流血 强度"
                 }
               ]
             },
@@ -165,10 +165,10 @@
                   "desc": "[OnSucceedAttack] 使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于75%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的75%，则使目标增加1级流血 强度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若现存体力低于50%，则使目标增加1级流血 强度"
+                  "desc": "[OnSucceedAttack] 若自身的体力低于体力上限的50%，则使目标增加1级流血 强度"
                 }
               ]
             },

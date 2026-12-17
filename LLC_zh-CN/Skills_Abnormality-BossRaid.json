@@ -1019,6 +1019,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斩",
+          "desc": "[WhenUse] 使自身增加5级[Breath]强度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "咽道酒",
+          "desc": "[WhenUse] 使自身获得3层[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落酒",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+3)\n[WhenUse] 使自身增加5级[Breath]强度\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+3)\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "目标的[Laceration]强度与[Laceration]层数之和每有1点，使本硬币造成的伤害+1%(最多+20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>重复使用本硬币1次</color></mark></b></u>(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真镇终斩",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若主要目标带有[DrunkBlood]</color></mark></b></u>，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "主要目标的[Laceration]强度与[Laceration]层数之和每有1点，使本硬币造成的伤害+1%(最多+100%)"
+                },
+                {
+                  "desc": "目标每带有1层[DrunkBlood]，使本硬币造成的伤害+10%(最多+50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成本硬币最终伤害量(其[DrunkBlood]层数×5)%的色欲伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉影步",
+          "desc": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>除自身以外每有1名友方单位存活</color></mark></b></u>，使本技能的基础威力+3(最多+12)\n[OnSucceedEvade] 使自身增加3级[Breath]强度\n[EndBattle] 使自身获得2层[Breath]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "做好捕蛇的准备",
+          "desc": "[SupportAlly]\n指定体力最低的<color=#ff6000><mark color=#ff000040><b><u>黑兽 - 巳</color></mark></b></u>(若没有目标，则取消本技能)\n[CantChangeTarget]\n[EndSkill] 若目标为友方单位，<color=#ff6000><mark color=#ff000040><b><u>则对其施加5层[Vulnerable]</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斩",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+4)\n[WhenUse] 使自身获得1层[SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落酒",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+4)\n[WhenUse] 使自身获得1层[SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+4)\n[WhenUse] 使自身获得1层[SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "目标的[Laceration]强度与[Laceration]层数之和每有1点，使本硬币造成的伤害+1%(最多+40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>重复使用本硬币1次</color></mark></b></u>(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真镇终斩",
+          "desc": "[WhenUse] 目标的[Laceration]强度与自身的[Breath]强度之和每有3级，使本技能的最终威力+1(最多+6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若主要目标带有[DrunkBlood]</color></mark></b></u>，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "主要目标的[Laceration]强度与[Laceration]层数之和每有1点，使本硬币造成的伤害+1%(最多+100%)"
+                },
+                {
+                  "desc": "目标每带有1层[DrunkBlood]，使本硬币造成的伤害+10%(最多+50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成本硬币最终伤害量(其[DrunkBlood]层数×5)%的色欲伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真-真镇终斩",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>本技能优先指定贾惜春</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>装备本技能的回合内，自身受到攻击技能攻击时，对自身施加1层[ResultReduction](最多7层)</color></mark></b></u>\n[WhenUse] 若自身带有[DrunkIntoxication]，则使本技能的最终威力+1，造成的伤害+30%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[DrunkIntoxication]并结束本回合",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "主要目标的[Laceration]强度与[Laceration]层数之和每有1点，使本硬币造成的伤害+1%(最多+100%)"
+                },
+                {
+                  "desc": "目标每带有1层[DrunkBlood]，使本硬币造成的伤害+10%(最多+50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加10级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标造成本硬币最终伤害量(其[DrunkBlood]层数×10)%的色欲伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉靠",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>使自身获得1300点护盾</color></mark></b></u>并解除[DrunkShieldTurn]\n(通过该效果获得的护盾不会在回合结束时解除)\n[WhenUse] 使自身增加6级[Breath]强度并使自身获得6层[Breath]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉回攻",
+          "desc": "[DuelCounter]\n[WhenUse] 若目标带有[DrunkBlood]，则使本技能造成的伤害+50%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[SlashResistDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成本硬币最终伤害量(其[DrunkBlood]层数×5)%的色欲伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "伸长臂",
+          "desc": "[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的最终威力+1(最多+2)\n[WhenUse] 使自身获得4层[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目标带有[BurstPoison]，则对其施加2层[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "蛇啮臂",
+          "desc": "[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的最终威力+1(最多+3)\n[WhenUse] 使自身增加4级[Breath]强度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若目标带有[BurstPoison]，则使其增加2级[Burst]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "阴击贯蛇",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>若自身带有[SnakeStance]且目标带有[BurstPoison]，则使本技能转化为无法拼点的技能</color></mark></b></u>\n[WhenUse] 自身的[Breath]强度与目标的[Burst]强度之和每有6级，使本技能的最终威力+2(最多+10)\n[WinDuel] 对目标施加2层[Burst]并使自身获得2层[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "自身每带有1层[SnakeStance]，使本硬币造成的伤害+25%(最多+50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加8级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 自身每带有1层[SnakeStance]，消耗目标的3层[BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "探机而动",
+          "desc": "[CanDuelGuard]\n[StartBattle] 使自身获得3层[SnakeStance](每个技能最多1次)\n[WhenUse] 目标每带有4级[Burst]强度，使本技能的最终威力+1(最多+2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "蛇横扫",
+          "desc": "[WhenUse] 全体攻击目标的[Burst]强度之和每有4级，使本技能的最终威力+1，造成的伤害+15%(最多+5/+75%)\n[DefeatDuel] 使本技能造成的伤害-75%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加15级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加[BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗目标所有[BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "调息",
+          "desc": "[WhenUse] 对目标施加2层[Burst]\n[WhenUse] 使全体罪人增加5级[Breath]强度并使其获得3层[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加6级[Burst]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "助力",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>指定可行动的罪人中最先编入的罪人</color></mark></b></u>\n[EndSkill] 若目标为友方单位，则使其获得2层[AttackDmgUp]与3层[AttackUp]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "破毁",
+          "desc": "[WhenUse] 对目标施加2层[Burst]\n[WhenUse] 使全体罪人增加5级[Breath]强度并使其获得3层[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加6级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加4层[VulnerableShieldChun]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉睡浪浪",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>本技能指定醉手夜客</color></mark></b></u>\n[WhenUse] 对目标施加2层[Burst]\n[WhenUse] 使自身增加10级[Breath]强度并使自身获得2层[Breath]\n[StartDuel] 自身硬币朝向正面的概率固定为100%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加7级[Burst]强度并对其施加2层[Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加4层[Vulnerable]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 使本硬币造成的伤害+300%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

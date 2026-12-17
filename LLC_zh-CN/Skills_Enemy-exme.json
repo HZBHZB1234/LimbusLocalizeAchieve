@@ -166,7 +166,7 @@
         {
           "level": 1,
           "name": "连斩",
-          "desc": "若目标现存体力低于50%，则使本技能的最终威力+2\n[WhenUse] 自身每带有4级[Breath]强度，使本技能的基础威力+1(最多+5)\n[DefeatDuel] 使本技能的基础威力-13\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 消耗自身所有[Breath]",
+          "desc": "若目标的体力低于50%，则使本技能的最终威力+2\n[WhenUse] 自身每带有4级[Breath]强度，使本技能的基础威力+1(最多+5)\n[DefeatDuel] 使本技能的基础威力-13\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 消耗自身所有[Breath]",
           "coinlist": [
             {
               "coindescs": [

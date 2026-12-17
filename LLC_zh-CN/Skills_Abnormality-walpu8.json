@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "飞扑",
-          "desc": "优先指定现存体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的基础威力+1",
+          "desc": "优先指定体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的基础威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -25,7 +25,7 @@
         {
           "level": 1,
           "name": "啃食",
-          "desc": "优先指定现存体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的基础威力+1",
+          "desc": "优先指定体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的基础威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -51,7 +51,7 @@
         {
           "level": 1,
           "name": "橙子味气泡补充",
-          "desc": "优先指定现存体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的硬币威力+1",
+          "desc": "优先指定体力比例最高的敌方单位\n[WhenUse] 若目标的[Laceration]强度不低于4级，则使本技能的硬币威力+1",
           "coinlist": [
             {
               "coindescs": [

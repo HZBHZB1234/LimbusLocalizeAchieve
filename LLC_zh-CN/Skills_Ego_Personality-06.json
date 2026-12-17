@@ -149,7 +149,7 @@
           "level": 3,
           "name": "沸腾腐蚀",
           "abName": "陆行珍珠",
-          "desc": "[BeforeAttack] 若现存体力低于50%，则使本技能的攻击容量+1",
+          "desc": "[BeforeAttack] 若自身的体力低于体力上限的50%，则使本技能的攻击容量+1",
           "coinlist": [
             {
               "coindescs": [
@@ -170,7 +170,7 @@
           "level": 4,
           "name": "沸腾腐蚀",
           "abName": "陆行珍珠",
-          "desc": "[BeforeAttack] 若现存体力低于50%，则使本技能的攻击容量+1\n若现存体力低于25%，则使本技能的攻击容量额外+1",
+          "desc": "[BeforeAttack] 若自身的体力低于体力上限的50%，则使本技能的攻击容量+1\n若自身的体力低于体力上限的25%，则使本技能的攻击容量额外+1",
           "coinlist": [
             {
               "coindescs": [
@@ -196,7 +196,7 @@
           "level": 1,
           "name": "沸腾腐蚀",
           "abName": "陆行珍珠",
-          "desc": "[CantIdentify]\n指定体力最低的单位",
+          "desc": "[CantIdentify]\n指定本体体力最低的单位",
           "coinlist": [
             {
               "coindescs": [
@@ -217,7 +217,7 @@
           "level": 3,
           "name": "沸腾腐蚀",
           "abName": "陆行珍珠",
-          "desc": "[CantIdentify]\n指定体力最低的单位\n[BeforeAttack] 若现存体力低于50%，则使本技能的攻击容量+1",
+          "desc": "[CantIdentify]\n指定本体体力最低的单位\n[BeforeAttack] 若自身的体力低于体力上限的50%，则使本技能的攻击容量+1",
           "coinlist": [
             {
               "coindescs": [
@@ -238,7 +238,7 @@
           "level": 4,
           "name": "沸腾腐蚀",
           "abName": "陆行珍珠",
-          "desc": "[CantIdentify]\n指定体力最低的单位\n[BeforeAttack] 若现存体力低于50%，则使本技能的攻击容量+1\n若现存体力低于25%，则使本技能的攻击容量额外+1",
+          "desc": "[CantIdentify]\n指定本体体力最低的单位\n[BeforeAttack] 若自身的体力低于体力上限的50%，则使本技能的攻击容量+1\n若自身的体力低于体力上限的25%，则使本技能的攻击容量额外+1",
           "coinlist": [
             {
               "coindescs": [

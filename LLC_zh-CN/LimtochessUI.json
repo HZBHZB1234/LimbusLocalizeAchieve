@@ -550,7 +550,7 @@
     },
     {
       "id": "limtochess_packselect_summary_fragment_keep",
-      "content": "保存{1}枚{0}的残片"
+      "content": "保管{1}枚{0}的残片"
     },
     {
       "id": "limtochess_packselect_summary_fragment_generic",
@@ -886,7 +886,7 @@
     },
     {
       "id": "limtochess_start_rolls_bonus",
-      "content": "·根据上次的游玩进度，随机编队刷新次数+{0}"
+      "content": "· 根据上次的游玩进度，随机编队刷新次数+{0}"
     },
     {
       "id": "limtochess_start_reroll_help",
@@ -1194,7 +1194,7 @@
     },
     {
       "id": "limtochess_rest_reroll_desc",
-      "content": "用于替换卡包·人格·E.G.O"
+      "content": "用于替换卡包·人格·E.G.O。"
     },
     {
       "id": "limtochess_rest_syncup_title",
@@ -2402,7 +2402,7 @@
     },
     {
       "id": "limtochess_sync_keep",
-      "content": "·维持同步{0}阶段"
+      "content": "· 维持同步{0}阶段"
     },
     {
       "id": "limtochess_sync_card_name",
@@ -2414,15 +2414,15 @@
     },
     {
       "id": "limtochess_sync_cap_unowned",
-      "content": "（未持有：仅可升至同步3阶段）"
+      "content": "（未持有：同步上限3阶段）"
     },
     {
       "id": "limtochess_sync_cap_unowned_sub",
-      "content": "·未持有：仅可升至同步3阶段"
+      "content": "· 未持有：同步上限3阶段"
     },
     {
       "id": "limtochess_sync_generic_cost",
-      "content": "·泛用残片{0}枚"
+      "content": "· 泛用残片{0}枚"
     },
     {
       "id": "limtochess_pack_outcome_fill",
@@ -2450,7 +2450,7 @@
     },
     {
       "id": "limtochess_affiliation_tail",
-      "content": "·{0}阵营"
+      "content": "· {0}阵营"
     },
     {
       "id": "limtochess_affiliation_name_L_CORP",
@@ -2458,15 +2458,15 @@
     },
     {
       "id": "limtochess_start_topcost_block_hint",
-      "content": "·费用为{0}的人格上限{1}名。"
+      "content": "· 费用为{0}的人格上限{1}名"
     },
     {
       "id": "limtochess_start_topcost_hint",
-      "content": "·手动编队经费为{0}的人格上限{1}名（随机编队没有限制）"
+      "content": "· 手动编队经费为{0}的人格上限{1}名（随机编队没有限制）"
     },
     {
       "id": "limtochess_sync_cap_unowned_tail",
-      "content": "·未持有（上限同步{0}阶段）"
+      "content": "· 未持有（同步上限{0}阶段）"
     },
     {
       "id": "limtochess_pack_hover_replace",
@@ -2518,7 +2518,7 @@
     },
     {
       "id": "limtochess_sync_cap_unowned_short",
-      "content": "未持有（上限同步{0}阶段）"
+      "content": "未持有（同步上限{0}阶段）"
     },
     {
       "id": "limtochess_generic_rule_tail",
@@ -2650,7 +2650,7 @@
     },
     {
       "id": "limtochess_final_damage_row_deaths",
-      "content": "·阵亡{0}次"
+      "content": "· 阵亡{0}次"
     },
     {
       "id": "limtochess_final_damage_total",
@@ -2846,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "本图式的编队上限为{0}名。编入后编队人格将共计{1}名。\n会根据被移除人格的同步阶段保存部分残片。再次编入时，将应用已保存的残片。"
+      "content": "本图式的编队上限为{0}名。编入后编队人格将共计{1}名。\n会根据被移除人格的同步阶段保管部分残片。再次编入时，将应用已保管的残片。"
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -2870,7 +2870,7 @@
     },
     {
       "id": "limtochess_roster_replace_card_refund",
-      "content": "移除后，可保存{0}枚残片"
+      "content": "移除后，可保管{0}枚残片"
     },
     {
       "id": "limtochess_roster_replace_exclude",
@@ -3258,7 +3258,7 @@
     },
     {
       "id": "limtochess_packselect_summary_ego_keep",
-      "content": "保存{0}的E.G.O"
+      "content": "保管{0}的E.G.O"
     },
     {
       "id": "limtochess_packselect_ego_same_grade",
@@ -3326,7 +3326,7 @@
     },
     {
       "id": "limtochess_ink_start_reroll_info",
-      "content": "·随机编队刷新次数最多可保留{1}次。\n·随机编队刷新次数每日可恢复{0}次。\n·图式构筑结束后，可根据游玩进度获得至多{1}次随机编队刷新次数。"
+      "content": "· 随机编队刷新次数最多可保留{1}次。\n· 随机编队刷新次数每日可恢复{0}次。\n· 图式构筑结束后，可根据游玩进度获得至多{1}次随机编队刷新次数。"
     },
     {
       "id": "limtochess_ink_map_formation",
@@ -3334,7 +3334,7 @@
     },
     {
       "id": "limtochess_ink_start_deck_empty",
-      "content": "·刷新出的随机编队将会储存在界面下方，请选择心仪的编队入场。"
+      "content": "· 刷新出的随机编队将会储存在界面下方，请选择心仪的编队入场。"
     },
     {
       "id": "limtochess_ink_event_pick_skip",
@@ -3414,7 +3414,7 @@
     },
     {
       "id": "limtochess_ink_pass_beta_notice",
-      "content": "·每周最多可通过游玩图式构筑获取1000点通行证经验。\n·到达当前开放的最高等级后，继续游玩图式构筑将无法获得更多经验。\n·但后续新增成就所获取的溢出经验，将在通行证等级上限扩展时自动生效。"
+      "content": "· 每周最多可通过游玩图式构筑获取1000点通行证经验。\n· 到达当前开放的最高等级后，继续游玩图式构筑将无法获得更多经验。\n· 但后续新增成就所获取的溢出经验，将在通行证等级上限扩展时自动生效。"
     },
     {
       "id": "limtochess_ink_start_drawer_open",
@@ -3542,7 +3542,7 @@
     },
     {
       "id": "limtochess_ink_start_auto_cost_info",
-      "content": "·选择随机编队后，将自动在{0}经费内随机选择人格。"
+      "content": "· 选择随机编队后，将自动在{0}经费内随机选择人格。"
     },
     {
       "id": "limtochess_notice_roster_cap_up",
@@ -3902,7 +3902,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10917",
-      "content": "自身或现存体力比例最低的2名友方单位中有目标体力不高于70%且未带有护盾时使用守备技能"
+      "content": "自身或体力比例最低的2名友方单位中有目标体力不高于70%且未带有护盾时使用守备技能"
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
@@ -3926,7 +3926,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10717",
-      "content": "受到攻击时，现存体力不低于50%时使用守备技能"
+      "content": "受到攻击时，自身的体力不低于50%时使用守备技能"
     },
     {
       "id": "limtochess_defense_identity_condition_10117",
@@ -4434,7 +4434,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401005026",
-      "content": "[空无一人的车站]事件中选择[乘坐巴士。]选项，并通关第5图式头目遭遇战"
+      "content": "在[空无一人的车站]事件中选择[乘坐巴士。]选项，并通关第5图式头目遭遇战"
     },
     {
       "id": "mission_ui_condition_tags_401006001",
@@ -4530,7 +4530,7 @@
     },
     {
       "id": "limtochess_rerollrate_desc",
-      "content": "刷新卡牌后，人格与E.G.O会以以下概率刷新。\n展示的刷新概率仅保留两位小数并向下取整，实际总概率之和为100%。"
+      "content": "刷新卡牌后，人格与E.G.O会按以下概率刷新。\n展示的刷新概率仅保留两位小数并向下取整，实际总概率之和为100%。"
     },
     {
       "id": "limtochess_rerollrate_head_rate",
@@ -4637,32 +4637,12 @@
       "content": "E.G.O异想解析"
     },
     {
-      "id": "limtochess_egogrowth_desc",
-      "content": "选择装备中的E.G.O，使用E.G.O泛用残片提升异想解析阶段。提升的阶段仅在本次构筑中生效。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_change",
       "content": "异想解析{0}阶段 ▶ {1}阶段"
     },
     {
       "id": "limtochess_egogrowth_slot_max",
       "content": "异想解析{0}阶段（最高阶段）"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost",
-      "content": "需要{0}枚E.G.O泛用残片"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "需要{0}枚E.G.O泛用残片（不足）"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_max",
-      "content": "已处于最高阶段"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_short",
-      "content": "E.G.O泛用残片不足。"
     },
     {
       "id": "limtochess_egogrowth_confirm",
@@ -4698,11 +4678,11 @@
     },
     {
       "id": "limtochess_ink_start_ego_resource_demand",
-      "content": "生成资源/需要"
+      "content": "生成/需要的资源"
     },
     {
       "id": "limtochess_ink_start_ego_info",
-      "content": "·E.G.O随机编队，随机以{0}经费选取E.G.O。\n·E.G.O刷新可进行包括首次编队在内的共{1}次。\n·未编入的罪人的E.G.O，将在该罪人编入时装备。"
+      "content": "· E.G.O随机编队，随机以{0}经费选取E.G.O。\n· E.G.O刷新可进行包括首次编队在内的共{1}次。\n· 未编入的罪人的E.G.O，将在该罪人编入时装备。"
     },
     {
       "id": "limtochess_reward_fragment_syncup",
@@ -4710,7 +4690,7 @@
     },
     {
       "id": "limtochess_ink_start_cost_bonus_info",
-      "content": "·根据第{0}图式的奖励，下次随机编队刷新将以{1}经费选取人格。"
+      "content": "· 根据第{0}图式的奖励，下次随机编队刷新将以{1}经费选取人格。"
     },
     {
       "id": "limtochess_packselect_ego_fragments_label",
@@ -4730,11 +4710,11 @@
     },
     {
       "id": "limtochess_event_pick_ego_any_sinner",
-      "content": "请选择要获取E.G.O的罪人。未编入罪人的E.G.O将被保存，将在编入时装备。"
+      "content": "请选择要获取E.G.O的罪人。未编入罪人的E.G.O将被保管，将在编入时装备。"
     },
     {
       "id": "limtochess_event_pick_ego_store",
-      "content": "请选择要保存的E.G.O。将在编入该罪人时装备。"
+      "content": "请选择要保管的E.G.O。将在编入该罪人时装备。"
     },
     {
       "id": "limtochess_event_unrecruited_sinner",
@@ -4758,7 +4738,7 @@
     },
     {
       "id": "limtochess_event_ego_store_equip_desc",
-      "content": "选择并保存，将在该罪人编入时装备在{0}槽。"
+      "content": "选择并保管，将在编入该罪人时装备在{0}槽。"
     },
     {
       "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
@@ -4805,12 +4785,8 @@
       "content": "+"
     },
     {
-      "id": "limtochess_egogrowth_desc_stored",
-      "content": "选择装备中或保存中的E.G.O，使用E.G.O泛用残片提升异想解析阶段。保存中的E.G.O将在编入该罪人时以提升后的阶段装备。提升的阶段仅在本次构筑中生效。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_stored",
-      "content": "{0}·保存中"
+      "content": "{0}·保管中"
     },
     {
       "id": "limtochess_report_retry_button_label",
@@ -4826,7 +4802,7 @@
     },
     {
       "id": "limtochess_event_ego_full_store_desc",
-      "content": "{0}保存槽已满。\n将领取{1}枚E.G.O泛用残片。"
+      "content": "{0}保管槽已满。\n将领取{1}枚E.G.O泛用残片。"
     },
     {
       "id": "limtochess_event_ego_held_tier_up_desc",
@@ -4846,7 +4822,7 @@
     },
     {
       "id": "limtochess_confirm_ego_kept_store",
-      "content": "保存"
+      "content": "保管"
     },
     {
       "id": "limtochess_confirm_ego_swap_choice_desc",
@@ -4882,7 +4858,7 @@
     },
     {
       "id": "limtochess_elite_fragments_label_generic",
-      "content": "持有E.G.O泛用残片"
+      "content": "持有泛用残片"
     },
     {
       "id": "limtochess_notice_generic_fragment_gain",
@@ -4913,14 +4889,6 @@
       "content": "请选择要进行E.G.O异想解析的罪人。"
     },
     {
-      "id": "limtochess_egogrowth_back",
-      "content": "选择罪人"
-    },
-    {
-      "id": "limtochess_egogrowth_sinner_head",
-      "content": "进行{0}的E.G.O异想解析。"
-    },
-    {
       "id": "limtochess_egogrowth_cancel",
       "content": "取消"
     },
@@ -4929,12 +4897,24 @@
       "content": "确认"
     },
     {
-      "id": "limtochess_egogrowth_current_deck",
-      "content": "确认当前编队"
-    },
-    {
       "id": "limtochess_sideview_focus_badge",
       "content": "专注：{0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "E.G.O泛用残片数"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O泛用残片不足。"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "全E.G.O已处于最高阶段"
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "{0} E.G.O异想解析：异想解析阶段 {1} → {2}"
     }
   ]
 }

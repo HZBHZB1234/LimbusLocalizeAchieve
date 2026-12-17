@@ -913,7 +913,7 @@
         {
           "level": 1,
           "name": "汝依旧无能为力",
-          "desc": "[WhenUse] 使自身恢复8点理智值\n[WhenUse] 若主要目标现存体力低于50%，或主要目标的[Burst]与[Laceration]强度之和不低于10级，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 对自身施加1层[Vulnerable]\n- 与鸿璐拼点失败时，改为施加2层",
+          "desc": "[WhenUse] 使自身恢复8点理智值\n[WhenUse] 若主要目标的体力低于50%，或主要目标的[Burst]与[Laceration]强度之和不低于10级，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 对自身施加1层[Vulnerable]\n- 与鸿璐拼点失败时，改为施加2层",
           "coinlist": [
             {
               "coindescs": [

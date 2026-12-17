@@ -439,7 +439,7 @@
     {
       "id": 9017,
       "name": "石版字符",
-      "desc": "敌方单位陷入混乱时，使现存体力最低的人格恢复该人格体力上限5%的体力。\n\n若该人格拥有暴食攻击技能，则改为恢复体力上限10%的体力。",
+      "desc": "敌方单位陷入混乱时，使体力最低的人格恢复该人格体力上限5%的体力。\n\n若该人格拥有暴食攻击技能，则改为恢复体力上限10%的体力。",
       "simpleDesc": [
         {
           "abilityID": 9017,
@@ -688,7 +688,7 @@
     {
       "id": 9028,
       "name": "偏见",
-      "desc": "关卡的首个回合开始时，现存体力最低的友方单位恢复其体力上限15%的体力。\n\n激活傲慢完全共鸣时，战斗开始时，使现存体力最低的友方单位恢复已失去体力12.5%的体力。",
+      "desc": "关卡的首个回合开始时，体力最低的友方单位恢复其体力上限15%的体力。\n\n激活傲慢完全共鸣时，战斗开始时，使体力最低的友方单位恢复已失去体力12.5%的体力。",
       "simpleDesc": [
         {
           "abilityID": 9028,
@@ -823,7 +823,7 @@
     {
       "id": 9035,
       "name": "巫毒娃娃",
-      "desc": "回合开始时，对全体敌方单位造成3点固定嫉妒伤害。\n\n对现存体力低于33%的敌方单位施加1层[ResultReduction]。",
+      "desc": "回合开始时，对全体敌方单位造成3点固定嫉妒伤害。\n\n对体力低于33%的敌方单位施加1层[ResultReduction]。",
       "simpleDesc": [
         {
           "abilityID": 9035,
@@ -838,7 +838,7 @@
     {
       "id": 19035,
       "name": "巫毒娃娃+",
-      "desc": "回合开始时，对全体敌方单位造成<style=\"upgradeHighlight\">4点固定嫉妒伤害</style>。\n\n对<style=\"upgradeHighlight\">现存体力低于50%</style>的敌方单位施加1层[ResultReduction]。",
+      "desc": "回合开始时，对全体敌方单位造成<style=\"upgradeHighlight\">4点固定嫉妒伤害</style>。\n\n对<style=\"upgradeHighlight\">体力低于50%</style>的敌方单位施加1层[ResultReduction]。",
       "simpleDesc": [
         {
           "abilityID": 19035,
@@ -853,7 +853,7 @@
     {
       "id": 29035,
       "name": "巫毒娃娃++",
-      "desc": "回合开始时，对全体敌方单位造成<style=\"upgradeHighlight\">5点固定嫉妒伤害</style>。\n\n对现存体力低于50%的敌方单位<style=\"upgradeHighlight\">施加2层[ResultReduction]</style>。",
+      "desc": "回合开始时，对全体敌方单位造成<style=\"upgradeHighlight\">5点固定嫉妒伤害</style>。\n\n对体力低于50%的敌方单位<style=\"upgradeHighlight\">施加2层[ResultReduction]</style>。",
       "simpleDesc": [
         {
           "abilityID": 29035,
@@ -2170,7 +2170,7 @@
     {
       "id": 9076,
       "name": "便携式急救包",
-      "desc": "回合开始时，使现存体力不高于50%的1名友方单位恢复其体力上限25%的体力(单位阵亡时不触发，每场战斗最多1次)",
+      "desc": "回合开始时，使体力不高于50%的1名友方单位恢复其体力上限25%的体力(单位阵亡时不触发，每场战斗最多1次)",
       "simpleDesc": [
         {
           "abilityID": 9076,
@@ -2824,7 +2824,7 @@
     {
       "id": 9104,
       "name": "火光花",
-      "desc": "若暴怒共鸣数不低于3，则使增加[Combustion]强度，施加[Combustion]层数或施加特殊烧伤的技能的拼点威力+1\n- 若暴怒完全共鸣数不低于3或暴怒共鸣数不低于6，则改为拼点威力+2\n\n[第1、第2顺位人格专属]\n\n友方单位攻击敌方单位时，若目标现存体力不高于(目标的[Combustion]强度)%(若是异想体，则改为本体体力)，则使该友方单位增加[Combustion]强度，施加[Combustion]层数或施加特殊烧伤的攻击技能造成的伤害+50%。",
+      "desc": "若暴怒共鸣数不低于3，则使增加[Combustion]强度，施加[Combustion]层数或施加特殊烧伤的技能的拼点威力+1\n- 若暴怒完全共鸣数不低于3或暴怒共鸣数不低于6，则改为拼点威力+2\n\n[第1、第2顺位人格专属]\n\n友方单位攻击敌方单位时，若目标的体力不高于(目标的[Combustion]强度)%(若是异想体，则改为本体体力)，则使该友方单位增加[Combustion]强度，施加[Combustion]层数或施加特殊烧伤的攻击技能造成的伤害+50%。",
       "simpleDesc": [
         {
           "abilityID": 9104,
@@ -3579,7 +3579,7 @@
     {
       "id": 9133,
       "name": "解除限制的除颤仪",
-      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和)点体力与理智值。\n\n若现存体力不高于50%，则使恢复量变为1.5倍。",
+      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和)点体力与理智值。\n\n若剩余的体力不高于50%，则使恢复量变为1.5倍。",
       "simpleDesc": [
         {
           "abilityID": 9133,
@@ -3590,7 +3590,7 @@
     {
       "id": 19133,
       "name": "解除限制的除颤仪+",
-      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和<style=\"upgradeHighlight\">+1</style>)点体力与理智值。\n\n若现存体力不高于50%，则使恢复量<style=\"upgradeHighlight\">变为2倍</style>。",
+      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和<style=\"upgradeHighlight\">+1</style>)点体力与理智值。\n\n若剩余的体力不高于50%，则使恢复量<style=\"upgradeHighlight\">变为2倍</style>。",
       "simpleDesc": [
         {
           "abilityID": 19133,
@@ -3601,7 +3601,7 @@
     {
       "id": 29133,
       "name": "解除限制的除颤仪++",
-      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和<style=\"upgradeHighlight\">+2</style>)点体力与理智值。\n\n若现存体力不高于<style=\"upgradeHighlight\">75</style>%，则使恢复量变为2倍。",
+      "desc": "回合结束时，使自身恢复(本回合攻击技能消耗的[Charge]层数与特殊充能之和<style=\"upgradeHighlight\">+2</style>)点体力与理智值。\n\n若剩余的体力不高于<style=\"upgradeHighlight\">75</style>%，则使恢复量变为2倍。",
       "simpleDesc": [
         {
           "abilityID": 29133,
@@ -4292,7 +4292,7 @@
     {
       "id": 9154,
       "name": "强压的重担",
-      "desc": "回合结束时，若没有除自身以外的友方单位存活，则下回合消耗剩余体力5%的体力并使自身获得2层[Enhancement](现存体力不高于25%时不生效)。\n\n若自身剩余体力不高于50%，则改为获得3层[Enhancement]。",
+      "desc": "回合结束时，若没有除自身以外的友方单位存活，则下回合消耗剩余体力5%的体力并使自身获得2层[Enhancement](体力不高于25%时不生效)。\n\n若自身剩余体力不高于50%，则改为获得3层[Enhancement]。",
       "simpleDesc": [
         {
           "abilityID": 9154,
@@ -4637,7 +4637,7 @@
     {
       "id": 9192,
       "name": "重叠的创可贴",
-      "desc": "回合结束时，使带有流血 且现存体力最低的1名人格恢复其体力上限5%的体力。",
+      "desc": "回合结束时，使带有流血 且体力最低的1名人格恢复其体力上限5%的体力。",
       "simpleDesc": [
         {
           "abilityID": 9192,
@@ -4648,7 +4648,7 @@
     {
       "id": 19192,
       "name": "重叠的创可贴+",
-      "desc": "回合结束时，使带有流血 且现存体力最低的<style=\"upgradeHighlight\">2名</style>人格恢复其体力上限5%的体力。",
+      "desc": "回合结束时，使带有流血 且体力最低的<style=\"upgradeHighlight\">2名</style>人格恢复其体力上限5%的体力。",
       "simpleDesc": [
         {
           "abilityID": 19192,

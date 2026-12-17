@@ -827,7 +827,7 @@
         {
           "level": 1,
           "name": "冲刺",
-          "desc": "[WhenUse] 目标的[Vibration]强度与[Sinking]强度之和每有4级，使本技能的最终威力+1(最多+3)\n[WhenUse] 若现存体力不高于50%，则触发以下效果\n- 令本技能增加的[Vibration]强度与施加的[Vibration]层数额外+2\n- 使本技能的最后一枚硬币转化为[SuperCoin]，命中时使目标[VibrationExplosion]，并使其[Vibration]层数减少1层",
+          "desc": "[WhenUse] 目标的[Vibration]强度与[Sinking]强度之和每有4级，使本技能的最终威力+1(最多+3)\n[WhenUse] 若自身的体力不高于50%，则触发以下效果\n- 令本技能增加的[Vibration]强度与施加的[Vibration]层数额外+2\n- 使本技能的最后一枚硬币转化为[SuperCoin]，命中时使目标[VibrationExplosion]，并使其[Vibration]层数减少1层",
           "coinlist": [
             {
               "coindescs": [
@@ -853,7 +853,7 @@
         {
           "level": 1,
           "name": "猛烈冲刺",
-          "desc": "[WhenUse] 目标的[Vibration]强度与[Sinking]强度之和每有4级，使本技能的最终威力+1(最多+3)\n[WhenUse] 若现存体力不高于50%，则触发以下效果\n- 令本技能增加的[Vibration]强度与施加的[Vibration]层数额外+2\n- 使本技能的第2、3枚硬币转化为[SuperCoin]，第2枚硬币命中时使目标[VibrationExplosion]，并使其[Vibration]层数减少1层",
+          "desc": "[WhenUse] 目标的[Vibration]强度与[Sinking]强度之和每有4级，使本技能的最终威力+1(最多+3)\n[WhenUse] 若自身的体力不高于50%，则触发以下效果\n- 令本技能增加的[Vibration]强度与施加的[Vibration]层数额外+2\n- 使本技能的第2、3枚硬币转化为[SuperCoin]，第2枚硬币命中时使目标[VibrationExplosion]，并使其[Vibration]层数减少1层",
           "coinlist": [
             {
               "coindescs": [

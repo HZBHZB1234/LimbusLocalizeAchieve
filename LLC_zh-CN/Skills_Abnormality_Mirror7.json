@@ -385,7 +385,7 @@
         {
           "level": 1,
           "name": "不觉得很热乎吗？！",
-          "desc": "[WhenUse] 若自身带有[ReinforcedTattooSpider]，则使本技能未摧毁的硬币命中时对目标额外造成10点打击伤害\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若现存体力不高于50%，则使本技能造成的伤害+40%",
+          "desc": "[WhenUse] 若自身带有[ReinforcedTattooSpider]，则使本技能未摧毁的硬币命中时对目标额外造成10点打击伤害\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -575,7 +575,7 @@
         {
           "level": 1,
           "name": "该到融化而死的时间了",
-          "desc": "[WhenUse] 若自身带有[ReinforcedTattooSpider]，则使本技能未摧毁的硬币命中时对目标额外造成10点斩击伤害\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若现存体力不高于50%，则使本技能造成的伤害+40%",
+          "desc": "[WhenUse] 若自身带有[ReinforcedTattooSpider]，则使本技能未摧毁的硬币命中时对目标额外造成10点斩击伤害\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -678,7 +678,7 @@
         {
           "level": 1,
           "name": "穿腹[莱瓦汀]",
-          "desc": "[BeforeUse] 使自身失去10点理智值\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若现存体力不高于50%，则使本技能造成的伤害+40%\n[BeforeAttack] 使自身增加(本技能的硬币数×2)级[Combustion]强度",
+          "desc": "[BeforeUse] 使自身失去10点理智值\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%\n[BeforeAttack] 使自身增加(本技能的硬币数×2)级[Combustion]强度",
           "coinlist": [
             {
               "coindescs": [

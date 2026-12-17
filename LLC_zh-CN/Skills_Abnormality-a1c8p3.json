@@ -1175,7 +1175,7 @@
         {
           "level": 1,
           "name": "汝依旧无能为力",
-          "desc": "[WhenUse] 使自身获得[OutpouringAnger]\n[WhenUse] 使自身恢复8点理智值\n[WhenUse] 若主要目标现存体力低于50%，或主要目标的[Burst]与[Laceration]强度之和不低于10级，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 对自身施加1层[Vulnerable]\n- 与鸿璐拼点失败时，改为施加2层",
+          "desc": "[WhenUse] 使自身获得[OutpouringAnger]\n[WhenUse] 使自身恢复8点理智值\n[WhenUse] 若主要目标的体力低于50%，或主要目标的[Burst]与[Laceration]强度之和不低于10级，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 对自身施加1层[Vulnerable]\n- 与鸿璐拼点失败时，改为施加2层",
           "coinlist": [
             {
               "coindescs": [
@@ -1313,12 +1313,12 @@
         {
           "level": 1,
           "name": "化作史弥胤之助力吧！",
-          "desc": "若目标现存体力不低于50%，则使本技能的硬币威力+1",
+          "desc": "若目标的体力不低于50%，则使本技能的硬币威力+1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使未带有[ImperfectEternalLife]的友方单位中现存体力最低的1名友方单位恢复其体力上限15%的体力"
+                  "desc": "[OnSucceedAttack] 使未带有[ImperfectEternalLife]的友方单位中体力最低的1名友方单位恢复其体力上限15%的体力"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
@@ -1328,7 +1328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使未带有[ImperfectEternalLife]的友方单位中现存体力最低的1名友方单位恢复其体力上限15%的体力"
+                  "desc": "[OnSucceedAttack] 使未带有[ImperfectEternalLife]的友方单位中体力最低的1名友方单位恢复其体力上限15%的体力"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
@@ -1439,7 +1439,7 @@
         {
           "level": 1,
           "name": "予吾生命",
-          "desc": "若目标现存体力不低于50%，则使本技能的硬币威力+1",
+          "desc": "若目标的体力不低于50%，则使本技能的硬币威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -1471,7 +1471,7 @@
         {
           "level": 1,
           "name": "赐吾欢愉",
-          "desc": "若目标现存体力不低于50%，则使本技能的拼点威力+2\n[WhenUse] 使贾母恢复10点理智值",
+          "desc": "若目标的体力不低于50%，则使本技能的拼点威力+2\n[WhenUse] 使贾母恢复10点理智值",
           "coinlist": [
             {
               "coindescs": [

@@ -63,7 +63,7 @@
     {
       "id": 9431,
       "name": "损坏的小提琴",
-      "desc": "[第5、第6顺位人格专属]\n\n若现存体力不高于45%，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若现存体力不高于20%，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)",
+      "desc": "[第5、第6顺位人格专属]\n\n若自身的体力不高于45%，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若自身的体力不高于20%，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)",
       "simpleDesc": [
         {
           "abilityID": 9431,
@@ -78,7 +78,7 @@
     {
       "id": 19431,
       "name": "损坏的小提琴+",
-      "desc": "[第5、第6顺位人格专属]\n\n若现存体力不高于<style=\"upgradeHighlight\">65%</style>，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若现存体力不高于<style=\"upgradeHighlight\">40%</style>，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n<style=\"upgradeHighlight\">拼点胜利且拼点次数不低于5次时，使拼点胜利的技能造成的伤害+(拼点次数×2)%(最多+20%)</style>",
+      "desc": "[第5、第6顺位人格专属]\n\n若自身的体力不高于<style=\"upgradeHighlight\">65%</style>，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若自身的体力不高于<style=\"upgradeHighlight\">40%</style>，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n<style=\"upgradeHighlight\">拼点胜利且拼点次数不低于5次时，使拼点胜利的技能造成的伤害+(拼点次数×2)%(最多+20%)</style>",
       "simpleDesc": [
         {
           "abilityID": 19431,
@@ -97,7 +97,7 @@
     {
       "id": 29431,
       "name": "损坏的小提琴++",
-      "desc": "[第5、第6顺位人格专属]\n\n若现存体力不高于65%，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若现存体力不高于40%，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n拼点胜利且拼点次数不低于5次时，使拼点胜利的技能造成的伤害<style=\"upgradeHighlight\">+(拼点次数×3)%(最多+30%)</style>",
+      "desc": "[第5、第6顺位人格专属]\n\n若自身的体力不高于65%，则拼点胜利时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n若自身的体力不高于40%，则改为使用技能时使自身获得1层[AttackUp]与1层[TakeHpHealIncrease](每回合每名单位最多2次)\n\n拼点胜利且拼点次数不低于5次时，使拼点胜利的技能造成的伤害<style=\"upgradeHighlight\">+(拼点次数×3)%(最多+30%)</style>",
       "simpleDesc": [
         {
           "abilityID": 29431,
@@ -131,7 +131,7 @@
     {
       "id": 9435,
       "name": "管家式束缚法",
-      "desc": "回合开始时，对上回合解除混乱的敌方单位施加1层[Binding]\n\n现存体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+7.5%",
+      "desc": "回合开始时，对上回合解除混乱的敌方单位施加1层[Binding]\n\n体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+7.5%",
       "simpleDesc": [
         {
           "abilityID": 9435,
@@ -146,7 +146,7 @@
     {
       "id": 19435,
       "name": "管家式束缚法+",
-      "desc": "回合开始时，对上回合解除混乱的敌方单位施加<style=\"upgradeHighlight\">2</style>层[Binding]\n\n现存体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+<style=\"upgradeHighlight\">10%</style>",
+      "desc": "回合开始时，对上回合解除混乱的敌方单位施加<style=\"upgradeHighlight\">2</style>层[Binding]\n\n体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+<style=\"upgradeHighlight\">10%</style>",
       "simpleDesc": [
         {
           "abilityID": 19435,
@@ -161,7 +161,7 @@
     {
       "id": 29435,
       "name": "管家式束缚法++",
-      "desc": "回合开始时，对上回合解除混乱的敌方单位施加<style=\"upgradeHighlight\">3</style>层[Binding]\n\n现存体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+<style=\"upgradeHighlight\">12.5%</style>",
+      "desc": "回合开始时，对上回合解除混乱的敌方单位施加<style=\"upgradeHighlight\">3</style>层[Binding]\n\n体力比例最高的友方单位攻击命中时，若目标陷入混乱，则每层混乱阶段使造成的伤害+<style=\"upgradeHighlight\">12.5%</style>",
       "simpleDesc": [
         {
           "abilityID": 29435,

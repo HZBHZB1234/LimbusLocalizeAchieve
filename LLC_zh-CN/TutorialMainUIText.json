@@ -1398,7 +1398,7 @@
     },
     {
       "id": "tutorial_mainui_19_mirrordungeon_desc_12",
-      "content": "完成初始人格设置后，按“确认”能够进入镜像迷宫。"
+      "content": "完成人格与E.G.O设置后，按“确认”能够进入镜像迷宫。"
     },
     {
       "id": "tutorial_mainui_19_mirrordungeon_title_13",
@@ -2222,7 +2222,7 @@
     },
     {
       "id": "tutorial_mainui_25_walpu2_03_desc_02",
-      "content": "通过绿色的黎明考验普通难度，将解锁其困难难度。在困难难度下，人格的等级、同步阶段与E.G.O异想解析进度将保持不变。"
+      "content": "通过绿色的黎明考验普通难度，将解锁其困难难度。在困难难度下，人格的等级、同步阶段与E.G.O异想解析阶段将保持不变。"
     },
     {
       "id": "tutorial_mainui_25_walpu2_04_title_01",
@@ -5987,6 +5987,14 @@
     {
       "id": "TutoEvent9130_P12_D1",
       "content": "活动结束后，可在驾驶席 - [外传故事]及放映室 - [其他剧情]中，重温切磋琢春的战斗和剧情。"
+    },
+    {
+      "id": "TutoBossraid_P7_D2",
+      "content": "每个编队在整场战斗中可进行的回合数有限。"
+    },
+    {
+      "id": "TutoBossraid_P8_D2",
+      "content": "如果在战斗中超过了一定回合或是选择了战斗结束，头目的阶段、体力、理智值以及剩余的E.G.O资源都会被保存并继承至下一个编队，从而可以继续进行战斗。"
     }
   ]
 }

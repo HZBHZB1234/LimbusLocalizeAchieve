@@ -938,7 +938,7 @@
         {
           "level": 1,
           "name": "扭动",
-          "desc": "[WinDuel] 若目标现存体力为100%，则使本技能造成的伤害+30%\n[DefeatDuel] 对自身施加3层[DefenseDown]",
+          "desc": "[WinDuel] 若目标的体力为100%，则使本技能造成的伤害+30%\n[DefeatDuel] 对自身施加3层[DefenseDown]",
           "coinlist": [
             {
               "coindescs": [
@@ -1101,7 +1101,7 @@
         {
           "level": 1,
           "name": "逐鼠",
-          "desc": "[WinDuel] 若目标现存体力不低于80%，则使本技能造成的伤害+50%\n[DefeatDuel] 对自身施加2层[DefenseDown]",
+          "desc": "[WinDuel] 若目标的体力不低于80%，则使本技能造成的伤害+50%\n[DefeatDuel] 对自身施加2层[DefenseDown]",
           "coinlist": [
             {
               "coindescs": [

@@ -680,7 +680,7 @@
           "level": 1,
           "name": "以爱与憎之名-大阿卡纳光破斩！！！",
           "abName": "憎恶皇后",
-          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得1层[MagicalGirlResponse](最多3名)\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+3)\n\n[EndSkill] 消耗自身所有[Charge]层数并使现存体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多5%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
+          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得1层[MagicalGirlResponse](最多3名)\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+3)\n\n[EndSkill] 消耗自身所有[Charge]层数并使体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多5%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
           "coinlist": [
             {
               "coindescs": [
@@ -711,7 +711,7 @@
           "level": 3,
           "name": "以爱与憎之名-大阿卡纳光破斩！！！",
           "abName": "憎恶皇后",
-          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得1层[MagicalGirlResponse](最多3名)\n<style=\"highlight\">- 若自身带有[MagicalGirlAppear]，则改为随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得2层[MagicalGirlResponse](最多3名)</style>\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+<style=\"highlight\">5</style>)\n[EndSkill] 消耗自身所有[Charge]层数并使现存体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多<style=\"highlight\">8</style>%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
+          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得1层[MagicalGirlResponse](最多3名)\n<style=\"highlight\">- 若自身带有[MagicalGirlAppear]，则改为随机使除自身以外的1+(嫉妒共鸣数/3)名友方单位获得2层[MagicalGirlResponse](最多3名)</style>\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+<style=\"highlight\">5</style>)\n[EndSkill] 消耗自身所有[Charge]层数并使体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多<style=\"highlight\">8</style>%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
           "coinlist": [
             {
               "coindescs": [
@@ -742,7 +742,7 @@
           "level": 4,
           "name": "以爱与憎之名-大阿卡纳光破斩！！！",
           "abName": "憎恶皇后",
-          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/<style=\"highlight\">2</style>)名友方单位获得1层[MagicalGirlResponse](最多<style=\"highlight\">4</style>名)\n- 若自身带有[MagicalGirlAppear]，则改为随机使除自身以外的1+(嫉妒共鸣数/<style=\"highlight\">2</style>)名友方单位获得2层[MagicalGirlResponse](最多<style=\"highlight\">4</style>名)\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+5)\n<style=\"highlight\">- 若自身带有[MagicalGirlAppear]，则改为使本技能的攻击容量+(自身的[Charge]强度)(最多+5)</style>\n\n[EndSkill] 消耗自身所有[Charge]层数并使现存体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多<style=\"highlight\">10</style>%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
+          "desc": "[BeforeAttack] 随机使除自身以外的1+(嫉妒共鸣数/<style=\"highlight\">2</style>)名友方单位获得1层[MagicalGirlResponse](最多<style=\"highlight\">4</style>名)\n- 若自身带有[MagicalGirlAppear]，则改为随机使除自身以外的1+(嫉妒共鸣数/<style=\"highlight\">2</style>)名友方单位获得2层[MagicalGirlResponse](最多<style=\"highlight\">4</style>名)\n\n[BeforeAttack] 使本技能的攻击容量+(自身的[Charge]强度-1)(最多+5)\n<style=\"highlight\">- 若自身带有[MagicalGirlAppear]，则改为使本技能的攻击容量+(自身的[Charge]强度)(最多+5)</style>\n\n[EndSkill] 消耗自身所有[Charge]层数并使体力比例最低的2+(嫉妒共鸣数/2)名友方单位恢复(消耗的[Charge]层数)%的体力(最多5名，最多<style=\"highlight\">10</style>%)\n\n[EndSkill] 若自身为脑叶公司E.G.O::以爱与憎之名 堂吉诃德，则使自身获得1层[ArcanaQueenOfHate]",
           "coinlist": [
             {
               "coindescs": [

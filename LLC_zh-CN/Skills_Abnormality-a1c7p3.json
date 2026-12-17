@@ -51,7 +51,7 @@
         {
           "level": 1,
           "name": "今天有想过血吗？",
-          "desc": "[WhenUse] 使自身增加10级[Laceration]强度\n[WhenUse] 消耗最多30层[BloodDinner]，并使现存体力最低的1名友方单位(本体与部位)恢复(消耗的[BloodDinner]层数×2)点体力(不包括自身；向下取整)",
+          "desc": "[WhenUse] 使自身增加10级[Laceration]强度\n[WhenUse] 消耗最多30层[BloodDinner]，并使体力最低的1名友方单位(本体与部位)恢复(消耗的[BloodDinner]层数×2)点体力(不包括自身；向下取整)",
           "coinlist": [
             {
               "coindescs": [
@@ -77,7 +77,7 @@
         {
           "level": 1,
           "name": "还在想着血吗？",
-          "desc": "[WhenUse] 使自身增加10级[Laceration]强度\n[WhenUse] 消耗最多20层[BloodDinner]，并使自身与现存体力最低的1名友方单位(本体与部位)恢复(消耗的[BloodDinner]层数×2)点体力\n- 若没有剩余友方单位存活，则改为使自身恢复的体力变为2倍",
+          "desc": "[WhenUse] 使自身增加10级[Laceration]强度\n[WhenUse] 消耗最多20层[BloodDinner]，并使自身与体力最低的1名友方单位(本体与部位)恢复(消耗的[BloodDinner]层数×2)点体力\n- 若没有剩余友方单位存活，则改为使自身恢复的体力变为2倍",
           "coinlist": [
             {
               "coindescs": [
@@ -978,7 +978,7 @@
         {
           "level": 1,
           "name": "叽咿咿",
-          "desc": "[StartBattle] 使包括自身在内现存体力比例最低的1名友方单位获得3层[DefenseUp]\n[WhenUse] 自身每带有5层[DefenseUp]，使本技能的基础威力+1(最多+4)",
+          "desc": "[StartBattle] 使包括自身在内体力比例最低的1名友方单位获得3层[DefenseUp]\n[WhenUse] 自身每带有5层[DefenseUp]，使本技能的基础威力+1(最多+4)",
           "coinlist": [
             {},
             {},

@@ -902,7 +902,7 @@
         {
           "level": 1,
           "name": "深剜",
-          "desc": "[BeforeAttack] 若目标现存体力低于50%，则额外使用本技能的第1、2枚硬币1次",
+          "desc": "[BeforeAttack] 若目标的体力低于50%，则额外使用本技能的第1、2枚硬币1次",
           "coinlist": [
             {
               "coindescs": [
@@ -2265,7 +2265,7 @@
         {
           "level": 1,
           "name": "尖钉洗礼",
-          "desc": "若现存体力低于50%，则令本技能施加的N公司的尖钉 层数额外+1层",
+          "desc": "若自身的体力低于50%，则令本技能施加的N公司的尖钉 层数额外+1层",
           "coinlist": [
             {
               "coindescs": [
@@ -3973,7 +3973,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "咒缚增殖",
+          "name": "增殖的诅咒",
           "desc": "",
           "coinlist": [
             {
@@ -3999,7 +3999,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "伤口开裂",
+          "name": "裂开的伤口",
           "desc": "",
           "coinlist": [
             {},
@@ -4140,7 +4140,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "咒缚增殖",
+          "name": "增殖的诅咒",
           "desc": "[WhenUse] 使自身获得2层纠缠的咒符 ",
           "coinlist": [
             {

@@ -149,6 +149,12 @@
       "panicName": "仿造的父辈",
       "lowMoraleDescription": "- 回合开始时，使自身增加5级[Combustion]强度与5级[Laceration]强度",
       "panicDescription": "- 回合开始时，使自身增加5级[Combustion]强度与5级[Laceration]强度并对自身施加3层[Combustion]与3层[Laceration]"
+    },
+    {
+      "id": 1127,
+      "panicName": "醉手夜客",
+      "lowMoraleDescription": "受到的伤害+10%，造成的反击伤害+30%",
+      "panicDescription": "自身的最终威力+1，受到的伤害+20%，造成的反击伤害+50%"
     }
   ]
 }

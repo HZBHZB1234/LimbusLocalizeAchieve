@@ -1689,7 +1689,7 @@
                   "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度与3级[Burst]强度"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 使现存体力最低的玫瑰恢复其体力上限10%的体力"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使体力最低的玫瑰恢复其体力上限10%的体力"
                 }
               ]
             }

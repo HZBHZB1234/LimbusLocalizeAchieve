@@ -230,6 +230,20 @@
       "id": 9129,
       "openCondition": "通过第10次 瓦尔普吉斯之夜",
       "relatedChapterText": "第10次 瓦尔普吉斯之夜"
+    },
+    {
+      "id": 9130,
+      "openCondition": "通过切磋琢春 复刻",
+      "openConditionNumber": "通过8.5-3困难难度",
+      "relatedChapterText": "切磋琢春 复刻"
+    },
+    {
+      "id": 913020,
+      "openCondition": "通关映射战斗][斗战射映 - 切磋琢春 复刻 普通难度"
+    },
+    {
+      "id": 913021,
+      "openCondition": "通关映射战斗][斗战射映 - 切磋琢春 复刻 困难难度"
     }
   ]
 }

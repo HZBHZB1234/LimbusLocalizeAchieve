@@ -1249,7 +1249,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "咽头酒",
+          "name": "咽道酒",
           "desc": "[WhenUse] 目标每带有5级[Laceration]强度，使本技能的基础威力+1(最多+2)\n[WhenUse] 使自身获得1层[SipOfAlcohol]",
           "coinlist": [
             {

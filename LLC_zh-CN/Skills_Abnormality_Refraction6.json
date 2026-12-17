@@ -203,7 +203,7 @@
         {
           "level": 1,
           "name": "乱击",
-          "desc": "[WhenUse]\n- 目标的[Combustion]强度与[Laceration]强度之和每有8级，使本技能的拼点威力+1(最多+3)\n- 自身每带有8级[Breath]强度，使本技能造成的伤害+10%(最多+30%)\n- 使自身增加2级[Breath]强度\n- 若现存体力低于66%/33%，则使本技能的最后一枚/所有硬币转化为[SuperCoin]",
+          "desc": "[WhenUse]\n- 目标的[Combustion]强度与[Laceration]强度之和每有8级，使本技能的拼点威力+1(最多+3)\n- 自身每带有8级[Breath]强度，使本技能造成的伤害+10%(最多+30%)\n- 使自身增加2级[Breath]强度\n- 若自身的体力低于66%/33%，则使本技能的最后一枚/所有硬币转化为[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -235,7 +235,7 @@
         {
           "level": 1,
           "name": "粉碎",
-          "desc": "[WhenUse]\n- 目标的[Combustion]强度与[Laceration]强度之和每有8级，使本技能的拼点威力+1(最多+3)\n- 自身每带有8级[Breath]强度，使本技能造成的伤害+10%(最多+30%)\n- 使自身获得2层[Breath]\n- 若现存体力低于66%/33%，则使本技能的最后一枚/所有硬币转化为[SuperCoin]",
+          "desc": "[WhenUse]\n- 目标的[Combustion]强度与[Laceration]强度之和每有8级，使本技能的拼点威力+1(最多+3)\n- 自身每带有8级[Breath]强度，使本技能造成的伤害+10%(最多+30%)\n- 使自身获得2层[Breath]\n- 若自身的体力低于66%/33%，则使本技能的最后一枚/所有硬币转化为[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -298,7 +298,7 @@
         {
           "level": 1,
           "name": "锻冶",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 目标每带有6级[Combustion]强度，使本技能的拼点威力+1(最多+6)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 目标每带有6级[Combustion]强度，使本技能的拼点威力+1(最多+6)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -324,7 +324,7 @@
         {
           "level": 1,
           "name": "焚毁",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 主要目标每带有6级[Combustion]强度，使本技能的拼点威力+1(最多+6)\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPastActivate]层数×2)%</u></b></mark></color>(最多+60%)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 主要目标每带有6级[Combustion]强度，使本技能的拼点威力+1(最多+6)\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPastActivate]层数×2)%</u></b></mark></color>(最多+60%)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -349,7 +349,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>触发目标的[Combustion]2次</u></b></mark></color>，并使其[Combustion]层数减少2层"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则触发主要目标的[Combustion]1次</u></b></mark></color>，并使其[Combustion]层数减少1层"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则触发主要目标的[Combustion]1次</u></b></mark></color>，并使其[Combustion]层数减少1层"
                 }
               ]
             }
@@ -404,7 +404,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>触发目标的[Combustion]2次</u></b></mark></color>，并使其[Combustion]层数减少2层"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则触发目标的[Combustion]1次</u></b></mark></color>，并使其[Combustion]层数减少1层"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则触发目标的[Combustion]1次</u></b></mark></color>，并使其[Combustion]层数减少1层"
                 }
               ]
             }
@@ -418,7 +418,7 @@
         {
           "level": 1,
           "name": "无常",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的拼点威力+1，造成的伤害+10%(分别最多+6，+60%)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[BeforeAttack] 使自身增加2级[Breath]强度并使自身获得2层[Breath]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的拼点威力+1，造成的伤害+10%(分别最多+6，+60%)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[BeforeAttack] 使自身增加2级[Breath]强度并使自身获得2层[Breath]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -444,7 +444,7 @@
         {
           "level": 1,
           "name": "穿空",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的拼点威力+1，造成的伤害+10%(分别最多+6，+60%)\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPresentActivate]层数×2)%</u></b></mark></color>(最多+60%)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[BeforeAttack] 使自身增加3级[Breath]强度并使自身获得2层[Breath]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的拼点威力+1，造成的伤害+10%(分别最多+6，+60%)\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPresentActivate]层数×2)%</u></b></mark></color>(最多+60%)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[BeforeAttack] 使自身增加3级[Breath]强度并使自身获得2层[Breath]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -469,7 +469,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>使本硬币造成的伤害+(自身的[Breath]层数)%</u></b></mark></color>(最多+50%)"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则使本硬币造成的伤害+(自身的[Breath]层数)%</u></b></mark></color>(最多+30%)"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则使本硬币造成的伤害+(自身的[Breath]层数)%</u></b></mark></color>(最多+30%)"
                 }
               ]
             },
@@ -482,7 +482,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>使本硬币造成的伤害+(自身的[Breath]强度×2)%</u></b></mark></color>(最多+100%)"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则使本硬币造成的伤害+(自身的[Breath]强度)%</u></b></mark></color>(最多+50%)"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则使本硬币造成的伤害+(自身的[Breath]强度)%</u></b></mark></color>(最多+50%)"
                 }
               ]
             }
@@ -496,7 +496,7 @@
         {
           "level": 1,
           "name": "破邪",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的最终威力+1，造成的伤害+20%(分别最多+6，+120%)\n- 使自身增加4级[Breath]强度并使自身获得4层[Breath]\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPresentActivate]层数×4)%(最多+120%)</u></b></mark></color>\n[BeforeAttack] 若自身的[Breath]强度不低于20级，则消耗最多20级超过20级的[Breath]强度并使本技能造成的伤害+(消耗的[Breath]强度×5)%(最多+100%)\n- 若拼点失败，则该效果不会触发\n[WinDuel] 使自身获得5层[StackPresentActivate]\n[DefeatDuel]\n- 使自身的[StackPresentActivate]层数减半(向下取整)\n- 对自身施加2层[AttackDmgDown]与1层[Paralysis]\n- 直到本技能攻击后，目标不会陷入混乱\n[EndSkill] 若击杀目标，则对现存体力最高的目标重复使用本技能(每回合最多1次)\n- 若拼点失败，则该效果不会触发",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 自身每带有6级[Breath]强度，使本技能的最终威力+1，造成的伤害+20%(分别最多+6，+120%)\n- 使自身增加4级[Breath]强度并使自身获得4层[Breath]\n- <color=#ff6000><mark=#ff000040><b><u>使本技能造成的伤害+(自身的[StackPresentActivate]层数×4)%(最多+120%)</u></b></mark></color>\n[BeforeAttack] 若自身的[Breath]强度不低于20级，则消耗最多20级超过20级的[Breath]强度并使本技能造成的伤害+(消耗的[Breath]强度×5)%(最多+100%)\n- 若拼点失败，则该效果不会触发\n[WinDuel] 使自身获得5层[StackPresentActivate]\n[DefeatDuel]\n- 使自身的[StackPresentActivate]层数减半(向下取整)\n- 对自身施加2层[AttackDmgDown]与1层[Paralysis]\n- 直到本技能攻击后，目标不会陷入混乱\n[EndSkill] 若击杀目标，则对体力最高的目标重复使用本技能(每回合最多1次)\n- 若拼点失败，则该效果不会触发",
           "coinlist": [
             {
               "coindescs": [
@@ -507,7 +507,7 @@
                   "desc": "若目标的<color=#ff6000><mark=#ff000040><b><u>突刺抗性低于脆弱(1.5)，则视为脆弱(1.5)</u></b></mark></color>\n- 若拼点失败，则该效果不会触发"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则对目标额外造成本硬币伤害量50%的突刺伤害</u></b></mark></color>"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则对目标额外造成本硬币伤害量50%的突刺伤害</u></b></mark></color>"
                 }
               ]
             }
@@ -521,7 +521,7 @@
         {
           "level": 1,
           "name": "锈蚀",
-          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 目标每带有6级[Laceration]强度，使本技能的拼点威力+1(最多+6)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n[WhenUse]\n- 目标每带有6级[Laceration]强度，使本技能的拼点威力+1(最多+6)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -547,7 +547,7 @@
         {
           "level": 1,
           "name": "朽灭",
-          "desc": "可无视速度值与本技能拼点\n与本技能拼点时，<color=#ff6000><mark=#ff000040><b><u>主要目标的[Laceration]层数不会低于1层</u></b></mark></color>\n[WhenUse]\n- 主要目标每带有6级[Laceration]强度，使本技能的拼点威力+1(最多+6)\n- 使本技能造成的伤害+(自身的[StackFutureActivate]层数×2)%(最多+60%)\n- 若现存体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
+          "desc": "可无视速度值与本技能拼点\n与本技能拼点时，<color=#ff6000><mark=#ff000040><b><u>主要目标的[Laceration]层数不会低于1层</u></b></mark></color>\n[WhenUse]\n- 主要目标每带有6级[Laceration]强度，使本技能的拼点威力+1(最多+6)\n- 使本技能造成的伤害+(自身的[StackFutureActivate]层数×2)%(最多+60%)\n- 若自身的体力低于66%/33%，则使本技能的第2枚/所有硬币转化为[SuperCoin]\n[DefeatDuel] 直到本技能攻击后，目标不会陷入混乱",
           "coinlist": [
             {
               "coindescs": [
@@ -562,7 +562,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>触发目标的[Laceration]2次</u></b></mark></color>，并使其[Laceration]层数减少2层"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%，则触发主要目标的[Laceration]1次</u></b></mark></color>，并使其[Laceration]层数减少1层"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%，则触发主要目标的[Laceration]1次</u></b></mark></color>，并使其[Laceration]层数减少1层"
                 }
               ]
             }
@@ -600,7 +600,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>触发目标的[Laceration]2次</u></b></mark></color>，并使其[Laceration]层数减少2层"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若现存体力低于33%</u></b></mark></color>，则<color=#ff6000><mark=#ff000040><b><u>触发目标的[Laceration]1次</u></b></mark></color>，并使其[Laceration]层数减少1层"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身的体力低于33%</u></b></mark></color>，则<color=#ff6000><mark=#ff000040><b><u>触发目标的[Laceration]1次</u></b></mark></color>，并使其[Laceration]层数减少1层"
                 }
               ]
             }
