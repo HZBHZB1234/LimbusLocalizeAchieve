@@ -685,6 +685,29 @@
       "name": "龙泪成涛",
       "desc": "(3)属于<统治者>或<辅佐者>的人格基础技能最终威力+1\n\n协同(2)效果的战斗中混乱解除次数上限+1\n\n属于<统治者>或<辅佐者>的全体人格通过协同(2)防止混乱的次数与本场战斗中的混乱次数之和总计每有3次，使属于<统治者>或<辅佐者>的全体人格获得1层[YesdragonEnhance](不包括强制混乱；包括待命人员)\n\n若自身为属于<东部>的人格，则自身使用“污血泣泪”E.G.O技能攻击前，使自身获得1层[YesdragonEnhanceHead]",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "加班必备的习惯性反刍",
+      "desc": "战斗开始时，使最先编入的3名属于同一阵营的友方人格获得以下效果\n- 使自身增加2级[Breath]强度并获得1层[Breath]与自身体力上限10%的护盾\n- 若最大共鸣数不低于3，则使自身获得1层[OvertimePayDonQuixote]与1层[IndigoResultUp]\n- 自身在本场战斗中首次陷入混乱时，使自身获得体力上限40%的护盾(不包括强制混乱)"
+    },
+    {
+      "id": 50011,
+      "name": "圣诞节礼物、圣诞树与哭泣的孩子",
+      "desc": "[SynergyActivationConditions]\n根据编入且满足[SynergyActivationConditions_OvertimeReindeer]的悲惨假日E.G.O，圣诞梦魇E.G.O，与特别篇：圣诞之劳作E.G.O数，相应触发以下效果(包括未参战的人格)\n\n[SynergyActivationEffect]\n(2)\n每有1个编入且满足[SynergyActivationConditions_OvertimeReindeer]的E.G.O，使该E.G.O技能对主要目标造成的伤害+(40/硬币数)%(最多+(200/硬币数)%，向下取整)",
+      "summary": "(2)满足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能造成的伤害增加[TabExplain]"
+    },
+    {
+      "id": 50012,
+      "name": "圣诞节礼物、圣诞树与哭泣的孩子",
+      "desc": "(3)\n在满足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能攻击后，下回合开始时使使用该技能的友方人格获得[ChristmasGiftBox](每回合每名人格最多1次)\n\n回合开始时，若有友方单位带有[ChristmasGiftBox]，则对可指定为目标的敌方单位中体力上限最高的1名敌方单位施加[ChristmasCryingChild](每回合最多1次，若是集中遭遇战，则改为以部位判定)",
+      "summary": "(3)满足[SynergyActivationConditions_OvertimeReindeer]的E.G.O技能攻击后，在下回合开始时使使用该技能的友方单位获得[ChristmasGiftBox]。回合开始时，若有友方单位带有[ChristmasGiftBox]，则对体力上限最高的1名敌方单位施加[ChristmasCryingChild]"
+    },
+    {
+      "id": 50013,
+      "name": "圣诞节礼物、圣诞树与哭泣的孩子",
+      "desc": "(5)\n使协同(3)效果改为获得2层[ChristmasGiftBox]而非1层\n\n带有[ChristmasGiftBox]的友方人格对带有[ChristmasCryingChild]的目标使用3技能(包括E.G.O.技能)时，使该技能造成的伤害+(60/硬币数)%(向下取整)\n- 若该人格为[PersonalityVibration]，[PersonalitySinking]，或[PersonalityBreath]，则改为造成的伤害+(120/硬币数)%(向下取整)\n\n使战斗中首次使用满足[SynergyActivationConditions_OvertimeReindeer]的E.G.O觉醒技能时消耗的理智值与E.G.O资源减半(向下取整)",
+      "summary": "(5)对带有[ChristmasCryingChild]的目标使用的3技能(包括E.G.O.技能)造成的伤害增加[TabExplain]，使战斗中首次使用E.G.O觉醒技能时消耗的理智值与E.G.O资源减半"
     }
   ]
 }

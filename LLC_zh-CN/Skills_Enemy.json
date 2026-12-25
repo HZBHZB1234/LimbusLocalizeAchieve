@@ -2153,7 +2153,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "尖钉洗礼",
+          "name": "刺入长钉",
           "desc": "",
           "coinlist": [
             {
@@ -2264,7 +2264,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "尖钉洗礼",
+          "name": "刺入长钉",
           "desc": "若自身的体力低于50%，则令本技能施加的N公司的尖钉 层数额外+1层",
           "coinlist": [
             {

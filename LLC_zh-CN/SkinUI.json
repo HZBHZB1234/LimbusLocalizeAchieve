@@ -135,6 +135,18 @@
     {
       "id": "button_title_source_item_reset",
       "content": "返还所选道具"
+    },
+    {
+      "id": "label_recommended_identity",
+      "content": "推荐人格"
+    },
+    {
+      "id": "desc_skin_acquisition_Reward_40701",
+      "content": "自动贩卖机 - 通过购买2026圣诞活动纪念商品获得"
+    },
+    {
+      "id": "desc_skin_acquisition_Reward_41101",
+      "content": "圣诞签到活动 - 累计签到14天后获得"
     }
   ]
 }

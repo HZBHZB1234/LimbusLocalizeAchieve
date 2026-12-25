@@ -15,7 +15,7 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[EndSkill] 使理智值最低的2名友方单位获得1层最大共鸣数罪孽属性的伤害强化 "
+                  "desc": "[EndSkill] 使理智值最低的2名友方单位获得1层最大共鸣数罪孽属性的<noparse>伤害强化</noparse>"
                 },
                 {
                   "desc": "[EndSkill] 使理智值最低的2名友方单位恢复20点理智值"
@@ -36,7 +36,7 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[EndSkill] 使理智值最低的3名友方单位获得1层最大共鸣数罪孽属性的伤害强化 "
+                  "desc": "[EndSkill] 使理智值最低的3名友方单位获得1层最大共鸣数罪孽属性的<noparse>伤害强化</noparse>"
                 },
                 {
                   "desc": "[EndSkill] 使理智值最低的3名友方单位恢复20点理智值"
@@ -57,7 +57,7 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[EndSkill] 使理智值最低的4名友方单位获得1层最大共鸣数罪孽属性的伤害强化 "
+                  "desc": "[EndSkill] 使理智值最低的4名友方单位获得1层最大共鸣数罪孽属性的<noparse>伤害强化</noparse>"
                 },
                 {
                   "desc": "[EndSkill] 使理智值最低的4名友方单位恢复20点理智值"
@@ -86,7 +86,7 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] 对目标施加1层最大共鸣数罪孽属性的易损 "
+                  "desc": "[OnSucceedAttackTail] 对目标施加1层最大共鸣数罪孽属性的<noparse>易损</noparse>"
                 }
               ]
             }
@@ -107,10 +107,10 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] 对目标施加2层最大共鸣数罪孽属性的易损 "
+                  "desc": "[OnSucceedAttackTail] 对目标施加2层最大共鸣数罪孽属性的<noparse>易损</noparse>"
                 },
                 {
-                  "desc": "[EndSkillTail] 使自身获得1层最大共鸣数罪孽属性的伤害强化 "
+                  "desc": "[EndSkillTail] 使自身获得1层最大共鸣数罪孽属性的<noparse>伤害强化</noparse>"
                 }
               ]
             }
@@ -131,10 +131,10 @@
                   "desc": "[OnSucceedAttack] 使目标震颤引爆 "
                 },
                 {
-                  "desc": "[OnSucceedAttack] 对目标施加2层最大共鸣数罪孽属性的易损 "
+                  "desc": "[OnSucceedAttack] 对目标施加2层最大共鸣数罪孽属性的<noparse>易损</noparse>"
                 },
                 {
-                  "desc": "[EndSkillTail] 使自身获得1层最大共鸣数罪孽属性的伤害强化 "
+                  "desc": "[EndSkillTail] 使自身获得1层最大共鸣数罪孽属性的<noparse>伤害强化</noparse>"
                 }
               ]
             }

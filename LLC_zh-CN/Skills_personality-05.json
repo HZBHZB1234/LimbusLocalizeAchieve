@@ -2236,7 +2236,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"
@@ -2249,7 +2249,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"
@@ -2262,7 +2262,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"
@@ -2302,7 +2302,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"
@@ -2315,7 +2315,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"
@@ -2328,7 +2328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬币仅命中1名目标(优先命中主要目标)"
+                  "desc": "本硬币仅攻击1名目标(优先攻击主要目标)"
                 },
                 {
                   "desc": "消耗1发[MeursaultSporeBulletLong]"

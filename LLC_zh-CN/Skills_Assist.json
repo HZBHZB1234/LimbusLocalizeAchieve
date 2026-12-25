@@ -289,7 +289,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度"
+                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度(最多10级)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身获得层数相当于目标[Burst]强度与[Combustion]强度之和的[Breath](最多5层)"
@@ -351,7 +351,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度"
+                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度(最多10级)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身获得层数相当于目标[Burst]强度与[Combustion]强度之和的[Breath](最多5层)"
@@ -416,7 +416,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度"
+                  "desc": "[OnSucceedAttack] 使自身增加相当于目标[Burst]强度与[Combustion]强度之和的[Breath]强度(最多10级)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身获得层数相当于目标[Burst]强度与[Combustion]强度之和的[Breath](最多5层)"

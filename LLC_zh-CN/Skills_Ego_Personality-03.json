@@ -1052,6 +1052,262 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2031111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "[BeforeAttack] 使最先编入的(最大共鸣数)名友方人格获得4层[Breath]\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×5)%(最多+40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "<style=\"highlight\">自身的[Breath]强度与全体攻击目标的[Vibration]强度之和每有6级，使本技能的拼点威力+1(最多+3)</style>\n\n[BeforeAttack] 使最先编入的(最大共鸣数)名友方人格获得4层[Breath]\n<style=\"highlight\">[BeforeAttack] 使自身增加(自身累计在场上的回合数)级[Breath]强度(最多10级)</style>\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×<style=\"highlight\">10</style>)%(最多+<style=\"highlight\">80</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "自身的[Breath]强度与全体攻击目标的[Vibration]强度之和每有6级，使本技能的拼点威力+1(最多+<style=\"highlight\">4</style>)\n\n[BeforeAttack] 使最先编入的(<style=\"highlight\">3+</style>最大共鸣数)名友方人格获得4层[Breath]\n[BeforeAttack] 使自身增加(<style=\"highlight\">4+</style>自身累计在场上的回合数)级[Breath]强度(最多10级)\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">3</style>层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×<style=\"highlight\">20</style>)%(最多+<style=\"highlight\">120</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2031121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "[CantIdentify]\n随机指定目标\n[BeforeAttack] 本技能每有1枚硬币被摧毁，使本技能的基础威力-4(最多-12)\n[BeforeAttack] 使全体友方人格获得4层[Breath]\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×5)%(最多+40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "[CantIdentify]\n随机指定目标\n<style=\"highlight\">自身的[Breath]强度与全体攻击目标的[Vibration]强度之和每有6级，使本技能的拼点威力+1(最多+3)</style>\n\n[BeforeAttack] 本技能每有1枚硬币被摧毁，使本技能的基础威力-4(最多-12)\n[BeforeAttack] 使全体友方人格获得4层[Breath]\n<style=\"highlight\">[BeforeAttack] 若自身的[Breath]强度不低于30级，则消耗10级[Breath]强度并使本技能造成的伤害+20%</style>\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×<style=\"highlight\">10</style>)%(最多+<style=\"highlight\">80</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "特别篇：圣诞之劳作",
+          "abName": "第十只驯鹿",
+          "desc": "[CantIdentify]\n随机指定目标\n自身的[Breath]强度与全体攻击目标的[Vibration]强度之和每有6级，使本技能的拼点威力+1(最多+<style=\"highlight\">4</style>)\n\n[BeforeAttack] 本技能每有1枚硬币被摧毁，使本技能的基础威力-4(最多-12)\n[BeforeAttack] 使全体友方人格获得4层[Breath]\n[BeforeAttack] 若自身的[Breath]强度不低于30级，则消耗10级[Breath]强度并使本技能造成的伤害+20%\n\n[EndSkill] 使全体友方人格与可指定为目标的全体敌方单位获得2层[OvertimePayDonQuixote](若是集中遭遇战，则改为以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">3</style>层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "使本硬币对主要目标造成的伤害+(自身累计在场上的回合数×<style=\"highlight\">20</style>)%(最多+<style=\"highlight\">120</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合与下回合对目标施加1层[IndigoTakeDamageUp]与1层[AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

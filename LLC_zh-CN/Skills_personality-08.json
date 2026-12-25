@@ -3097,6 +3097,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "引线",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n[WhenUse] 使自身获得6层[ChargeNoirAlly](每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4层[Agility]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "引线",
+          "desc": "<style=\"highlight\">若自身的速度值高于目标，则使本技能的拼点威力+(速度值之差/2)(最多+3，向下取整)</style>\n\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n[WhenUse] 使自身获得6层[ChargeNoirAlly](每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加<style=\"highlight\">2</style>级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4层[Agility]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "引线",
+          "desc": "若自身的速度值高于目标，则使本技能的拼点威力+<style=\"highlight\">(速度值之差)</style>(最多+3)\n\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的最终威力+1，造成的伤害+20%</style>\n[WhenUse] 使自身获得6层[ChargeNoirAlly](每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4层[Agility]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "环缝与平缝",
+          "desc": "[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n\n[WinDuel] 下回合使自身获得1层[Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Agility]层数不低于2层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "环缝与平缝",
+          "desc": "<style=\"highlight\">若自身的速度值高于目标至少2点，则使本技能的硬币威力+1</style>\n\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n\n[WinDuel] 下回合使自身获得1层[Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 对目标施加1层[Vibration]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Agility]层数不低于2层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "环缝与平缝",
+          "desc": "若自身的速度值高于目标至少2点，则使本技能的硬币威力+1\n\n[WhenUse] 消耗自身3层[ChargeNoirAlly]并使本技能的最终威力+1\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1，造成的伤害+40%</style>\n\n[WinDuel] 下回合使自身获得1层[Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得8层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Agility]层数不低于2层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "三针底面绷缝彩虹色锁边",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 使自身获得3层[SpreadingDyeAlly](每回合最多1次)\n\n[WhenUse] 消耗自身5层[ChargeNoirAlly]并使本技能的硬币威力+1\n[WhenUse] 若自身的[ChargeNoirAlly]强度不低于2级，则使本技能的硬币威力+1，造成的伤害+10%\n[WhenUse] 下回合使自身获得1层[Agility](每回合最多1次)\n[WhenUse] 若自身的[CompressedCylinderIgnition]层数不低于12层，则触发以下效果(每回合最多1次)\n- 本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n- 使本技能的最终威力+1\n- 使本技能的所有硬币转化为[SuperCoin]\n- 使本技能最后一枚硬币的最终威力+4\n- 本技能的最后一枚硬币会攻击全体攻击目标\n- [EndSkill] 消耗12层[CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Agility]层数不低于2层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "三针底面绷缝彩虹色锁边",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 使自身获得3层[SpreadingDyeAlly](每回合最多1次)\n\n[WhenUse] 消耗自身5层[ChargeNoirAlly]并使本技能的硬币威力+1\n[WhenUse] 自身<style=\"highlight\">每带有2级</style>[ChargeNoirAlly]强度，则使本技能的硬币威力+1，造成的伤害+10%<style=\"highlight\">(分别最多+2，+20%)</style>\n[WhenUse] 下回合使自身获得1层[Agility](每回合最多1次)\n[WhenUse] 若自身的[CompressedCylinderIgnition]层数不低于12层，则触发以下效果(每回合最多1次)\n- 本技能的攻击容量高于攻击目标数时，每高于1点，使本技能造成的伤害+30%(若是集中遭遇战，则改为以部位判定)\n- 使本技能的最终威力+1\n- 使本技能的所有硬币转化为[SuperCoin]\n- 使本技能最后一枚硬币的最终威力+4\n- 本技能的最后一枚硬币会攻击全体攻击目标\n- [EndSkill] 消耗12层[CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得4层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加<style=\"highlight\">2</style>层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[Agility]层数不低于2层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "启动",
+          "desc": "[DuelCounter]\n\n[StartBattle] 使自身获得3层[SpreadingDyeAlly](每回合最多1次)\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n[StartBattle] 下回合使自身获得1层[Agility](每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "启动",
+          "desc": "[DuelCounter]\n<style=\"highlight\">若自身的速度值高于目标至少2点，则使本技能的硬币威力+1</style>\n\n[StartBattle] 使自身获得3层[SpreadingDyeAlly](每回合最多1次)\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n[StartBattle] 下回合使自身获得1层[Agility](每回合最多1次)\n<style=\"highlight\">[BeforeUse] 若自身的[CompressedCylinderIgnition]层数不低于12层，则改为使用“三针底面绷缝彩虹色锁边”(每回合最多1次)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "启动",
+          "desc": "[DuelCounter]\n若自身的速度值高于目标至少2点，则使本技能的硬币威力+1\n\n[StartBattle] 使自身获得3层[SpreadingDyeAlly](每回合最多1次)\n[StartBattle] 使自身获得4层[ChargeNoirAlly](每回合最多1次)\n[StartBattle] 下回合使自身获得1层[Agility](每回合最多1次)\n[BeforeUse] 若自身的[CompressedCylinderIgnition]层数不低于12层，则改为使用“三针底面绷缝彩虹色锁边”(每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 若自身的[ChargeNoirAlly]强度不低于3级，则使本技能的硬币威力+1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 对目标施加1层[Vibration]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

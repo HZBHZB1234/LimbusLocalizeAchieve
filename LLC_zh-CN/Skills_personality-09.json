@@ -2745,7 +2745,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬币会命中全体攻击目标"
+                  "desc": "本硬币会攻击全体攻击目标"
                 },
                 {
                   "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
@@ -2807,7 +2807,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬币会命中全体攻击目标"
+                  "desc": "本硬币会攻击全体攻击目标"
                 },
                 {
                   "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"

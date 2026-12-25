@@ -180,7 +180,7 @@
     {
       "id": 502101,
       "name": "都说打蛇就得先打头",
-      "desc": "每过一定回合数，以1名存活的友方<color=#ff6000><mark color=#ff000040><b><u>黑兽 - 巳</color></mark></b></u>为目标，<color=#ff6000><mark color=#ff000040><b><u>使用技能“做好捕蛇的准备”</color></mark></b></u>\n\n该回合结束时，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑兽-巳处于阵亡状态</color></mark></b></u>，则使醉手夜客获得1层[DrunkTeacher]\n- 回合开始时，使(自身的[DrunkTeacher]层数)名未带有[DrunkTeaching]的罪人获得[DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>若未能击杀，则下回合该黑兽-巳使用技能“蛇横扫”</color></mark></b></u>\n- 回合结束时，若该黑兽-巳处于混乱状态，则下回合开始时其解除混乱\n\n若自身体力低于60%，则改变阶段\n- 若自身处于混乱状态，则解除混乱\n- 第1阶段获得的[DrunkTeaching]保留至改变阶段后",
+      "desc": "每过一定回合数，以1名存活的友方<color=#ff6000><mark color=#ff000040><b><u>黑兽 - 巳</color></mark></b></u>为目标，<color=#ff6000><mark color=#ff000040><b><u>使用技能“做好捕蛇的准备”</color></mark></b></u>\n\n该回合结束时，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑兽 - 巳处于阵亡状态</color></mark></b></u>，则使醉手夜客获得1层[DrunkTeacher]\n- 回合开始时，使未带有[DrunkTeaching]的罪人获得层数相当于自身[DrunkTeacher]层数的[DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>若未能击杀，则下回合该黑兽 - 巳使用技能“蛇横扫”</color></mark></b></u>\n- 回合结束时，若该黑兽 - 巳处于混乱状态，则下回合开始时其解除混乱\n\n若自身体力低于60%，则改变阶段\n- 若自身处于混乱状态，则解除混乱\n- 第1阶段获得的[DrunkTeaching]保留至改变阶段后",
       "flavor": "没在上课时间，你就这么松懈吗？"
     },
     {

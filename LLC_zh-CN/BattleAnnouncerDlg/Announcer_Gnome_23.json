@@ -86,11 +86,11 @@
     },
     {
       "id": "announcer_enemy_destroy_23_1",
-      "dlg": "处理完成诺姆！\n那么，直接开始下一个吧诺姆！"
+      "dlg": "已经处理完毕了诺姆！\n那就直接开始处理下一个吧诺姆！"
     },
     {
       "id": "announcer_enemy_destroy_23_2",
-      "dlg": "诺姆诺姆！干得不错诺姆！\n不是能够好好处理吗诺姆？"
+      "dlg": "诺姆诺姆！处理得不错诺姆！\n不是能够好好处理完吗诺姆？"
     },
     {
       "id": "announcer_round_takebigdmg_23_1",

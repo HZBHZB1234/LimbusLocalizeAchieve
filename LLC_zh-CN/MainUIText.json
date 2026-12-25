@@ -2107,6 +2107,46 @@
     {
       "id": "unitinfo_synergy_member_ego_required_level",
       "content": "{0} - 异想解析{1}阶段"
+    },
+    {
+      "id": "buy_skin",
+      "content": "购买外观投影"
+    },
+    {
+      "id": "mainui_lobby_illust_skin_empty",
+      "content": "未拥有外观投影。"
+    },
+    {
+      "id": "xmas26_attendance_makeup_title",
+      "content": "补签"
+    },
+    {
+      "id": "xmas26_attendance_makeup_desc",
+      "content": "可以使用<color=#E5452F>{0}付费狂气</color>购买已解锁的奖励。（每天05:00(CST)解锁购买）"
+    },
+    {
+      "id": "xmas26_attendance_makeup_consume",
+      "content": "（消耗：{0}付费狂气）"
+    },
+    {
+      "id": "xmas26_attendance_title",
+      "content": "圣诞签到活动"
+    },
+    {
+      "id": "xmas26_attendance_desc",
+      "content": "活动期间，您可以根据累计出勤天数获得相应奖励。\n每天05:00(CST)可进行补签，\n以130付费狂气购买已解锁的奖励。"
+    },
+    {
+      "id": "xmas26_vending_skin_package_desc",
+      "content": "2026圣诞活动发布纪念礼包，内含以下物品：\n\n· 外观投影：为郊区邻居们准备礼物的平安夜\n· 玩家横幅：2026圣诞活动横幅\n· 车票装饰：2026圣诞活动\n\n※ 重复获得已有的玩家横幅与车票装饰时，将分别自动转换为25个纺锤箱。"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_title",
+      "content": "重复获得时的替换奖励"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_desc",
+      "content": "若已拥有相应的奖励，则改为获得以下奖励。"
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_62_1",
+      "dlg": "按照排号票顺序，快点结束吧。之后还有堆积如山的工作呢。"
+    },
+    {
+      "id": "announcer_cheer_62_2",
+      "dlg": "都说了染料会冷掉的，还一直叫我……知道了，我会看着的。毕竟要作为线团的回报啊。"
+    },
+    {
+      "id": "announcer_specialcheer_62_1",
+      "dlg": "颜色都褪光了啊。这么淡的话，什么也涂不出来吧……"
+    },
+    {
+      "id": "announcer_specialcheer_62_2",
+      "dlg": "看来很快就要轮到你们了。嘛，就这样看着数字一点点减少吧。那么一来，无聊的排队也就结束了。"
+    },
+    {
+      "id": "announcer_enemy_break_62_1",
+      "dlg": "他们看上去就像是线头松了一样。还是说，因为纱线的质量本来就差呢。不管怎么样都是早点废弃掉比较好呢。"
+    },
+    {
+      "id": "announcer_ally_break_62_1",
+      "dlg": "啊，颜色要流光了……找点什么堵上吧。"
+    },
+    {
+      "id": "announcer_killenemy_62_1",
+      "dlg": "姐姐，冷静点。那不是在染色室里。那些线头也不会弄脏染料的。"
+    },
+    {
+      "id": "announcer_ally_dead_62_1",
+      "dlg": "面料减少很让人头疼……你们会浪费更多时间，我也很难早早结束这份工作。"
+    },
+    {
+      "id": "announcer_enemy_adv_62_1",
+      "dlg": "你们是在被人台耍得团团转吗？换成我姐姐，早就用各种颜色涂好收工了。"
+    },
+    {
+      "id": "announcer_ally_adv_62_1",
+      "dlg": "早知如此，带上这个原料桶把那些眼泪收集过来多好……本来应该趁着有空的时候收集的，真可惜啊。"
+    },
+    {
+      "id": "announcer_ally_advex_62_1",
+      "dlg": "奇怪，我还以为已经彻底褪色了呢……颜色居然回来了。果然，从泉而来的异乡人们做出的事完全不同于常识啊。"
+    },
+    {
+      "id": "announcer_danger_62_1",
+      "dlg": "姐姐手肘部的软骨很久没有这么咯吱作响了。你们，最好再紧张点哦。"
+    },
+    {
+      "id": "announcer_enemy_specialskill_62_1",
+      "dlg": "……刺鼻的气味。就是熬煮浓染料时候散发的那种味道。最好不要徒手接比较好哦。"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_62_1",
+      "dlg": "啊，那是特殊染料。像是带闪粉的染料啦，温变染料啦。只要调配稍微错了一点就会跳出奇怪的颜色的，小心点。"
+    },
+    {
+      "id": "announcer_advatk_physical_62_1",
+      "dlg": "哇，比想象得要更噼里啪啦地爆开了啊？"
+    },
+    {
+      "id": "announcer_disadvatk_physical_62_1",
+      "dlg": "照这样下去，再过30个季度也没办法结束啊。"
+    },
+    {
+      "id": "announcer_advatk_attr_62_1",
+      "dlg": "只要按这个顺序混合就不会有任何问题吧。"
+    },
+    {
+      "id": "announcer_disadvatk_attr_62_1",
+      "dlg": "混合染料的实验之后再说吧。再这样下去媒染剂就要跑掉了。"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_62_1",
+      "dlg": "奇怪，什么时候又上了一层染料？是半苯胺的吗……难怪他们心情会变好。"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_62_1",
+      "dlg": "哪边不太对呢？饱和度一团乱，颜色之间也完全不协调，色调也是红一块蓝一块的。"
+    },
+    {
+      "id": "announcer_ally_specialbuff_62_1",
+      "dlg": "啊，呈现的颜色真漂亮。是加了什么吗？还不错。"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_62_1",
+      "dlg": "内心起满了毛球啊。"
+    },
+    {
+      "id": "announcer_enemy_destroy_62_1",
+      "dlg": "那里流淌的红色染料，如果稍微混一些到这橙色里，应该会很漂亮……"
+    },
+    {
+      "id": "announcer_enemy_destroy_62_2",
+      "dlg": "如果是我，会让满盈的泪水不断破裂的。虽然他们或许并不想哭……但这就需要身为异乡人的你们自行判断了。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_62_1",
+      "dlg": "你们，变得五颜六色的。好吧，也没办法。毕竟在层层涂色勾勒轮廓的过程中，难免会染上各种颜色嘛。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_62_2",
+      "dlg": "全身都被眼泪浸透了啊。我虽然没事，但你们应该会很痛的。还是趁早洗干净比较好。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_62_1",
+      "dlg": "哇，噼里啪啦地爆开了。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_62_2",
+      "dlg": "不要因为很有趣就一次性让太多爆开。眼泪一旦彻底干涸，就再也无法感受到悲伤了。"
+    },
+    {
+      "id": "announcer_multikillenemy_62_1",
+      "dlg": "你的工作能力很出众啊……？干脆来染色室一起工作吧。你的朋友们想要的染料我会始终免排队提供的。"
+    },
+    {
+      "id": "announcer_battle_win_62_1",
+      "dlg": "比想象中结束的更早啊。好，快把线团给我。姐姐，我来给你量尺寸，把手臂张开吧。"
+    },
+    {
+      "id": "announcer_battle_defeat_62_1",
+      "dlg": "全都褪色了啊……算了，既然约好的工作已经完成了，就把线团给我……什么？竟然要违约，我还以为你们会有点不一样呢。"
+    },
+    {
+      "id": "announcer_equip_62_1",
+      "dlg": "光是做染料就已经很忙了……但既然都答应会把姐姐需要的线团交给我了，我也不能不做，真没办法。\n叫我调色板吧。当然，不这么叫也可以。也能少些麻烦吧。"
+    }
+  ]
+}

@@ -1408,6 +1408,31 @@
       "name": "辛克莱",
       "nameWithTitle": "辛克莱",
       "desc": "辛克莱的第18人格"
+    },
+    {
+      "id": 40701,
+      "title": "为郊区邻居们准备礼物的平安夜",
+      "name": "希斯克利夫",
+      "nameWithTitle": "",
+      "desc": "",
+      "skinItemTitle": "[外观投影]为郊区邻居们准备礼物的平安夜",
+      "skinItemDesc": ""
+    },
+    {
+      "id": 41101,
+      "title": "一边为郊区邻居们准备礼物，一边说明加班多么重要的圣诞夜",
+      "name": "奥提斯",
+      "nameWithTitle": "",
+      "desc": "",
+      "skinItemTitle": "[外观投影]一边为郊区邻居们准备礼物，一边说明加班多么重要的圣诞夜",
+      "skinItemDesc": ""
+    },
+    {
+      "id": 10817,
+      "title": "高级定制::\n黑派 B2F 染色室",
+      "name": "以实玛利",
+      "nameWithTitle": "以实玛利",
+      "desc": "以实玛利的第17人格"
     }
   ]
 }

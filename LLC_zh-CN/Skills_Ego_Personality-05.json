@@ -1049,7 +1049,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬币仅命中主要目标"
+                  "desc": "本硬币仅攻击主要目标"
                 },
                 {
                   "desc": "消耗1发[BulletHole]"
@@ -1095,7 +1095,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "本硬币仅命中主要目标<style=\"highlight\"></style>"
+                  "desc": "本硬币仅攻击主要目标<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "消耗1发[BulletHole]<style=\"highlight\"></style>"
@@ -1147,7 +1147,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "本硬币仅命中主要目标<style=\"highlight\"></style>"
+                  "desc": "本硬币仅攻击主要目标<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "消耗1发[BulletHole]<style=\"highlight\"></style>"

@@ -666,7 +666,7 @@
         {
           "level": 1,
           "name": "品牌再造",
-          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合结束时，击杀全体红派 高级工作人员，每击杀1名工作人员，使自身获得1层[RougeManagerInterior]\n- 该工作人员每剩余25%的体力，使自身额外获得1层[RougeManagerInterior]\n[EndBattle] 下回合召唤3名红派 高级工作人员",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合结束时，击杀全体红派 高级工作人员，每击杀1名工作人员，使自身获得1层[RougeManagerInterior]\n- 该工作人员每剩余25%的体力，使自身额外获得1层[RougeManagerInterior](最多4层)\n[EndBattle] 下回合召唤3名红派 高级工作人员",
           "coinlist": [
             {
               "coindescs": []
