@@ -92,8 +92,8 @@
     },
     {
       "id": "OnTakeAttackDamagePerWithMax",
-      "add": "<color=red>受到敌方单位攻击时增加\n<size=95%>（增加量：基础值为{0}，每回合最多为{1}）</size></color>",
-      "min": "<color=red>受到敌方单位攻击时减少\n<size=95%>（减少量：基础值为{0}，每回合最多为{1}）</size></color>"
+      "add": "<color=red>被敌方单位命中时增加\n<size=95%>(增加量：基础值为{0}，每回合最多为{1})</size></color>",
+      "min": "<color=red>被敌方单位命中时减少\n<size=95%>(减少量：基础值为{0}，每回合最多为{1})</size></color>"
     },
     {
       "id": "OnWinDuelAsParryingCountMultiplyAndPlusPercentIfMpNotLessThan",

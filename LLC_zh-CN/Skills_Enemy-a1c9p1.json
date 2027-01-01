@@ -108,7 +108,7 @@
         {
           "level": 1,
           "name": "肌肉收缩",
-          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，受到攻击时额外获得1层[MuscleContraction](每回合最多1次)",
+          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，自身被命中时额外获得1层[MuscleContraction](每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "肌肉收缩",
-          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，受到攻击时额外获得1层[MuscleContraction](每回合最多1次)",
+          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，自身被命中时额外获得1层[MuscleContraction](每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -347,7 +347,7 @@
         {
           "level": 1,
           "name": "施压的丝带",
-          "desc": "[CanDuelGuard]\n受到攻击时，对攻击者施加1层[PinkRibbon_Ishmael](每个技能最多1次)\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，受到攻击时额外获得1层[MuscleContraction](每回合最多1次)",
+          "desc": "[CanDuelGuard]\n自身被命中时，对攻击者施加1层[PinkRibbon_Ishmael](每个技能最多1次)\n[StartBattle] 下回合使自身获得1层[MuscleContraction]，自身被命中时额外获得1层[MuscleContraction](每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [

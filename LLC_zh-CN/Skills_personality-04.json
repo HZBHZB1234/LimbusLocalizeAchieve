@@ -2084,7 +2084,7 @@
         {
           "level": 1,
           "name": "紧攥",
-          "desc": "[StartBattle] 若自身未带有[ContemptPersonality]，且全体敌方单位的[GazeRyoshu]层数之和不低于7层或全体敌方单位的[ContemptRyoshu]层数之和不低于1层，则使自身获得1层[ContemptPersonality](每回合最多1次)\n[WhenUse] 若自身带有[ContemptPersonality]，则使本技能的最终威力+5\n[WhenUse] 若使用本技能时自身受到攻击，则对攻击者施加1层[Laceration](每回合最多3次)",
+          "desc": "[StartBattle] 若自身未带有[ContemptPersonality]，且全体敌方单位的[GazeRyoshu]层数之和不低于7层或全体敌方单位的[ContemptRyoshu]层数之和不低于1层，则使自身获得1层[ContemptPersonality](每回合最多1次)\n[WhenUse] 若自身带有[ContemptPersonality]，则使本技能的最终威力+5\n[WhenUse] 若使用本技能时自身被命中，则对攻击者施加1层[Laceration](每回合最多3次)",
           "coinlist": [
             {}
           ]
@@ -2092,7 +2092,7 @@
         {
           "level": 4,
           "name": "紧攥",
-          "desc": "[StartBattle] 若自身未带有[ContemptPersonality]，且全体敌方单位的[GazeRyoshu]层数之和不低于7层或全体敌方单位的[ContemptRyoshu]层数之和不低于1层，则使自身获得1层[ContemptPersonality](每回合最多1次)\n[WhenUse] 若自身带有[ContemptPersonality]，则使本技能的最终威力+10\n[WhenUse] 若使用本技能时自身受到攻击，则对攻击者施加1层[Laceration](每回合最多3次)",
+          "desc": "[StartBattle] 若自身未带有[ContemptPersonality]，且全体敌方单位的[GazeRyoshu]层数之和不低于7层或全体敌方单位的[ContemptRyoshu]层数之和不低于1层，则使自身获得1层[ContemptPersonality](每回合最多1次)\n[WhenUse] 若自身带有[ContemptPersonality]，则使本技能的最终威力+10\n[WhenUse] 若使用本技能时自身被命中，则对攻击者施加1层[Laceration](每回合最多3次)",
           "coinlist": [
             {}
           ]

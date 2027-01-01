@@ -33,12 +33,12 @@
     {
       "id": 951801,
       "name": "避雷针",
-      "desc": "电线杆受到攻击时，对攻击者施加2层[ElectricShock]\n若自身的[DogThunder]层数不低于5层，下回合起改为所有部位受到攻击时，均对攻击者施加3层[ElectricShock](持续直到[DogThunder]层数降至0层)\n受到怠惰属性的攻击时，对攻击者施加的[ElectricShock]层数减半(向上取整)"
+      "desc": "电线杆被命中时，对攻击者施加2层[ElectricShock]\n若自身的[DogThunder]层数不低于5层，则下回合起改为所有部位被命中时，均对攻击者施加3层[ElectricShock](持续直到[DogThunder]层数降至0层)\n被怠惰属性的攻击命中时，对攻击者施加的[ElectricShock]层数减半(向上取整)"
     },
     {
       "id": 951802,
       "name": "雷电",
-      "desc": "电线杆未被破坏时，攻击结束后使自身获得1层[DogThunder]\n电线杆受到攻击时，消耗1层[DogThunder]"
+      "desc": "电线杆未被破坏时，攻击结束后使自身获得1层[DogThunder]\n电线杆被命中时，消耗1层[DogThunder]"
     },
     {
       "id": 951803,
@@ -103,12 +103,12 @@
     {
       "id": 952801,
       "name": "膨胀的攻击性",
-      "desc": "受到攻击时，使自身获得1层[AggressiveBokgak]\n回合结束时，若自身[AggressiveBokgak]不低于4层，则进入[Enrage]状态。"
+      "desc": "被命中时，使自身获得1层[AggressiveBokgak]\n回合结束时，若自身[AggressiveBokgak]不低于4层，则进入[Enrage]状态。"
     },
     {
       "id": 952802,
       "name": "狂暴",
-      "desc": "进入[Enrage]状态时，使自身获得3层[Enhancement]并对自身施加3层[Vulnerable]，改变技能模式，但不会因受到攻击而获得[AggressiveBokgak]"
+      "desc": "进入[Enrage]状态时，使自身获得3层[Enhancement]并对自身施加3层[Vulnerable]，改变技能模式，但不会因被命中而获得[AggressiveBokgak]"
     },
     {
       "id": 952803,
@@ -118,7 +118,7 @@
     {
       "id": 952901,
       "name": "腐化外皮",
-      "desc": "回合开始时，若自身的体力低于50%，则自身受到攻击时，对攻击者施加3层[Poison]。"
+      "desc": "回合开始时，若自身的体力低于50%，则自身被命中时，对攻击者施加3层[Poison]。"
     },
     {
       "id": 952902,

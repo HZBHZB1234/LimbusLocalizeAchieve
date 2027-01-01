@@ -14,7 +14,7 @@
         },
         {
           "message": "说我们是从别处执行任务回来的兔子。",
-          "messageDesc": "进行暴食、傲慢优势判定 成功时，获得1件破裂E.G.O饰品",
+          "messageDesc": "进行暴食、傲慢有利判定 成功时，获得1件破裂E.G.O饰品",
           "result": [
             ""
           ]
@@ -35,7 +35,7 @@
       "options": [
         {
           "message": "拿走音响。",
-          "messageDesc": "暴食优势判定 成功时，获得1件打击E.G.O饰品",
+          "messageDesc": "暴食有利判定 成功时，获得1件打击E.G.O饰品",
           "result": [
             ""
           ]

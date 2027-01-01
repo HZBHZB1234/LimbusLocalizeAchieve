@@ -242,7 +242,7 @@
     },
     {
       "id": "BeforeHit",
-      "name": "[受到攻击前]"
+      "name": "[被命中前]"
     },
     {
       "id": "OnDirectAttack",

@@ -1956,7 +1956,7 @@
         {
           "level": 1,
           "name": "赤红…的声音…",
-          "desc": "若自身带有护盾时受到攻击，则对目标施加1层[Laceration]\n[StartBattle] 使自身获得体力上限25%的护盾\n[EndBattle] 若自身带有护盾，则使自身的[BuffetRevival]层数减少1层",
+          "desc": "若自身带有护盾时被命中，则对目标施加1层[Laceration]\n[StartBattle] 使自身获得体力上限25%的护盾\n[EndBattle] 若自身带有护盾，则使自身的[BuffetRevival]层数减少1层",
           "coinlist": [
             {
               "coindescs": []

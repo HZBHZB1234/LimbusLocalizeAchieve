@@ -7,11 +7,11 @@
       "options": [
         {
           "message": "捡起由骨骼与肌肉制成的某物。",
-          "messageDesc": "色欲、嫉妒优势判定 成功时，获得1件充能E.G.O饰品"
+          "messageDesc": "色欲、嫉妒有利判定 成功时，获得1件充能E.G.O饰品"
         },
         {
           "message": "捡起由肉块与兽皮制成的某物。",
-          "messageDesc": "色欲、忧郁优势判定 成功时，获得1件沉沦E.G.O饰品"
+          "messageDesc": "色欲、忧郁有利判定 成功时，获得1件沉沦E.G.O饰品"
         },
         {
           "message": "返回。",
@@ -29,7 +29,7 @@
       "options": [
         {
           "message": "拿走。",
-          "messageDesc": "色欲优势判定 成功时，获得1件流血E.G.O饰品"
+          "messageDesc": "色欲有利判定 成功时，获得1件流血E.G.O饰品"
         },
         {
           "message": "不去拿。",
@@ -47,7 +47,7 @@
       "options": [
         {
           "message": "拿走。",
-          "messageDesc": "嫉妒优势判定 成功时，获得1件打击E.G.O饰品"
+          "messageDesc": "嫉妒有利判定 成功时，获得1件打击E.G.O饰品"
         },
         {
           "message": "不去拿。",
@@ -65,7 +65,7 @@
       "options": [
         {
           "message": "拿走。",
-          "messageDesc": "色欲优势判定 成功时，获得1件流血E.G.O饰品"
+          "messageDesc": "色欲有利判定 成功时，获得1件流血E.G.O饰品"
         },
         {
           "message": "不去拿。",

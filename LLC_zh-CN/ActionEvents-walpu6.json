@@ -7,14 +7,14 @@
       "options": [
         {
           "message": "一切最终都会改变。",
-          "messageDesc": "进行忧郁、傲慢、嫉妒优势判定，获得1件沉沦E.G.O饰品",
+          "messageDesc": "进行忧郁、傲慢、嫉妒有利判定，获得1件沉沦E.G.O饰品",
           "result": [
             ""
           ]
         },
         {
           "message": "我也有过未能守护之物。",
-          "messageDesc": "进行忧郁、傲慢、嫉妒优势判定，获得1件E.G.O饰品",
+          "messageDesc": "进行忧郁、傲慢、嫉妒有利判定，获得1件E.G.O饰品",
           "result": [
             ""
           ]
@@ -28,7 +28,7 @@
       "options": [
         {
           "message": "这个世界不是非善即恶。",
-          "messageDesc": "进行暴怒、傲慢、嫉妒优势判定，获得1件充能E.G.O饰品",
+          "messageDesc": "进行暴怒、傲慢、嫉妒有利判定，获得1件充能E.G.O饰品",
           "result": [
             ""
           ]

@@ -33,7 +33,7 @@
     {
       "id": 9102001,
       "name": "复仇账簿",
-      "desc": "受到攻击时，对攻击者施加1层[MiddleFingerBook](每回合每1名目标最多1次)\n使用技能时，若目标带有[MiddleFingerBook]，则使自身的拼点威力+(目标的[MiddleFingerBook]层数/4)(最多+2)\n- 若目标的[MiddleFingerBook]层数不低于8层，则使自身的基础威力+(目标的[MiddleFingerBook]层数/3)(最多+3)"
+      "desc": "被命中时，对攻击者施加1层[MiddleFingerBook](每回合每1名目标最多1次)\n使用技能时，若目标带有[MiddleFingerBook]，则使自身的拼点威力+(目标的[MiddleFingerBook]层数/4)(最多+2)\n- 若目标的[MiddleFingerBook]层数不低于8层，则使自身的基础威力+(目标的[MiddleFingerBook]层数/3)(最多+3)"
     },
     {
       "id": 9102002,

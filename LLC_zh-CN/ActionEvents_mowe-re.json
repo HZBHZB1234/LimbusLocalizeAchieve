@@ -28,7 +28,7 @@
       "options": [
         {
           "message": "扯下血肉。",
-          "messageDesc": "暴怒、忧郁优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "暴怒、忧郁有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]
@@ -49,7 +49,7 @@
       "options": [
         {
           "message": "修理护手。",
-          "messageDesc": "色欲、嫉妒优势判定 成功时，获得1件充能E.G.O饰品",
+          "messageDesc": "色欲、嫉妒有利判定 成功时，获得1件充能E.G.O饰品",
           "result": [
             ""
           ]
@@ -98,7 +98,7 @@
         },
         {
           "message": "派一名罪人前往支援W公司清扫人员。",
-          "messageDesc": "嫉妒、暴怒优势判定 成功时，获得1件充能E.G.O饰品",
+          "messageDesc": "嫉妒、暴怒有利判定 成功时，获得1件充能E.G.O饰品",
           "result": [
             ""
           ]

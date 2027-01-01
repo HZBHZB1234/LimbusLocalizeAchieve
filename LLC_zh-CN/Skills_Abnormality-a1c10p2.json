@@ -1599,7 +1599,7 @@
         {
           "level": 1,
           "name": "印花[回响]",
-          "desc": "若自身带有护盾时受到敌方单位攻击，则对该敌方单位造成(自身的[ChargeNoir]强度×[NoirBindArmor]层数)点伤害\n[WhenUse] 使自身获得3层[ChargeNoir]",
+          "desc": "若自身带有护盾时被敌方单位命中，则对该敌方单位造成(自身的[ChargeNoir]强度×[NoirBindArmor]层数)点伤害\n[WhenUse] 使自身获得3层[ChargeNoir]",
           "coinlist": []
         }
       ]

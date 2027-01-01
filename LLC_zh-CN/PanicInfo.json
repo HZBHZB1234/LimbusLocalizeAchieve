@@ -33,7 +33,7 @@
     {
       "id": 1006,
       "panicName": "溃退",
-      "lowMoraleDescription": "无法行动。受到攻击时，在攻击结束后阵亡。",
+      "lowMoraleDescription": "无法行动。被命中时，在攻击结束后阵亡",
       "panicDescription": ""
     },
     {

@@ -1764,7 +1764,7 @@
         {
           "level": 1,
           "name": "祈盼永恒",
-          "desc": "[StartBattle] 下回合随机使1朵玫瑰获得1层[Enhancement]\n若自身带有护盾时受到攻击，则使攻击者增加1级[Sinking]强度",
+          "desc": "[StartBattle] 下回合随机使1朵玫瑰获得1层[Enhancement]\n若自身带有护盾时被命中，则使攻击者增加1级[Sinking]强度",
           "coinlist": [
             {}
           ]
@@ -1777,7 +1777,7 @@
         {
           "level": 1,
           "name": "一同在此",
-          "desc": "[StartBattle] 下回合随机使1朵玫瑰获得1层[Endurance]\n若自身带有护盾时受到攻击，则使攻击者增加1级[Sinking]强度",
+          "desc": "[StartBattle] 下回合随机使1朵玫瑰获得1层[Endurance]\n若自身带有护盾时被命中，则使攻击者增加1级[Sinking]强度",
           "coinlist": [
             {}
           ]
@@ -1965,7 +1965,7 @@
         {
           "level": 1,
           "name": "困倦的怠惰",
-          "desc": "若自身带有护盾时受到攻击，则使自身与目标[VibrationExplosion]\n[WhenUse] 每有1朵与自身罪孽属性不同的玫瑰，使本技能的基础威力+1(最多+6)",
+          "desc": "若自身带有护盾时被命中，则使自身与目标[VibrationExplosion]\n[WhenUse] 每有1朵与自身罪孽属性不同的玫瑰，使本技能的基础威力+1(最多+6)",
           "coinlist": [
             {}
           ]
@@ -2101,7 +2101,7 @@
         {
           "level": 1,
           "name": "围裹的忧郁",
-          "desc": "若自身带有护盾时受到攻击，则对自身与目标施加1层[Sinking]\n[WhenUse] 每有1朵与自身罪孽属性不同的玫瑰，使本技能的基础威力+1(最多+6)",
+          "desc": "若自身带有护盾时被命中，则对自身与目标施加1层[Sinking]\n[WhenUse] 每有1朵与自身罪孽属性不同的玫瑰，使本技能的基础威力+1(最多+6)",
           "coinlist": [
             {}
           ]

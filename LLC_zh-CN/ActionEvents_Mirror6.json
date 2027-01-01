@@ -29,7 +29,7 @@
       "options": [
         {
           "message": "阻止他们。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，获得1件流血E.G.O饰品"
+          "messageDesc": "色欲、怠惰有利判定 成功时，获得1件流血E.G.O饰品"
         },
         {
           "message": "无视。",
@@ -48,7 +48,7 @@
       "options": [
         {
           "message": "抓住旋转木马。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，获得1件泛用E.G.O饰品"
+          "messageDesc": "色欲、怠惰有利判定 成功时，获得1件泛用E.G.O饰品"
         },
         {
           "message": "看起来很危险。还是离开吧。",
@@ -66,7 +66,7 @@
       "options": [
         {
           "message": "聆听喘息声。",
-          "messageDesc": "傲慢、嫉妒优势判定 成功时，获得1件呼吸法E.G.O饰品"
+          "messageDesc": "傲慢、嫉妒有利判定 成功时，获得1件呼吸法E.G.O饰品"
         },
         {
           "message": "捂住耳朵。",
@@ -84,7 +84,7 @@
       "options": [
         {
           "message": "折断荆棘。",
-          "messageDesc": "色欲、嫉妒优势判定 成功时，获得1件流血E.G.O饰品"
+          "messageDesc": "色欲、嫉妒有利判定 成功时，获得1件流血E.G.O饰品"
         },
         {
           "message": "不那么做。",
@@ -101,7 +101,7 @@
       "options": [
         {
           "message": "寻找可以当作缓冲垫的东西。",
-          "messageDesc": "进行色欲、怠惰优势判定，获得1件震颤E.G.O饰品",
+          "messageDesc": "进行色欲、怠惰有利判定，获得1件震颤E.G.O饰品",
           "result": [
             ""
           ]
@@ -123,7 +123,7 @@
       "options": [
         {
           "message": "获取许可。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，获得1件泛用E.G.O饰品",
+          "messageDesc": "色欲、怠惰有利判定 成功时，获得1件泛用E.G.O饰品",
           "result": [
             ""
           ]
@@ -151,7 +151,7 @@
       "options": [
         {
           "message": "撕下海报，前往所写的地点。",
-          "messageDesc": "进行色欲、怠惰、暴食优势判定，获得1件震颤E.G.O饰品",
+          "messageDesc": "进行色欲、怠惰、暴食有利判定，获得1件震颤E.G.O饰品",
           "result": [
             ""
           ]
@@ -179,7 +179,7 @@
       "options": [
         {
           "message": "假装加入。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，获得经费",
+          "messageDesc": "色欲、怠惰有利判定 成功时，获得经费",
           "result": [
             ""
           ]

@@ -1169,7 +1169,7 @@
         {
           "level": 1,
           "name": "提比娅的旋律-以被解剖之物解剖未被解剖之物",
-          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的最终伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[MineTheRings]",
+          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的最终伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[MineTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -1351,7 +1351,7 @@
         {
           "level": 1,
           "name": "受压肉体的解放",
-          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的最终伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[BoneBladeTheRings]",
+          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的最终伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[BoneBladeTheRings]",
           "coinlist": [
             {
               "coindescs": [

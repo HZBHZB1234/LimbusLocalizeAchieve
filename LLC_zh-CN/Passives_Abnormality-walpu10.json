@@ -125,7 +125,7 @@
     {
       "id": 158702,
       "name": "不稳定的自我外壳",
-      "desc": "在受到攻击时使攻击者增加[Combustion]强度的[PhilipShield]状态与攻击命中时使目标增加[Combustion]强度的[PhilipSword]状态间转换\n\n若自身的[PhilipReady]层数为0层，则使用“爆炎一击”\n- 该回合结束后，下回合使自身再次获得4层[PhilipReady]"
+      "desc": "在被命中时使攻击者增加[Combustion]强度的[PhilipShield]状态与攻击命中时使目标增加[Combustion]强度的[PhilipSword]状态间转换\n\n若自身的[PhilipReady]层数为0层，则使用“爆炎一击”\n- 该回合结束后，下回合使自身再次获得4层[PhilipReady]"
     },
     {
       "id": 158703,

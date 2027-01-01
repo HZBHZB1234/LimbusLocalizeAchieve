@@ -8,7 +8,7 @@
     {
       "id": 108002,
       "name": "回响的震颤",
-      "desc": "受到攻击时，对攻击者施加2层[Vibration]\n若目标带有[Vibration]，则命中时使全体敌方单位增加2级[Vibration]强度\n攻击后若敌方单位阵亡，则对全体敌方单位施加4层[Vibration]"
+      "desc": "被命中时，对攻击者施加2层[Vibration]\n若目标带有[Vibration]，则命中时使全体敌方单位增加2级[Vibration]强度\n攻击后若敌方单位阵亡，则对全体敌方单位施加4层[Vibration]"
     },
     {
       "id": 108101,
@@ -58,7 +58,7 @@
     {
       "id": 9018202,
       "name": "被审查的自律",
-      "desc": "受到攻击时，下回合使自身获得1层[ParryingResultUp]与1层[Agility](最多2次)"
+      "desc": "被命中时，下回合使自身获得1层[ParryingResultUp]与1层[Agility](最多2次)"
     },
     {
       "id": 107901,

@@ -38,22 +38,22 @@
     {
       "id": 9567010,
       "name": "过去",
-      "desc": "处于[StackPastActivate]时，触发以下效果\n- 受到罪人攻击时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]"
+      "desc": "处于[StackPastActivate]时，触发以下效果\n- 被罪人命中时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]"
     },
     {
       "id": 9567011,
       "name": "过去",
-      "desc": "处于[StackPastActivate]时，触发以下效果\n<mark=#000000AA>- <color=#ff9000><s></color>受到罪人攻击时，使其增加1级[Combustion]强度并对其施加1层[Combustion]<color=#ff0000></s></color></mark>\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]\n"
+      "desc": "处于[StackPastActivate]时，触发以下效果\n<mark=#000000AA>- <color=#ff9000><s></color>被罪人命中时，使其增加1级[Combustion]强度并对其施加1层[Combustion]<color=#ff0000></s></color></mark>\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]\n"
     },
     {
       "id": 9567012,
       "name": "过去",
-      "desc": "处于[StackPastActivate]时，触发以下效果\n- 受到罪人攻击时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n<mark=#000000AA>- <color=#ff9000><s></color>技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果<color=#ff0000></s></color></mark>\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]\n"
+      "desc": "处于[StackPastActivate]时，触发以下效果\n- 被罪人命中时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n<mark=#000000AA>- <color=#ff9000><s></color>技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果<color=#ff0000></s></color></mark>\n- 回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]\n"
     },
     {
       "id": 9567013,
       "name": "过去",
-      "desc": "处于[StackPastActivate]时，触发以下效果\n- 受到罪人攻击时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n<mark=#000000AA>- <color=#ff9000><s></color>回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]<color=#ff0000></s></color></mark>\n"
+      "desc": "处于[StackPastActivate]时，触发以下效果\n- 被罪人命中时，使其增加1级[Combustion]强度并对其施加1层[Combustion]\n- 技能“劫火”的最终威力+2并使其最后一枚硬币增加“命中时，对目标造成(自身的[StackPastActivate]层数/2)点理智伤害(向下取整)”效果\n<mark=#000000AA>- <color=#ff9000><s></color>回合开始时，对[Combustion]强度与[Combustion]层数之和不低于10点的全体罪人施加5层[TakeHpHealReduce]与3层[CrimsonTakeDamageUp]<color=#ff0000></s></color></mark>\n"
     },
     {
       "id": 9567020,
@@ -103,7 +103,7 @@
     {
       "id": 956705,
       "name": "罗生之时",
-      "desc": "回合开始时，<color=#ff6000><mark=#ff000040><b><u>激活层数最高的状态</u></b></mark></color>并使用特殊技能\n- 层数相同时，维持当前状态\n- 使禁用的状态转化为[StackPast]/[StackPresent]/[StackFuture]\n- <color=#ff6000><mark=#ff000040><b><u>状态改变时</u></b></mark></color>，对自身施加1层[TimeGap]\n\n<color=#ff6000><mark=#ff000040><b><u>罗生<noparse>蝶</noparse> 幻影::过去/现在/未来作为主要目标受到攻击时</u></b></mark></color>，\n使罗生蝶::蝶的[StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]层数减少\n\n<color=#ff6000><mark=#ff000040><b><u>[StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]层数越高，</u></b></mark></color>\n罗生蝶::蝶的技能威力与造成的伤害<color=#ff6000><mark=#ff000040><b><u>会大幅增加</u></b></mark></color>\n对自身与其他单位施加的<color=#ff6000><mark=#ff000040><b><u>异常状态会大幅增加</u></b></mark></color>"
+      "desc": "回合开始时，<color=#ff6000><mark=#ff000040><b><u>激活层数最高的状态</u></b></mark></color>并使用特殊技能\n- 层数相同时，维持当前状态\n- 使禁用的状态转化为[StackPast]/[StackPresent]/[StackFuture]\n- <color=#ff6000><mark=#ff000040><b><u>状态改变时</u></b></mark></color>，对自身施加1层[TimeGap]\n\n<color=#ff6000><mark=#ff000040><b><u>罗生<noparse>蝶</noparse> 幻影::过去/现在/未来作为主要目标被命中时</u></b></mark></color>，\n使罗生蝶::蝶的[StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]层数减少\n\n<color=#ff6000><mark=#ff000040><b><u>[StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]层数越高，</u></b></mark></color>\n罗生蝶::蝶的技能威力与造成的伤害<color=#ff6000><mark=#ff000040><b><u>会大幅增加</u></b></mark></color>\n对自身与其他单位施加的<color=#ff6000><mark=#ff000040><b><u>异常状态会大幅增加</u></b></mark></color>"
     },
     {
       "id": 956801,
@@ -113,7 +113,7 @@
     {
       "id": 956802,
       "name": "震怒",
-      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位受到攻击时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
+      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位被命中时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
     },
     {
       "id": 956804,
@@ -153,7 +153,7 @@
     {
       "id": 956908,
       "name": "震怒",
-      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位受到攻击时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
+      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位被命中时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
     },
     {
       "id": 957001,
@@ -163,7 +163,7 @@
     {
       "id": 957002,
       "name": "流溢的龙脉",
-      "desc": "受到攻击时，下回合使攻击者获得[YesdragonPower]\n\n自身阵亡时，立即使所有罪人获得[YesdragonPower]"
+      "desc": "被命中时，下回合使攻击者获得[YesdragonPower]\n\n自身阵亡时，立即使所有罪人获得[YesdragonPower]"
     },
     {
       "id": 957003,
@@ -342,7 +342,7 @@
     {
       "id": 957201,
       "name": "过去-分节",
-      "desc": "显示罗生蝶::蝶带有的[StackPastActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标受到攻击</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackPastActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标受到攻击</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackPastActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
+      "desc": "显示罗生蝶::蝶带有的[StackPastActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标被命中</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackPastActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标被命中</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackPastActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
     },
     {
       "id": 957202,
@@ -352,7 +352,7 @@
     {
       "id": 957301,
       "name": "现在-分节",
-      "desc": "显示罗生蝶::蝶带有的[StackPresentActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标受到攻击</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackPresentActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标受到攻击</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackPresentActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
+      "desc": "显示罗生蝶::蝶带有的[StackPresentActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标被命中</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackPresentActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标被命中</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackPresentActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
     },
     {
       "id": 957302,
@@ -362,7 +362,7 @@
     {
       "id": 957401,
       "name": "未来-分节",
-      "desc": "显示罗生蝶::蝶带有的[StackFutureActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标受到攻击</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackFutureActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标受到攻击</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackFutureActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
+      "desc": "显示罗生蝶::蝶带有的[StackFutureActivate]层数\n\n每当自身<color=#ff6000><mark=#ff000040><b><u>作为主要目标被命中</u></b></mark></color>时\n- 使罗生蝶::蝶的[StackFutureActivate]层数减少1层(每枚硬币最多1次)\n- 使攻击自身的罪人恢复10点理智值(每回合每名罪人最多1次)\n\n若<color=#ff6000><mark=#ff000040><b><u>本回合自身未作为主要目标被命中</u></b></mark></color>，\n则战斗结束时罗生蝶::蝶获得5层[StackFutureActivate]\n- 若罗生蝶::蝶陷入混乱，则该效果不会发动"
     },
     {
       "id": 957402,

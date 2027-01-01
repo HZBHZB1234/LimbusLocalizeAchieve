@@ -506,7 +506,7 @@
     },
     {
       "id": "limtochess_packselect_summary_none",
-      "content": "未选择人格 / E.G.O。\n※ 人格同步所需残片（1/2/3阶段同步）：2/3/3枚"
+      "content": "未选择人格·E.G.O。\n※ 人格同步所需的残片数量，根据人格经费而有所不同。"
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "limtochess_rest_generic_desc",
-      "content": "泛用残片可用于不高于同步{1}阶段人格的同步中。\n※ 需要的泛用残片（同步1/2/3阶段）：4/6/6个\n※ 每持有1枚对应人格的残片，可减少2枚泛用残片的使用。"
+      "content": "泛用残片可用于不高于同步{1}阶段人格的同步中。\n※ 需要的泛用残片数量，根据人格经费而有所不同。\n※ 每持有1枚对应人格的残片，可减少2枚泛用残片的使用。"
     },
     {
       "id": "limtochess_rest_generic_none",
@@ -1614,11 +1614,11 @@
     },
     {
       "id": "limtochess_elite_fx_companion",
-      "content": "拖你下水"
+      "content": "同路人"
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "敌方单位受到的技能伤害+{0}%，但受到的最终伤害量的{1}%会返还给攻击自身的罪人"
+      "content": "敌方单位受到的技能伤害+{0}%，但受到的最终伤害量的{1}%会返还给攻击自身的罪人(该效果不会使罪人陷入混乱或使其体力低于1点)"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -4770,7 +4770,59 @@
     },
     {
       "id": "mission_ui_condition_tags_401007008",
-      "content": "取消黑云会 第3组长 峰的“拔刀姿态”不低于2次并通关头目遭遇战"
+      "content": "取消黑云会 第三组组长 峰的“拔刀姿态”不低于2次并通关头目遭遇战"
+    },
+    {
+      "id": "limtochess_battleprep_step_ego",
+      "content": "E.G.O策略"
+    },
+    {
+      "id": "limtochess_ego_auto_title",
+      "content": "E.G.O自动使用"
+    },
+    {
+      "id": "limtochess_ego_auto_all_on",
+      "content": "全部选中"
+    },
+    {
+      "id": "limtochess_ego_auto_all_off",
+      "content": "全部取消"
+    },
+    {
+      "id": "limtochess_ego_auto_manual_only",
+      "content": "手动使用"
+    },
+    {
+      "id": "limtochess_ego_auto_guide",
+      "content": "请选择要自动使用的E.G.O。"
+    },
+    {
+      "id": "limtochess_ego_auto_guide_manual",
+      "content": "未选择的E.G.O也可在战斗中手动使用。"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_title",
+      "content": "E.G.O自动使用批量设置"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_on",
+      "content": "要将编队中全体罪人的E.G.O设定为<color=#5D86FF>自动使用</color>吗？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_off",
+      "content": "要将编队中全体罪人的E.G.O设定为<color=#FF4242>手动使用</color>吗？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_on",
+      "content": "<size=75%>※ E.G.O自动使用功能将保持开启状态。</size>"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_off",
+      "content": "<size=75%>※ E.G.O自动使用功能将保持关闭状态。</size>"
+    },
+    {
+      "id": "limtochess_rest_sinner_fragment_label",
+      "content": "{0}人格残片"
     }
   ]
 }

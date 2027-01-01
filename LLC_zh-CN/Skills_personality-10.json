@@ -1748,7 +1748,7 @@
         {
           "level": 1,
           "name": "钢铁防御",
-          "desc": "若自身带有护盾时受到攻击，则使攻击者增加1级[Vibration]强度(每回合最多3次)",
+          "desc": "若自身带有护盾时被命中，则使攻击者增加1级[Vibration]强度(每回合最多3次)",
           "coinlist": [
             {}
           ]
@@ -1756,7 +1756,7 @@
         {
           "level": 4,
           "name": "钢铁防御",
-          "desc": "若自身带有护盾时受到攻击，则使攻击者增加<style=\"highlight\">2</style>级[Vibration]强度(每回合最多<style=\"highlight\">4</style>次)",
+          "desc": "若自身带有护盾时被命中，则使攻击者增加<style=\"highlight\">2</style>级[Vibration]强度(每回合最多<style=\"highlight\">4</style>次)",
           "coinlist": [
             {}
           ]
@@ -3113,7 +3113,7 @@
         {
           "level": 1,
           "name": "护卫(la garde)",
-          "desc": "[CanDuelGuard]\n本技能仅视作使用者的<noparse>援护防御</noparse>\n若使用者使用本技能时受到攻击，则使高级定制::红派 赤红之神 辛克莱获得2层[HungrySinclair]\n\n[WhenUse] 目标每带有4级[Laceration]强度，使本技能的最终威力+1(最多+3)",
+          "desc": "[CanDuelGuard]\n本技能仅视作使用者的<noparse>援护防御</noparse>\n若使用者使用本技能时被命中，则使高级定制::红派 赤红之神 辛克莱获得2层[HungrySinclair]\n\n[WhenUse] 目标每带有4级[Laceration]强度，使本技能的最终威力+1(最多+3)",
           "coinlist": [
             {
               "coindescs": [

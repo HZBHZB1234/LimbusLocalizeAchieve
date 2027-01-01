@@ -38,7 +38,7 @@
     {
       "id": 112704,
       "name": "复仇账簿",
-      "desc": "自身或属于中指的友方单位受到攻击时，对攻击者施加1层[MiddleFingerBook]，并在下回合使自身获得1层[AttackUp](每回合最多5次)\n- 属于中指的友方单位被技能击杀后，额外对攻击者施加2层[MiddleFingerBook]"
+      "desc": "自身或属于中指的友方单位被命中时，对攻击者施加1层[MiddleFingerBook]，并在下回合使自身获得1层[AttackUp](每回合最多5次)\n- 属于中指的友方单位被技能击杀后，额外对攻击者施加2层[MiddleFingerBook]"
     },
     {
       "id": 112705,

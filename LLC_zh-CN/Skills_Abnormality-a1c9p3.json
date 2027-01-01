@@ -496,7 +496,7 @@
         {
           "level": 1,
           "name": "提比娅的旋律-以被解剖之物解剖未被解剖之物",
-          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[MineTheRings]",
+          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[MineTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -794,7 +794,7 @@
         {
           "level": 1,
           "name": "受压肉体的解放",
-          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[BoneBladeTheRings]",
+          "desc": "装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[BoneBladeTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -1055,7 +1055,7 @@
         {
           "level": 1,
           "name": "犯规",
-          "desc": "受到攻击时，自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]",
+          "desc": "被命中时，自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]",
           "coinlist": [
             {
               "coindescs": [
@@ -1287,7 +1287,7 @@
         {
           "level": 1,
           "name": "犯规",
-          "desc": "受到攻击时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
+          "desc": "被命中时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1585,7 +1585,7 @@
         {
           "level": 1,
           "name": "给我等着",
-          "desc": "自身处于[HeatingWireOnSpider]状态时，本技能适用热丝[TabExplain]效果\n受到攻击时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpiderDaughter]，重复使用本技能1次</u></b></mark></color>(最多2次)\n[WhenUse] 若自身带有[ReinforcedTattooSpiderDaughter]，则令本技能的硬币命中时使目标增加1级[Laceration]强度\n[WhenUse] 若自身的体力不高于40%，则使本技能造成的伤害+40%",
+          "desc": "自身处于[HeatingWireOnSpider]状态时，本技能适用热丝[TabExplain]效果\n被命中时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpiderDaughter]，重复使用本技能1次</u></b></mark></color>(最多2次)\n[WhenUse] 若自身带有[ReinforcedTattooSpiderDaughter]，则令本技能的硬币命中时使目标增加1级[Laceration]强度\n[WhenUse] 若自身的体力不高于40%，则使本技能造成的伤害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -1778,7 +1778,7 @@
         {
           "level": 1,
           "name": "犯规！",
-          "desc": "受到攻击时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
+          "desc": "被命中时，<color=#ff6000><mark=#ff000040><b><u>自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次</u></b></mark></color>(最多1次)\n[WhenUse] 若自身带有[ReinforcedTattooSpider]，则令本技能的硬币命中时对目标施加1层[Laceration]\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%",
           "coinlist": [
             {
               "coindescs": [
@@ -2027,7 +2027,7 @@
         {
           "level": 1,
           "name": "犯规！！",
-          "desc": "受到攻击时，自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次(最多1次)\n[BeforeUse] 使自身失去10点理智值\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%\n[BeforeAttack] 使自身增加(本技能的硬币数×2)级[Combustion]强度",
+          "desc": "被命中时，自身每带有1层[ReinforcedTattooSpider]，重复使用本技能1次(最多1次)\n[BeforeUse] 使自身失去10点理智值\n[BeforeAttack] 若自身的体力不高于50%，则使本技能造成的伤害+40%\n[BeforeAttack] 使自身增加(本技能的硬币数×2)级[Combustion]强度",
           "coinlist": [
             {
               "coindescs": [
@@ -2489,7 +2489,7 @@
         {
           "level": 1,
           "name": "提比娅的旋律-以被解剖之物解剖未被解剖之物",
-          "desc": "[CantChangeTarget]\n装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[DefeatDuel] 解除自身的[MineTheRings]\n[EndSkill] 解除自身的[MineTheRings]",
+          "desc": "[CantChangeTarget]\n装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[DefeatDuel] 解除自身的[MineTheRings]\n[EndSkill] 解除自身的[MineTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -2572,7 +2572,7 @@
         {
           "level": 1,
           "name": "受压肉体的解放",
-          "desc": "[CantChangeTarget]\n装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>受到攻击技能攻击时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[DefeatDuel] 解除自身的[BoneBladeTheRings]\n[EndSkill] 解除自身的[BoneBladeTheRings]",
+          "desc": "[CantChangeTarget]\n装备本技能的回合中，自身<color=#ff6000><mark=#ff000040><b><u>被攻击技能命中时</u></b></mark></color>，对自身施加1层[PlusCoinValueDown]与1层[ResultReduction](每个技能最多1次，每个回合最多3次)\n直到使用本技能时，自身不会陷入混乱\n本技能每击杀1名目标，使自身恢复15点理智值\n[StartBattle] 使自身获得4层[Protection]\n[WhenUse] 主要目标的[Laceration]强度与次要目标的[Laceration]强度之和每有6级，使本技能造成的伤害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的伤害-60%，且本技能造成的伤害不会使目标陷入混乱\n[DefeatDuel] 解除自身的[BoneBladeTheRings]\n[EndSkill] 解除自身的[BoneBladeTheRings]",
           "coinlist": [
             {
               "coindescs": [

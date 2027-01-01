@@ -58,7 +58,7 @@
     {
       "id": 9017305,
       "name": "血袋",
-      "desc": "受到攻击时，对自身施加1层[Laceration]\n每当自身失去体力上限20%的体力时，使自身获得1层[HardenedBlood]和2层[BloomingThorns]\n友方单位或敌方单位中存在血魔时，阵亡时获得30层[BloodDinner]"
+      "desc": "被命中时，对自身施加1层[Laceration]\n每当自身失去体力上限20%的体力时，使自身获得1层[HardenedBlood]和2层[BloomingThorns]\n友方单位或敌方单位中存在血魔时，阵亡时获得30层[BloodDinner]"
     },
     {
       "id": 9017101,

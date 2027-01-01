@@ -7,7 +7,7 @@
       "options": [
         {
           "message": "寻找可以当作缓冲垫的东西。",
-          "messageDesc": "进行色欲、怠惰优势判定，获得1件震颤E.G.O饰品",
+          "messageDesc": "进行色欲、怠惰有利判定，获得1件震颤E.G.O饰品",
           "result": [
             ""
           ]
@@ -29,7 +29,7 @@
       "options": [
         {
           "message": "获取许可。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，获得1件泛用E.G.O饰品",
+          "messageDesc": "色欲、怠惰有利判定 成功时，获得1件泛用E.G.O饰品",
           "result": [
             ""
           ]
@@ -57,7 +57,7 @@
       "options": [
         {
           "message": "撕下海报，前往所写的地点。",
-          "messageDesc": "进行色欲、怠惰、暴食优势判定，获得1件震颤E.G.O饰品",
+          "messageDesc": "进行色欲、怠惰、暴食有利判定，获得1件震颤E.G.O饰品",
           "result": [
             ""
           ]
@@ -85,7 +85,7 @@
       "options": [
         {
           "message": "假装加入。",
-          "messageDesc": "色欲、怠惰优势判定 成功时，全体友方单位恢复体力",
+          "messageDesc": "色欲、怠惰有利判定 成功时，全体友方单位恢复体力",
           "result": [
             ""
           ]

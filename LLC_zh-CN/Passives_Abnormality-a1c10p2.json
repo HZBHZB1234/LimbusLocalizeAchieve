@@ -9,13 +9,13 @@
     {
       "id": 150302,
       "name": "缠结的黑之丝",
-      "desc": "自身的技能、士气低落与陷入恐慌效果会对敌方单位施加[TangleBlackYarn]\n※ [TangleBlackYarn]<color=#ff6000><mark color=#ff000040><b><u>可通过使用守备技能或自身的特定技能减少层数</color></mark></b></u>\n\n受到攻击时，触发以下效果\n- 对自身施加1层[SickBlackYarn]\n- 若命中自身的技能为<color=#ff6000><mark color=#ff000040><b><u>斩击技能</color></mark></b></u>，则对自身额外施加1层[SickBlackYarn]\n- 受到<color=#ff6000><mark color=#ff000040><b><u>攻击容量不低于5</color></mark></b></u>的技能攻击时，下回合对自身施加[HeavyBlackYarn](每回合最多1次)",
+      "desc": "自身的技能、士气低落与陷入恐慌效果会对敌方单位施加[TangleBlackYarn]\n※ [TangleBlackYarn]<color=#ff6000><mark color=#ff000040><b><u>可通过使用守备技能或自身的特定技能减少层数</color></mark></b></u>\n\n被命中时，触发以下效果\n- 对自身施加1层[SickBlackYarn]\n- 若命中自身的技能为<color=#ff6000><mark color=#ff000040><b><u>斩击技能</color></mark></b></u>，则对自身额外施加1层[SickBlackYarn]\n- 被<color=#ff6000><mark color=#ff000040><b><u>攻击容量不低于5</color></mark></b></u>的技能命中时，下回合对自身施加[HeavyBlackYarn](每回合最多1次)",
       "flavor": "缠绕在它身体上的这些黑色丝线，从前并不存在。幸运的是，在时代更替时，这些丝线缠绕在了古老之物身上，正因为身体被丝线缠绕，它才得以在百货店时代存活下来。现在，那些黑色的丝线正在解开。\n\n在水族馆时代之前，曾有过广场时代、防空洞时代、法庭时代等多个时代，尽管它们的名称与形式各不相同，但它们使西西弗系统维持运转的本质是相同的。\n\n每当时代更替，人们便以人类的姿态重新适应发生变化的世界，承受着西西弗中的时代直至今日。\n\n现在，这团缠结的丝线已并非只是两个时代间的缠结，而是所有沉积的时代间的缠结。"
     },
     {
       "id": 150303,
       "name": "到古老海洋中去",
-      "desc": "若有部位<color=#ff6000><mark color=#ff000040><b><u>陷入混乱</color></mark></b></u>，则<color=#ff6000><mark color=#ff000040><b><u>移除其他部位的1条混乱阈值并结束本回合</color></mark></b></u>\n随后，下回合使所有部位获得[HideBlackYarn]\n\n<color=#ff6000><mark color=#ff000040><b><u>若[HideBlackYarn]因受到攻击而解除</color></mark></b></u>，则\n- 对自身施加10层[SickBlackYarn]\n- 若施加[SickBlackYarn]层数超过最大值，则本回合与下回合对自身施加3层易损 \n\n回合结束时，若[HideBlackYarn]解除，则\n- 对自身施加(7-剩余[HideBlackYarn]强度)层[SickBlackYarn]\n- 下回合使自身获得1层[AngryBlackYarn]",
+      "desc": "若有部位<color=#ff6000><mark color=#ff000040><b><u>陷入混乱</color></mark></b></u>，则<color=#ff6000><mark color=#ff000040><b><u>移除其他部位的1条混乱阈值并结束本回合</color></mark></b></u>\n随后，下回合使所有部位获得[HideBlackYarn]\n\n<color=#ff6000><mark color=#ff000040><b><u>若[HideBlackYarn]因被命中而解除</color></mark></b></u>，则\n- 对自身施加10层[SickBlackYarn]\n- 若施加[SickBlackYarn]层数超过最大值，则本回合与下回合对自身施加3层易损 \n\n回合结束时，若[HideBlackYarn]解除，则\n- 对自身施加(7-剩余[HideBlackYarn]强度)层[SickBlackYarn]\n- 下回合使自身获得1层[AngryBlackYarn]",
       "flavor": "向着曾再自然不过地畅游其中，而现今已然消失的时代的海洋的怀抱中去。"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": 149501,
       "name": "修改",
-      "desc": "回合开始时，对上回合中对自身<color=#ff6000><mark=#ff000040><b><u>造成最高伤害的罪人施加1层[TailoringTarget]</u></b></mark></color>，并使用技能“纸样制作”\n- 若带有[TailoringTarget]的罪人<color=#ff6000><mark=#ff000040><b><u>带有9层[ScissorsMark]</u></b></mark></color>，则“纸样制作”改为使用<color=#ff6000><mark=#ff000040><b><u>“链式锁边”</u></b></mark></color>\n\n自身受到罪人攻击时，\n- 对该罪人施加1层[ScissorsMark](每名罪人每回合最多5层)\n- 使自身获得1层[ChargeKhaki](每名罪人每回合最多5层)\n\n<color=#ff6000><mark=#ff000040><b><u>自身受到带有[TailoringTarget]的罪人攻击时，使自身获得3层[ResultEnhancement](每回合最多9层)</u></b></mark></color>",
+      "desc": "回合开始时，对上回合中对自身<color=#ff6000><mark=#ff000040><b><u>造成最高伤害的罪人施加1层[TailoringTarget]</u></b></mark></color>，并使用技能“纸样制作”\n- 若带有[TailoringTarget]的罪人<color=#ff6000><mark=#ff000040><b><u>带有9层[ScissorsMark]</u></b></mark></color>，则“纸样制作”改为使用<color=#ff6000><mark=#ff000040><b><u>“链式锁边”</u></b></mark></color>\n\n自身被罪人命中时，\n- 对该罪人施加1层[ScissorsMark](每名罪人每回合最多5层)\n- 使自身获得1层[ChargeKhaki](每名罪人每回合最多5层)\n\n<color=#ff6000><mark=#ff000040><b><u>自身被带有[TailoringTarget]的罪人的攻击技能命中时，使自身获得3层[ResultEnhancement](每回合最多9层)</u></b></mark></color>",
       "flavor": "据说衣服是通过修改来完成的。既然衣服不是为自己量身定制，那就需要通过修改来使它适合自己。\n\n而且也并非只有衣服如此。从外面得到的东西，只有修改后再穿在身上，才能符合自己心意地穿着生活下去。"
     },
     {
@@ -87,7 +87,7 @@
     {
       "id": 149504,
       "name": "永不停歇的剪刀",
-      "desc": "改衣师安妮特<color=#ff6000><mark=#ff000040><b><u>受到罪人攻击时，使改衣师安妮特的混乱阈值前移相当于体力上限0.8%的数值</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>若自身陷入混乱，\n则失去所有护盾、[FinishedFabric]与[LargeTailoringShears]，并对自身施加3层[Vulnerable]</u></b></mark></color>\n\n回合开始时，若自身的体力不高于60%，\n- 每失去20%的体力，使自身获得1层[ResultEnhancement]与1层[SlashDamageUp](分别最多3层)\n- 使“镶边”的最后1枚硬币与“裁剪”的第2枚硬币转化为[SuperCoin]",
+      "desc": "改衣师安妮特<color=#ff6000><mark=#ff000040><b><u>被罪人命中时，使改衣师安妮特的混乱阈值前移相当于体力上限0.8%的数值</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>若自身陷入混乱，\n则失去所有护盾、[FinishedFabric]与[LargeTailoringShears]，并对自身施加3层[Vulnerable]</u></b></mark></color>\n\n回合开始时，若自身的体力不高于60%，\n- 每失去20%的体力，使自身获得1层[ResultEnhancement]与1层[SlashDamageUp](分别最多3层)\n- 使“镶边”的最后1枚硬币与“裁剪”的第2枚硬币转化为[SuperCoin]",
       "flavor": "以修改为价值而制作出的身体，双手为永不休止的修改与剪裁不停挥舞。\n\n即便身体损毁，修改与剪裁的过程仍无法停止。明明做着分离事物的工作，却不能将自己从工作中分离出来。"
     },
     {
@@ -104,7 +104,7 @@
     {
       "id": 150602,
       "name": "约定之锤",
-      "desc": "自身的攻击命中时，或自身受到攻击时，使自身获得1层[ChargeNoir]",
+      "desc": "自身的攻击命中时，或自身被命中时，使自身获得1层[ChargeNoir]",
       "flavor": "用锤子去钉钉子。这把锤子只钉钉子。被这把锤子钉的就是钉子。就是这样的约定。"
     },
     {
@@ -128,7 +128,7 @@
     {
       "id": 150403,
       "name": "品质保存",
-      "desc": "若自身带有护盾时受到敌方单位攻击，则使自身获得1层[ChargeNoir]\n\n若自身的[ChargeNoir]层数不低于10层，则使用强力技能",
+      "desc": "若自身带有护盾时被敌方单位命中，则使自身获得1层[ChargeNoir]\n\n若自身的[ChargeNoir]层数不低于10层，则使用强力技能",
       "flavor": "商品的品质应严格管理与保存。"
     },
     {

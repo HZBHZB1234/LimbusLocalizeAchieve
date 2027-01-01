@@ -14,7 +14,7 @@
         },
         {
           "message": "指派罪人进行洞察工作。",
-          "messageDesc": "怠惰、暴怒优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "怠惰、暴怒有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]
@@ -42,7 +42,7 @@
         },
         {
           "message": "指派罪人进行压迫工作。",
-          "messageDesc": "色欲、忧郁优势判定 成功时，获得1件沉沦E.G.O饰品",
+          "messageDesc": "色欲、忧郁有利判定 成功时，获得1件沉沦E.G.O饰品",
           "result": [
             ""
           ]
@@ -147,7 +147,7 @@
       "options": [
         {
           "message": "接受提议。",
-          "messageDesc": "暴怒、怠惰优势判定 成功时，获得1件烧伤E.G.O饰品",
+          "messageDesc": "暴怒、怠惰有利判定 成功时，获得1件烧伤E.G.O饰品",
           "result": [
             ""
           ]
@@ -168,14 +168,14 @@
       "options": [
         {
           "message": "同意帮忙，并把吉他带回去。",
-          "messageDesc": "暴怒、色欲优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "暴怒、色欲有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]
         },
         {
           "message": "同意帮忙，并把贝斯带回去。",
-          "messageDesc": "暴怒、色欲优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "暴怒、色欲有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]
@@ -196,7 +196,7 @@
       "options": [
         {
           "message": "接受提案。",
-          "messageDesc": "暴怒、色欲优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "暴怒、色欲有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]
@@ -217,7 +217,7 @@
       "options": [
         {
           "message": "接受提案。",
-          "messageDesc": "暴怒、色欲优势判定 成功时，获得1件流血E.G.O饰品",
+          "messageDesc": "暴怒、色欲有利判定 成功时，获得1件流血E.G.O饰品",
           "result": [
             ""
           ]

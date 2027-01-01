@@ -416,7 +416,7 @@
         {
           "level": 1,
           "name": "烙印",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>回合开始时自身每带有10层[DawnOfficeStigmaYOne]，自身受到攻击时重复使用1次本技能(最多2次)</color></mark></b></u>\n[StartBattle] 自身每带有2层[DawnOfficeStigmaYOne]，使本技能的最终威力+1(最多+5)\n[StartBattle] 使自身获得层数相当于带有[Combustion]的敌方单位数的[DefenseUp]\n[WhenUse] 自身每带有10层[DawnOfficeStigmaYOne]，令本技能施加的负面状态额外+1",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>回合开始时自身每带有10层[DawnOfficeStigmaYOne]，自身被命中时重复使用1次本技能(最多2次)</color></mark></b></u>\n[StartBattle] 自身每带有2层[DawnOfficeStigmaYOne]，使本技能的最终威力+1(最多+5)\n[StartBattle] 使自身获得层数相当于带有[Combustion]的敌方单位数的[DefenseUp]\n[WhenUse] 自身每带有10层[DawnOfficeStigmaYOne]，令本技能施加的负面状态额外+1",
           "coinlist": [
             {
               "coindescs": [
@@ -1271,7 +1271,7 @@
         {
           "level": 1,
           "name": "爆炎一击",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>可无视速度值与本技能拼点</color></mark></b></u>\n装备本技能的回合内，<color=#ff6000><mark color=#ff000040><b><u>自身受到攻击技能攻击时，对自身施加2层[ResultReduction]</color></mark></b></u>(每个技能最多1次，每回合最多3次)\n[WhenUse] 主要目标每带有4级[Combustion]强度，使本技能的最终威力+2(最多+4)\n[BeforeAttack] 若自身的理智值不低于20/40点，则使本技能造成的伤害+50%/+100%\n[DefeatDuel]\n- 使本技能造成的伤害-80%\n- 使本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 结束本回合",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>可无视速度值与本技能拼点</color></mark></b></u>\n装备本技能的回合内，<color=#ff6000><mark color=#ff000040><b><u>自身被攻击技能命中时，对自身施加2层[ResultReduction]</color></mark></b></u>(每个技能最多1次，每回合最多3次)\n[WhenUse] 主要目标每带有4级[Combustion]强度，使本技能的最终威力+2(最多+4)\n[BeforeAttack] 若自身的理智值不低于20/40点，则使本技能造成的伤害+50%/+100%\n[DefeatDuel]\n- 使本技能造成的伤害-80%\n- 使本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 结束本回合",
           "coinlist": [
             {
               "coindescs": [

@@ -8,7 +8,7 @@
     {
       "id": 500102,
       "name": "写进账簿吧",
-      "desc": "回合开始时，对全体敌方单位施加1层[RicardoBookRaid]\n\n受到攻击时，对攻击者施加2层[RicardoBookRaid]\n攻击命中时，使目标的[RicardoBookRaid]层数减少1层\n\n本场战斗期间，使自身获得层数相当于自身减少的[RicardoBookRaid]层数的[RicardoTattooRaid]"
+      "desc": "回合开始时，对全体敌方单位施加1层[RicardoBookRaid]\n\n被命中时，对攻击者施加2层[RicardoBookRaid]\n攻击命中时，使目标的[RicardoBookRaid]层数减少1层\n\n本场战斗期间，使自身获得层数相当于自身减少的[RicardoBookRaid]层数的[RicardoTattooRaid]"
     },
     {
       "id": 500103,

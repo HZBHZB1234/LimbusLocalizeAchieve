@@ -80,7 +80,7 @@
     {
       "id": 137909,
       "name": "心-瓦伦希娜",
-      "desc": "受到攻击或“拇指 子辈 - 卢西奥”失去战斗能力时，下回合使自身获得[ObsessionAndGreed]",
+      "desc": "被命中或“拇指 子辈 - 卢西奥”失去战斗能力时，下回合使自身获得[ObsessionAndGreed]",
       "summary": "",
       "undefined": "-",
       "flavor": "“呼……说到底就是按那狂信徒的计划潜入进去，然后大闹一通就行了吧……这样做真能把券券弄回来吗？”"
@@ -124,7 +124,7 @@
     {
       "id": 138204,
       "name": "仇怨",
-      "desc": "每当自身被2个技能攻击时，使自身获得1层[ResentmentSpider]并使自身的[DaughterEducationSpider]层数减少1层(受到攻击次数累计计算)\n\n若自身的[ResentmentSpider]层数为最大值，则使用强力攻击\n\n回合结束时，若自身的体力低于90%、60%或40%，使自身的[ResentmentSpider]层数变为最大值"
+      "desc": "每当自身被2个技能命中时，使自身获得1层[ResentmentSpider]并使自身的[DaughterEducationSpider]层数减少1层(被命中的次数累计计算)\n\n若自身的[ResentmentSpider]层数为最大值，则使用强力攻击\n\n回合结束时，若自身的体力低于90%、60%或40%，使自身的[ResentmentSpider]层数变为最大值"
     },
     {
       "id": 138205,
@@ -155,7 +155,7 @@
     {
       "id": 138804,
       "name": "我说过，中指绝对会如数奉还",
-      "desc": "每当自身被2个技能攻击时，使自身获得1层[ResentmentSpiderDaughter]并使自身的[GotACompliment]层数减少1层(受到攻击次数累计计算)\n\n若自身的[ResentmentSpiderDaughter]层数为最大值，则使用强力攻击\n\n回合结束时，若自身的体力低于80%、60%或40%，则使自身的[ResentmentSpiderDaughter]层数变为最大值",
+      "desc": "每当自身被2个技能命中时，使自身获得1层[ResentmentSpiderDaughter]并使自身的[GotACompliment]层数减少1层(被命中的次数累计计算)\n\n若自身的[ResentmentSpiderDaughter]层数为最大值，则使用强力攻击\n\n回合结束时，若自身的体力低于80%、60%或40%，则使自身的[ResentmentSpiderDaughter]层数变为最大值",
       "summary": "",
       "undefined": "-"
     },

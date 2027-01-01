@@ -79,7 +79,7 @@
         {
           "level": 1,
           "name": "防御",
-          "desc": "若自身带有护盾时受到攻击，则使攻击者增加2级[Vibration]强度 \n[WhenUse] 使自身获得3层守护 ",
+          "desc": "若自身带有护盾时被命中，则使攻击者增加2级[Vibration]强度 \n[WhenUse] 使自身获得3层守护 ",
           "coinlist": [
             {
               "coindescs": [

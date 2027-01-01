@@ -7,7 +7,7 @@
       "options": [
         {
           "message": "没收黑兽 - 酉的前爪——血炎刀。",
-          "messageDesc": "暴怒、暴食优势判定 成功时，获得1件烧伤E.G.O饰品",
+          "messageDesc": "暴怒、暴食有利判定 成功时，获得1件烧伤E.G.O饰品",
           "result": [
             ""
           ]
@@ -28,7 +28,7 @@
       "options": [
         {
           "message": "询问如果她不需要的话，我们是否可以拿走。",
-          "messageDesc": "傲慢、暴食优势判定 成功时，获得1件斩击E.G.O饰品",
+          "messageDesc": "傲慢、暴食有利判定 成功时，获得1件斩击E.G.O饰品",
           "result": [
             ""
           ]
@@ -133,7 +133,7 @@
       "options": [
         {
           "message": "查看装备，并怒斥说这是我们自己的东西。",
-          "messageDesc": "怠惰、暴食优势判定 成功时，获得1件震颤E.G.O饰品",
+          "messageDesc": "怠惰、暴食有利判定 成功时，获得1件震颤E.G.O饰品",
           "result": [
             ""
           ]

@@ -122,7 +122,7 @@
     {
       "id": 162102,
       "name": "震怒",
-      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位受到攻击时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
+      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位被命中时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
     },
     {
       "id": 162104,
@@ -162,7 +162,7 @@
     {
       "id": 162208,
       "name": "震怒",
-      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位受到攻击时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
+      "desc": "逆鳞部位仅受到以自身为主要目标的技能的伤害，而不会受到其他伤害\n逆鳞部位被命中时，下回合从行动槽中移除逆鳞部位，且每通过技能“逆鳞之祸”消耗1层[YesdragonSelfRefraction]，使自身获得1层[AttackUp]并对自身施加1层[DefenseDown]"
     },
     {
       "id": 162301,
@@ -172,7 +172,7 @@
     {
       "id": 162302,
       "name": "流溢的龙脉",
-      "desc": "受到攻击时，下回合使攻击者获得[YesdragonPower]\n\n自身阵亡时，立即使全体罪人获得[YesdragonPower]"
+      "desc": "被命中时，下回合使攻击者获得[YesdragonPower]\n\n自身阵亡时，立即使全体罪人获得[YesdragonPower]"
     },
     {
       "id": 162303,
@@ -227,13 +227,13 @@
     {
       "id": 163702,
       "name": "黑之丝",
-      "desc": "自身的技能、士气低落与陷入恐慌效果会对敌方单位施加[TangleBlackYarn]\n※ [TangleBlackYarn]<color=#ff6000><mark color=#ff000040><b><u>可通过使用守备技能或自身的特定技能减少层数</color></mark></b></u>\n\n受到攻击时，触发以下效果\n- 对自身施加1层[SickBlackYarn]\n- 若命中自身的技能为<color=#ff6000><mark color=#ff000040><b><u>斩击技能</color></mark></b></u>，则对自身额外施加1层[SickBlackYarn]\n- 受到<color=#ff6000><mark color=#ff000040><b><u>攻击容量不低于5</color></mark></b></u>的技能攻击时，下回合对自身施加[HeavyBlackYarn](每回合最多1次)",
+      "desc": "自身的技能、士气低落与陷入恐慌效果会对敌方单位施加[TangleBlackYarn]\n※ [TangleBlackYarn]<color=#ff6000><mark color=#ff000040><b><u>可通过使用守备技能或自身的特定技能减少层数</color></mark></b></u>\n\n被命中时，触发以下效果\n- 对自身施加1层[SickBlackYarn]\n- 若命中自身的技能为<color=#ff6000><mark color=#ff000040><b><u>斩击技能</color></mark></b></u>，则对自身额外施加1层[SickBlackYarn]\n- 被<color=#ff6000><mark color=#ff000040><b><u>攻击容量不低于5</color></mark></b></u>的技能命中时，下回合对自身施加[HeavyBlackYarn](每回合最多1次)",
       "flavor": "缠绕在它身体上的这些黑色丝线，从前并不存在。幸运的是，在时代更替时，这些丝线缠绕在了古老之物身上，正因为身体被丝线缠绕，它才得以在百货店时代存活下来。现在，那些黑色的丝线正在解开。\n\n在水族馆时代之前，曾有过广场时代、防空洞时代、法庭时代等多个时代，尽管它们的名称与形式各不相同，但它们使西西弗系统维持运转的本质是相同的。\n\n每当时代更替，人们便以人类的姿态重新适应发生变化的世界，承受着西西弗中的时代直至今日。\n\n现在，这团缠结的丝线已并非只是两个时代间的缠结，而是所有沉积的时代间的缠结。"
     },
     {
       "id": 163703,
       "name": "到古老海洋中去",
-      "desc": "若有部位<color=#ff6000><mark color=#ff000040><b><u>陷入混乱</color></mark></b></u>，则<color=#ff6000><mark color=#ff000040><b><u>移除其他部位的1条混乱阈值并结束本回合</color></mark></b></u>\n随后，下回合使所有部位获得[HideBlackYarn]\n\n<color=#ff6000><mark color=#ff000040><b><u>若[HideBlackYarn]因受到攻击而解除</color></mark></b></u>，则\n- 对自身施加10层[SickBlackYarn]\n- 若施加[SickBlackYarn]层数超过最大值，则本回合与下回合对自身施加3层易损 \n\n回合结束时，若[HideBlackYarn]解除，则\n- 对自身施加(7-剩余[HideBlackYarn]强度)层[SickBlackYarn]\n- 下回合使自身获得1层[AngryBlackYarn]",
+      "desc": "若有部位<color=#ff6000><mark color=#ff000040><b><u>陷入混乱</color></mark></b></u>，则<color=#ff6000><mark color=#ff000040><b><u>移除其他部位的1条混乱阈值并结束本回合</color></mark></b></u>\n随后，下回合使所有部位获得[HideBlackYarn]\n\n<color=#ff6000><mark color=#ff000040><b><u>若[HideBlackYarn]因被命中而解除</color></mark></b></u>，则\n- 对自身施加10层[SickBlackYarn]\n- 若施加[SickBlackYarn]层数超过最大值，则本回合与下回合对自身施加3层易损 \n\n回合结束时，若[HideBlackYarn]解除，则\n- 对自身施加(7-剩余[HideBlackYarn]强度)层[SickBlackYarn]\n- 下回合使自身获得1层[AngryBlackYarn]",
       "flavor": "向着曾再自然不过地畅游其中，而现今已然消失的时代的海洋的怀抱中去。"
     },
     {
@@ -281,7 +281,7 @@
     {
       "id": 164701,
       "name": "神之代理人",
-      "desc": "受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的伤害-50%\n\n适用于[PanicChangeLock]效果，\n回合结束时，若自身陷入恐慌，则使自身的理智值变为30点\n\n关卡开始时，\n- 使自身的理智值变为30点\n- 对自身施加2层[UnstableConnection]\n\n每3回合使用强力技能\n- 该回合受到罪人攻击时，对自身施加1层[ParryingResultDown](每名罪人最多1次)\n\n自身体力不高于1点时，改变阶段",
+      "desc": "受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的伤害-50%\n\n适用于[PanicChangeLock]效果，\n回合结束时，若自身陷入恐慌，则使自身的理智值变为30点\n\n关卡开始时，\n- 使自身的理智值变为30点\n- 对自身施加2层[UnstableConnection]\n\n每3回合使用强力技能\n- 该回合被罪人命中时，对自身施加1层[ParryingResultDown](每名罪人最多1次)\n\n自身体力不高于1点时，改变阶段",
       "flavor": "为偏离道路者们定罪的，漆黑之神的代理人。",
       "summary": "每3回合使用强力技能\n自身体力不高于1点时，改变阶段\n受到来自[Combustion]、[Laceration]、[Vibration]、[Burst]与[Sinking]的伤害减少"
     },

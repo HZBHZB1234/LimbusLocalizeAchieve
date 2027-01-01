@@ -1360,7 +1360,7 @@
         {
           "level": 1,
           "name": "真-真镇终斩",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>本技能优先指定贾惜春</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>装备本技能的回合内，自身受到攻击技能攻击时，对自身施加1层[ResultReduction](最多7层)</color></mark></b></u>\n[WhenUse] 若自身带有[DrunkIntoxication]，则使本技能的最终威力+1，造成的伤害+30%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[DrunkIntoxication]并结束本回合",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>本技能优先指定贾惜春</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>装备本技能的回合内，自身被攻击技能命中时，对自身施加1层[ResultReduction](最多7层)</color></mark></b></u>\n[WhenUse] 若自身带有[DrunkIntoxication]，则使本技能的最终威力+1，造成的伤害+30%\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[DrunkIntoxication]并结束本回合",
           "coinlist": [
             {
               "coindescs": [

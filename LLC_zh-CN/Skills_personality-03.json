@@ -1023,7 +1023,7 @@
         {
           "level": 1,
           "name": "抽取时间吧",
-          "desc": "[StartBattle] 若自身未带有[TimeRentalTwoPersonality]，则回合结束时使自身获得4层[TimeRentalTwoPersonality](每回合最多1次)\n[WhenUse] 本回合内自身受到敌方单位攻击时，下回合使目标增加2级[Vibration]强度(每回合最多2次)",
+          "desc": "[StartBattle] 若自身未带有[TimeRentalTwoPersonality]，则回合结束时使自身获得4层[TimeRentalTwoPersonality](每回合最多1次)\n[WhenUse] 本回合内自身被敌方单位命中时，下回合使目标增加2级[Vibration]强度(每回合最多2次)",
           "coinlist": [
             {}
           ]
@@ -1031,7 +1031,7 @@
         {
           "level": 4,
           "name": "抽取时间吧",
-          "desc": "[StartBattle] 若自身未带有[TimeRentalTwoPersonality]，则回合结束时使自身获得4层[TimeRentalTwoPersonality](每回合最多1次)\n[WhenUse] 本回合内自身受到敌方单位攻击时，下回合使目标增加<style=\"highlight\">3</style>级[Vibration]强度(每回合最多<style=\"highlight\">6</style>次)",
+          "desc": "[StartBattle] 若自身未带有[TimeRentalTwoPersonality]，则回合结束时使自身获得4层[TimeRentalTwoPersonality](每回合最多1次)\n[WhenUse] 本回合内自身被敌方单位命中时，下回合使目标增加<style=\"highlight\">3</style>级[Vibration]强度(每回合最多<style=\"highlight\">6</style>次)",
           "coinlist": [
             {}
           ]

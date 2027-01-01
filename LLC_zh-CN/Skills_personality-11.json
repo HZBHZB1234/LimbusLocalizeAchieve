@@ -2371,7 +2371,7 @@
         {
           "level": 1,
           "name": "整备",
-          "desc": "带有护盾期间，受到攻击时使攻击者增加3级[Sinking]强度(每回合最多3次)\n[WhenUse] 自身每带有1层[Protection]，使自身获得自身体力上限5%的护盾(最多15%，每回合最多1次)",
+          "desc": "带有护盾期间，被命中时使攻击者增加3级[Sinking]强度(每回合最多3次)\n[WhenUse] 自身每带有1层[Protection]，使自身获得自身体力上限5%的护盾(最多15%，每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -2385,7 +2385,7 @@
         {
           "level": 4,
           "name": "整备",
-          "desc": "带有护盾期间，受到攻击时使攻击者增加3级[Sinking]强度(每回合最多3次)\n<style=\"highlight\">[WhenUse] 若自身带有[TheUdjatOutis]，则使自身获得1层[Protection](每回合最多1次)</style>\n[WhenUse] 自身每带有1层[Protection]，使自身获得自身体力上限5%的护盾(最多15%，每回合最多1次)",
+          "desc": "带有护盾期间，被命中时使攻击者增加3级[Sinking]强度(每回合最多3次)\n<style=\"highlight\">[WhenUse] 若自身带有[TheUdjatOutis]，则使自身获得1层[Protection](每回合最多1次)</style>\n[WhenUse] 自身每带有1层[Protection]，使自身获得自身体力上限5%的护盾(最多15%，每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [

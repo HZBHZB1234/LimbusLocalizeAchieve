@@ -10,7 +10,7 @@
     {
       "id": 148501,
       "name": "神之代理人",
-      "desc": "适用于[PanicChangeLock]效果，\n回合结束时，若自身陷入恐慌，则使自身的理智值变为30点\n\n关卡开始时，\n- 以50%的体力开始战斗\n- 对自身施加2层[UnstableConnection]\n\n第3回合使用强力技能\n- 该回合受到罪人攻击时，对自身施加1层[ParryingResultDown](每名罪人最多1次)\n\n自身体力不高于1点或第3回合结束时，改变阶段",
+      "desc": "适用于[PanicChangeLock]效果，\n回合结束时，若自身陷入恐慌，则使自身的理智值变为30点\n\n关卡开始时，\n- 以50%的体力开始战斗\n- 对自身施加2层[UnstableConnection]\n\n第3回合使用强力技能\n- 该回合被罪人命中时，对自身施加1层[ParryingResultDown](每名罪人最多1次)\n\n自身体力不高于1点或第3回合结束时，改变阶段",
       "flavor": "为偏离道路者们定罪的，漆黑之神的代理人。",
       "summary": "第3回合使用强力技能\n第3回合结束时改变阶段"
     },
@@ -24,8 +24,8 @@
     {
       "id": 148503,
       "name": "泪水浸湿布料",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n受到来自罪人的攻击时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)",
-      "summary": "[Sinking]不会使自身减少理智值，而改为造成忧郁伤害\n受到攻击时，对攻击者施加[Sinking]层数"
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n被罪人命中时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)",
+      "summary": "[Sinking]不会使自身减少理智值，而改为造成忧郁伤害\n被命中时，对攻击者施加[Sinking]层数"
     },
     {
       "id": 148504,
@@ -76,8 +76,8 @@
     {
       "id": 148603,
       "name": "泪水浸湿布料，布料绞住喉咙",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n受到来自罪人的攻击时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)\n\n自身的[Breath]强度最多获得至20级，\n<color=#ff6000><mark=#ff000040><b><u>增加超过20级的[Breath]强度改为使自身恢复相应的理智值</u></b></mark></color>",
-      "summary": "[Sinking]不会使自身减少理智值，而改为造成忧郁伤害\n受到攻击时，对攻击者施加[Sinking]层数"
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n被罪人命中时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)\n\n自身的[Breath]强度最多获得至20级，\n<color=#ff6000><mark=#ff000040><b><u>增加超过20级的[Breath]强度改为使自身恢复相应的理智值</u></b></mark></color>",
+      "summary": "[Sinking]不会使自身减少理智值，而改为造成忧郁伤害\n被命中时，对攻击者施加[Sinking]层数"
     },
     {
       "id": 148604,
@@ -116,9 +116,9 @@
     {
       "id": 148703,
       "name": "泪水浸湿布料，布料绞住喉咙…想不起来要说什么了。",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n受到来自罪人的攻击时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)\n\n自身的[Breath]强度最多获得至20级，\n<color=#ff6000><mark=#ff000040><b><u>增加超过20级的[Breath]强度改为使自身恢复相应的理智值</u></b></mark></color>\n\n使罪人[VibrationExplosion]时，若目标罪人<color=#ff6000><mark=#ff000040><b><u>未带有混乱阈值</u></b></mark></color>，\n则不会使其混乱阈值前移，而改为造成其[Vibration]强度一半的<color=#ff6000><mark=#ff000040><b><u>怠惰伤害</u></b></mark></color>(不包括陷入混乱的目标，每名目标分别判定)",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>[Sinking]效果不会使自身减少理智值</u></b></mark></color>，\n而改为对自身造成相应的忧郁伤害\n\n被罪人命中时，对其施加1层[Sinking]\n(每回合每名罪人最多2次)\n\n自身的[Breath]强度最多获得至20级，\n<color=#ff6000><mark=#ff000040><b><u>增加超过20级的[Breath]强度改为使自身恢复相应的理智值</u></b></mark></color>\n\n使罪人[VibrationExplosion]时，若目标罪人<color=#ff6000><mark=#ff000040><b><u>未带有混乱阈值</u></b></mark></color>，\n则不会使其混乱阈值前移，而改为造成其[Vibration]强度一半的<color=#ff6000><mark=#ff000040><b><u>怠惰伤害</u></b></mark></color>(不包括陷入混乱的目标，每名目标分别判定)",
       "flavor": "“这下你真该‘祈祷’一下了吧？”",
-      "summary": "受到攻击时，对攻击者施加[Sinking]层数\n若使未带有混乱阈值目标[VibrationExplosion]，则造成怠惰伤害"
+      "summary": "被命中时，对攻击者施加[Sinking]层数\n若使未带有混乱阈值目标[VibrationExplosion]，则造成怠惰伤害"
     },
     {
       "id": 148704,
@@ -185,7 +185,7 @@
     {
       "id": 152501,
       "name": "服装设计图",
-      "desc": "战斗中，<color=#ff6000><mark color=#ff000040><b><u>自身首次受到攻击前</color></mark></b></u>，无视自身的目标，<color=#ff6000><mark color=#ff000040><b><u>使用装备的“百货店设计图”</color></mark></b></u>(每回合最多1次)\n\n受到来自基础技能的伤害-50%\n\n<color=#ff6000><mark color=#ff000040><b><u>受到来自E.G.O技能的伤害+100%</color></mark></b></u>\n\n被裁缝让娜·萨特的技能“捕捉”命中时，自身阵亡",
+      "desc": "战斗中，<color=#ff6000><mark color=#ff000040><b><u>自身首次被命中前</color></mark></b></u>，无视自身的目标，<color=#ff6000><mark color=#ff000040><b><u>使用装备的“百货店设计图”</color></mark></b></u>(每回合最多1次)\n\n受到来自基础技能的伤害-50%\n\n<color=#ff6000><mark color=#ff000040><b><u>受到来自E.G.O技能的伤害+100%</color></mark></b></u>\n\n被裁缝让娜·萨特的技能“捕捉”命中时，自身阵亡",
       "flavor": "这是百货店的设计图。"
     },
     {
@@ -278,7 +278,7 @@
     {
       "id": 152103,
       "name": "在那位身旁永不冷却的搏动",
-      "desc": "若赤红之神在场，则回合结束时自身的[ChargeRouge]层数不会减少\n\n自身因受到攻击陷入混乱时，若自身因赤红之神的技能解除混乱，则使用“我将以此镰刀回应！”对攻击者进行单方面攻击",
+      "desc": "若赤红之神在场，则回合结束时自身的[ChargeRouge]层数不会减少\n\n自身因被命中而陷入混乱时，若自身因赤红之神的技能解除混乱，则使用“我将以此镰刀回应！”对攻击者进行单方面攻击",
       "flavor": "呼吸不止，搏动不止。即便想要停下，也无从止歇。"
     },
     {

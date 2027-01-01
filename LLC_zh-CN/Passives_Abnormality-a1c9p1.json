@@ -33,7 +33,7 @@
     {
       "id": 130702,
       "name": "黑檀女王-抑制力部分解除",
-      "desc": "若自身拥有根部，则果实部位受到攻击后，使自身获得1层[HowDareYouApple]\n\n若自身的[HowDareYouApple]层数为4层，则使用施加负面状态的强力技能\n\n若自身未拥有根部，则不会获得或消耗[HowDareYouApple]\n此后，果实部位被破坏时，解除自身的[HowDareYouApple]"
+      "desc": "若自身拥有根部，则果实部位被命中后，使自身获得1层[HowDareYouApple]\n\n若自身的[HowDareYouApple]层数为4层，则使用施加负面状态的强力技能\n\n若自身未拥有根部，则不会获得或消耗[HowDareYouApple]\n此后，果实部位被破坏时，解除自身的[HowDareYouApple]"
     },
     {
       "id": 130703,
@@ -53,7 +53,7 @@
     {
       "id": 131902,
       "name": "铁处女-棘",
-      "desc": "若自身未陷入混乱，则自身受到攻击者最后一枚硬币攻击时，触发以下效果\n- 对攻击者造成相当于该硬币伤害量20%的突刺伤害并使其增加2级流血 强度(每个技能最多100点)\n- 该效果造成的伤害不会使目标陷入混乱"
+      "desc": "若自身未陷入混乱，则自身被攻击者的最后一枚硬币命中时，触发以下效果\n- 对攻击者造成相当于该硬币伤害量20%的突刺伤害并使其增加2级流血 强度(每个技能最多100点)\n- 该效果造成的伤害不会使目标陷入混乱"
     },
     {
       "id": 131903,
@@ -68,7 +68,7 @@
     {
       "id": 131905,
       "name": "我珍贵的作品，法西娅",
-      "desc": "回合结束时，若自身的[HumanFleshTheRings]层数为2层，则下回合解除自身的[HumanFleshTheRings]并使自身获得[BoneBladeTheRings]\n\n回合开始时，若自身带有[BoneBladeTheRings]，则本回合使用强力攻击\n\n使用强力攻击前受到攻击技能攻击时，对自身施加1层[UnsteadyTheRings]"
+      "desc": "回合结束时，若自身的[HumanFleshTheRings]层数为2层，则下回合解除自身的[HumanFleshTheRings]并使自身获得[BoneBladeTheRings]\n\n回合开始时，若自身带有[BoneBladeTheRings]，则本回合使用强力攻击\n\n使用强力攻击前被攻击技能命中时，对自身施加1层[UnsteadyTheRings]"
     },
     {
       "id": 131801,

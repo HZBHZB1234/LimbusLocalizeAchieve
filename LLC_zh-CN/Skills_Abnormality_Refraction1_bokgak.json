@@ -2023,7 +2023,7 @@
         {
           "level": 1,
           "name": "拙劣模仿",
-          "desc": "受到攻击时模仿使用对方所用的技能。\n[WhenUse] 对目标造成10点理智伤害\n[WhenUse] 使自身获得2层[AggressiveBokgak]",
+          "desc": "被命中时模仿使用对方所用的技能。\n[WhenUse] 对目标造成10点理智伤害\n[WhenUse] 使自身获得2层[AggressiveBokgak]",
           "coinlist": [
             {
               "coindescs": [
@@ -2116,7 +2116,7 @@
         {
           "level": 1,
           "name": "拙劣模仿",
-          "desc": "受到攻击时模仿使用对方所用的技能。\n[WhenUse] 对目标造成10点理智伤害\n[WhenUse] 使自身获得2层[AggressiveBokgak]",
+          "desc": "被命中时模仿使用对方所用的技能。\n[WhenUse] 对目标造成10点理智伤害\n[WhenUse] 使自身获得2层[AggressiveBokgak]",
           "coinlist": [
             {
               "coindescs": [
